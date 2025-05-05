@@ -1,0 +1,21 @@
+{
+    "namespace": "App\\Models",
+    "name": "test333",
+    "pk_trait": "OrderedUUID",
+    "pk_trait_fields": [],
+    "table": {
+        "name": "test333",
+        "comment": null
+    },
+    "columns": [
+        {
+            "name": "id",
+            "label": "ID",
+            "type": "uuid",
+            "primary": true,
+            "nullable": false,
+            "unique": false,
+            "index": false
+        }
+    ]
+}

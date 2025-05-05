@@ -1,0 +1,107 @@
+[
+  {
+    "name":"Administrative\/Utilities",
+    "full_name":"N - ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Agriculture",
+    "full_name":"A - AGRICULTURE, FORESTRY AND FISHING",
+    "is_active":true
+  },
+  {
+    "name":"Construction",
+    "full_name":"F - CONSTRUCTION",
+    "is_active":true
+  },
+  {
+    "name":"Education",
+    "full_name":"P - EDUCATION",
+    "is_active":true
+  },
+  {
+    "name":"Energy supply",
+    "full_name":"D - ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",
+    "is_active":true
+  },
+  {
+    "name":"Entertainment",
+    "full_name":"R - ARTS, ENTERTAINMENT AND RECREATION",
+    "is_active":true
+  },
+  {
+    "name":"Extraterritorial",
+    "full_name":"U - ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES",
+    "is_active":true
+  },
+  {
+    "name":"Finance\/Insurance",
+    "full_name":"K - FINANCIAL AND INSURANCE ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Food\/Hospitality",
+    "full_name":"I - ACCOMMODATION AND FOOD SERVICE ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Health\/Social",
+    "full_name":"Q - HUMAN HEALTH AND SOCIAL WORK ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Households",
+    "full_name":"T - ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS- AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE",
+    "is_active":true
+  },
+  {
+    "name":"IT\/Communication",
+    "full_name":"J - INFORMATION AND COMMUNICATION",
+    "is_active":true
+  },
+  {
+    "name":"Manufacturing",
+    "full_name":"C - MANUFACTURING",
+    "is_active":true
+  },
+  {
+    "name":"Mining",
+    "full_name":"B - MINING AND QUARRYING",
+    "is_active":true
+  },
+  {
+    "name":"Other Services",
+    "full_name":"S - OTHER SERVICE ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Public Administration",
+    "full_name":"O - PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY",
+    "is_active":true
+  },
+  {
+    "name":"Real Estate",
+    "full_name":"L - REAL ESTATE ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Scientific",
+    "full_name":"M - PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Transportation\/Logistics",
+    "full_name":"H - TRANSPORTATION AND STORAGE",
+    "is_active":true
+  },
+  {
+    "name":"Water supply",
+    "full_name":"E - WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",
+    "is_active":true
+  },
+  {
+    "name":"Wholesale\/Retail",
+    "full_name":"G - WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES",
+    "is_active":true
+  }
+]

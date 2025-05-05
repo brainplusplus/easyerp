@@ -1,0 +1,58 @@
+<?php
+
+namespace App\Models\Resources;
+
+use App\Casts\JsonArray;
+use App\Casts\JsonObject;
+use App\Traits\OrderedUuid;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ResCompany extends Model
+{
+    use HasFactory, OrderedUuid;
+
+    protected $table = 'res_companies';
+
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array<int, string>
+     */
+    protected $fillable = [
+        'abbreviation',
+        'name',
+        'country_id',
+        'country',
+        'currency_id',
+        'currency',
+        'is_group',
+        'parent_id',
+        'parent',
+        'tax_id',
+        'company_reg_id',
+        'logo',
+        'website',
+        'address_id',
+        'address',
+        'created_by',
+        'created_name',
+        'updated_by',
+        'updated_name',
+        'deleted_by',
+        'deleted_name',
+    ];
+
+    protected $casts = [
+        'country' => JsonObject::class,
+        'currency' => JsonObject::class,
+        'parent' => JsonObject::class,
+        'address' => JsonObject::class,
+    ];
+
+    protected function casts(): array
+    {
+        return $this->casts;
+    }
+
+}

@@ -1,0 +1,120 @@
+<?php
+
+namespace App\Filament\Resources;
+
+use App\Filament\Resources\ResSequenceNumberResource\Pages;
+use App\Filament\Resources\ResSequenceNumberResource\RelationManagers;
+use App\Models\Resources\ResSequenceNumber;
+use Filament\Forms;
+use Filament\Forms\Form;
+use Filament\Resources\Resource;
+use Filament\Tables;
+use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\SoftDeletingScope;
+
+class ResSequenceNumberResource extends Resource
+{
+    protected static ?string $model = ResSequenceNumber::class;
+
+    protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+
+    public static function form(Form $form): Form
+    {
+        return $form
+            ->schema([
+                Forms\Components\TextInput::make('code')
+                    ->required()
+                    ->maxLength(20),
+                Forms\Components\TextInput::make('name')
+                    ->required()
+                    ->maxLength(100),
+                Forms\Components\TextInput::make('numbering_default')
+                    ->maxLength(100),
+                Forms\Components\TextInput::make('module_id'),
+                Forms\Components\TextInput::make('module'),
+                Forms\Components\TextInput::make('prefix')
+                    ->maxLength(50),
+                Forms\Components\TextInput::make('suffix')
+                    ->maxLength(50),
+                Forms\Components\TextInput::make('step_sequence')
+                    ->required()
+                    ->numeric()
+                    ->default(1),
+                Forms\Components\TextInput::make('next_sequence')
+                    ->required()
+                    ->numeric()
+                    ->default(1),
+                Forms\Components\TextInput::make('digit_size')
+                    ->required()
+                    ->numeric()
+                    ->default(5),
+            ]);
+    }
+
+    public static function table(Table $table): Table
+    {
+        return $table
+            ->columns([
+                Tables\Columns\TextColumn::make('id')
+                    ->label('ID'),
+                Tables\Columns\TextColumn::make('code')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('name')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('numbering_default')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('module_id'),
+                Tables\Columns\TextColumn::make('prefix')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('suffix')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('step_sequence')
+                    ->numeric()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('next_sequence')
+                    ->numeric()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('digit_size')
+                    ->numeric()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('created_at')
+                    ->dateTime()
+                    ->sortable()
+                    ->toggleable(isToggledHiddenByDefault: true),
+                Tables\Columns\TextColumn::make('updated_at')
+                    ->dateTime()
+                    ->sortable()
+                    ->toggleable(isToggledHiddenByDefault: true),
+            ])
+            ->filters([
+                //
+            ])
+            ->actions([
+                Tables\Actions\ViewAction::make(),
+                Tables\Actions\EditAction::make(),
+            ])
+            ->bulkActions([
+                Tables\Actions\BulkActionGroup::make([
+                    Tables\Actions\DeleteBulkAction::make(),
+                ]),
+            ]);
+    }
+
+    public static function getRelations(): array
+    {
+        return [
+            //
+        ];
+    }
+
+    public static function getPages(): array
+    {
+        return [
+            'index' => Pages\ListResSequenceNumbers::route('/'),
+            'create' => Pages\CreateResSequenceNumber::route('/create'),
+            'view' => Pages\ViewResSequenceNumber::route('/{record}'),
+            'edit' => Pages\EditResSequenceNumber::route('/{record}/edit'),
+        ];
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "$STUDLY_NAME$",
+    "alias": "$KEBAB_NAME$",
+    "description": "$DESC$",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\$STUDLY_NAME$\\Providers\\$STUDLY_NAME$ServiceProvider"
+    ],
+    "color": "$COLOR$",
+    "icon": "$ICON$",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

@@ -1,0 +1,21 @@
+{
+    "namespace": "App\\Models\\Test",
+    "name": "ResTab",
+    "pk_trait": "OrderedUUID",
+    "pk_trait_fields": null,
+    "table": {
+        "name": "res_tab",
+        "comment": "Res Tab"
+    },
+    "columns": [
+        {
+            "name": "id",
+            "label": "ID",
+            "type": "uuid",
+            "primary": true,
+            "nullable": false,
+            "unique": false,
+            "index": false
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+<?php
+
+namespace App\Models\Resources;
+
+use App\Traits\FromCodeUuid;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ResTimezone extends Model
+{
+    use HasFactory, FromCodeUuid;
+
+    protected $table = 'res_timezones';
+
+    protected $fillable = [
+        'code',
+        'name',
+        'gmt_offset',
+        'gmt_offset_name',
+        'abbreviation',
+        'currency_subunit_label',
+        'zone_name',
+    ];
+
+    protected $casts = [
+//        'grouping' => JsonArray::class,
+    ];
+
+    protected function casts(): array
+    {
+        return $this->casts;
+    }
+
+}

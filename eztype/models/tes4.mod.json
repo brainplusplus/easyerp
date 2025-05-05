@@ -1,0 +1,16 @@
+{
+    "name": "Test 4",
+    "table": {
+        "name": "tes4",
+        "comment": "Test 4"
+    },
+    "columns": [
+        {
+            "name": "id",
+            "label": "ID",
+            "type": "uuid",
+            "primary": true,
+            "nullable": false
+        }
+    ]
+}

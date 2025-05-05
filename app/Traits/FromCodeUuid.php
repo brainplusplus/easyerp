@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Traits;
+use App\Helpers\StringHelper;
+use Illuminate\Support\Str;
+
+trait FromCodeUuid {
+    protected static function boot() {
+        parent::boot();
+        static::creating(function ($model) {
+            $model->id = StringHelper::GenerateUUIDFromString($model->code);
+        });
+    }
+    public function getIncrementing(): bool {
+        return false;
+    }
+    public function getKeyType(): string {
+        return 'string';
+    }
+}

@@ -1,0 +1,42 @@
+<?php
+
+namespace App\Models\Resources;
+
+use App\Casts\JsonObject;
+use App\Traits\FromCodeUuid;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ResSequenceNumber extends Model
+{
+    use HasFactory, FromCodeUuid;
+
+    protected $table = 'res_sequence_numbers';
+
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array<int, string>
+     */
+    protected $fillable = [
+        'name',
+        'code',
+        'numbering_default',
+        'module_id',
+        'module',
+        'prefix',
+        'suffix',
+        'step_sequence',
+        'next_sequence',
+        'digit_size',
+    ];
+
+    protected $casts = [
+        'module' => JsonObject::class,
+    ];
+
+    protected function casts(): array
+    {
+        return $this->casts;
+    }
+}

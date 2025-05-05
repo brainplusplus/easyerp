@@ -1,0 +1,3386 @@
+[
+    {
+        "id": "77b951e3-5688-469f-e7eb-b6f4df7ad5c6",
+        "name": "Afghanistan Time",
+        "code": "Asia/Kabul",
+        "gmt_offset": 16200,
+        "gmt_offset_name": "UTC+04:30",
+        "abbreviation": "AFT"
+    },
+    {
+        "id": "b80bd52b-ec7e-92a8-5a1c-0fb02d7bad3c",
+        "name": "Eastern European Time",
+        "code": "Europe/Mariehamn",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "d5e4da29-96c6-bc68-217b-0f0bbad62d0b",
+        "name": "Central European Time",
+        "code": "Europe/Tirane",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "fdf240f0-609b-26f7-27a1-9787e30a9ffb",
+        "name": "Central European Time",
+        "code": "Africa/Algiers",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "c3ff296e-8f2d-b7ed-597f-5856cb994549",
+        "name": "Samoa Standard Time",
+        "code": "Pacific/Pago_Pago",
+        "gmt_offset": -39600,
+        "gmt_offset_name": "UTC-11:00",
+        "abbreviation": "SST"
+    },
+    {
+        "id": "e970d0bd-a9fa-e683-2c5c-f71a24d8ea37",
+        "name": "Central European Time",
+        "code": "Europe/Andorra",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "e8e805ff-9d01-2a3e-e1f4-f4031e4d47d6",
+        "name": "West Africa Time",
+        "code": "Africa/Luanda",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "e5a0a317-f5f3-c00f-d4bd-1b8bddaf8558",
+        "name": "Atlantic Standard Time",
+        "code": "America/Anguilla",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "b6f00720-63b7-1f0c-a579-2d0c0f196a4e",
+        "name": "Australian Western Standard Time",
+        "code": "Antarctica/Casey",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "AWST"
+    },
+    {
+        "id": "108093ed-e6e1-2b54-726a-8f3b4360fee3",
+        "name": "Davis Time",
+        "code": "Antarctica/Davis",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "DAVT"
+    },
+    {
+        "id": "ef438120-05cf-878d-2f85-c303a3c44b18",
+        "name": "Dumont d'Urville Time",
+        "code": "Antarctica/DumontDUrville",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "DDUT"
+    },
+    {
+        "id": "ce3b4d2e-e830-93bc-66b4-2ef3dc71511a",
+        "name": "Mawson Station Time",
+        "code": "Antarctica/Mawson",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "MAWT"
+    },
+    {
+        "id": "d963a86e-f2d2-a3c7-468a-c403c3d02467",
+        "name": "New Zealand Daylight Time",
+        "code": "Antarctica/McMurdo",
+        "gmt_offset": 46800,
+        "gmt_offset_name": "UTC+13:00",
+        "abbreviation": "NZDT"
+    },
+    {
+        "id": "b3b9c81e-9e18-8d30-60f3-f702c9175b9a",
+        "name": "Chile Summer Time",
+        "code": "Antarctica/Palmer",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "CLST"
+    },
+    {
+        "id": "dfa3361f-f24f-e6d0-2ec3-c15f07ca8988",
+        "name": "Rothera Research Station Time",
+        "code": "Antarctica/Rothera",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ROTT"
+    },
+    {
+        "id": "e1986055-d2d5-6934-ca3e-2fb956b1dac3",
+        "name": "Showa Station Time",
+        "code": "Antarctica/Syowa",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "SYOT"
+    },
+    {
+        "id": "8450a1e0-0fa1-8629-88b1-7823429022d1",
+        "name": "Greenwich Mean Time",
+        "code": "Antarctica/Troll",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "19c32c61-aa29-9329-5ef1-91248318f74f",
+        "name": "Vostok Station Time",
+        "code": "Antarctica/Vostok",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "VOST"
+    },
+    {
+        "id": "4bd2fe1b-2f38-8497-38c0-dc3d5bb0e52b",
+        "name": "Atlantic Standard Time",
+        "code": "America/Antigua",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "89758c35-8e0e-ead4-2d3f-154e30f5d386",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Buenos_Aires",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "4b7d4d04-1ee6-e1bc-edbc-080be723c88e",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Catamarca",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "9d1025c8-ab65-174e-6511-887fc6e750d6",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Cordoba",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "cdb3c279-26b0-9c96-f5c6-9aaa3399d536",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Jujuy",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "790860ed-d8fa-66a4-90ea-034ba3103a03",
+        "name": "Argentina Time",
+        "code": "America/Argentina/La_Rioja",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "abb9a0c7-9612-07dc-9a3c-6dc5fa2dea02",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Mendoza",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "fcb7275f-f95e-b654-10ac-6ec23c61fc6d",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Rio_Gallegos",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "1f1c00a6-9a54-94c8-f3e8-5da721ee7f93",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Salta",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "4b4c9c35-2da6-ef7f-e9f5-795f9fdbe847",
+        "name": "Argentina Time",
+        "code": "America/Argentina/San_Juan",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "063b77ed-5dd2-2334-ada9-7b1d3556eece",
+        "name": "Argentina Time",
+        "code": "America/Argentina/San_Luis",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "cb75234d-1e21-e35b-6872-63099ebd1465",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Tucuman",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "dc50b00c-b47c-6dc8-2759-874bcade3879",
+        "name": "Argentina Time",
+        "code": "America/Argentina/Ushuaia",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "ART"
+    },
+    {
+        "id": "baa99840-9686-340e-daef-7776d721a2c4",
+        "name": "Armenia Time",
+        "code": "Asia/Yerevan",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "AMT"
+    },
+    {
+        "id": "819abbee-ad87-117c-a558-c68c863a8f72",
+        "name": "Atlantic Standard Time",
+        "code": "America/Aruba",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "1e6bd913-ddf1-1adf-f02c-cfe8417ee6a7",
+        "name": "Macquarie Island Station Time",
+        "code": "Antarctica/Macquarie",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "MIST"
+    },
+    {
+        "id": "a5d35f82-f9bf-38ed-bc1e-b9294f9928e9",
+        "name": "Australian Central Daylight Saving Time",
+        "code": "Australia/Adelaide",
+        "gmt_offset": 37800,
+        "gmt_offset_name": "UTC+10:30",
+        "abbreviation": "ACDT"
+    },
+    {
+        "id": "4e86075e-1a17-742f-ca8c-73c584689715",
+        "name": "Australian Eastern Standard Time",
+        "code": "Australia/Brisbane",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "AEST"
+    },
+    {
+        "id": "da65278f-e8f7-c73e-ffb8-5ade86ce3015",
+        "name": "Australian Central Daylight Saving Time",
+        "code": "Australia/Broken_Hill",
+        "gmt_offset": 37800,
+        "gmt_offset_name": "UTC+10:30",
+        "abbreviation": "ACDT"
+    },
+    {
+        "id": "64a61f2c-3099-f908-de70-e69e11879aea",
+        "name": "Australian Eastern Daylight Saving Time",
+        "code": "Australia/Currie",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "AEDT"
+    },
+    {
+        "id": "8c3b32e0-3c00-9eae-89ff-9454e7c1a1e1",
+        "name": "Australian Central Standard Time",
+        "code": "Australia/Darwin",
+        "gmt_offset": 34200,
+        "gmt_offset_name": "UTC+09:30",
+        "abbreviation": "ACST"
+    },
+    {
+        "id": "b9134ba4-1d82-832a-b6e9-5b85c43aadfb",
+        "name": "Australian Central Western Standard Time (Unofficial)",
+        "code": "Australia/Eucla",
+        "gmt_offset": 31500,
+        "gmt_offset_name": "UTC+08:45",
+        "abbreviation": "ACWST"
+    },
+    {
+        "id": "e0c976dd-216f-d3c5-5a6b-9263a7ecb6c7",
+        "name": "Australian Eastern Daylight Saving Time",
+        "code": "Australia/Hobart",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "AEDT"
+    },
+    {
+        "id": "e960f79a-a1dc-de91-2cec-d5c4bbd8488e",
+        "name": "Australian Eastern Standard Time",
+        "code": "Australia/Lindeman",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "AEST"
+    },
+    {
+        "id": "c35b2860-af92-c4d0-1a9b-ebb7474c77a7",
+        "name": "Lord Howe Summer Time",
+        "code": "Australia/Lord_Howe",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "LHST"
+    },
+    {
+        "id": "d42648be-b669-6f13-e362-5aa8d4d2bdb1",
+        "name": "Australian Eastern Daylight Saving Time",
+        "code": "Australia/Melbourne",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "AEDT"
+    },
+    {
+        "id": "fde928bf-d3ba-79aa-7210-2d05427da112",
+        "name": "Australian Western Standard Time",
+        "code": "Australia/Perth",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "AWST"
+    },
+    {
+        "id": "6b9fbe94-2088-3684-4792-c6af6c6d7da9",
+        "name": "Australian Eastern Daylight Saving Time",
+        "code": "Australia/Sydney",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "AEDT"
+    },
+    {
+        "id": "92601aff-9cb5-520b-92aa-cc1314344a21",
+        "name": "Central European Time",
+        "code": "Europe/Vienna",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "ff1c1f04-3112-9ca9-a370-e053d3d32335",
+        "name": "Azerbaijan Time",
+        "code": "Asia/Baku",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "AZT"
+    },
+    {
+        "id": "0f5601c6-2f3a-c2bd-0295-a692ea3b600b",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Bahrain",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "ca4f8ae3-3fe5-7137-a435-967ac44fec22",
+        "name": "Bangladesh Standard Time",
+        "code": "Asia/Dhaka",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "BDT"
+    },
+    {
+        "id": "ff44e536-d0c9-e5ee-d37e-7340fe4d3f6d",
+        "name": "Atlantic Standard Time",
+        "code": "America/Barbados",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "8c1d3ff8-d98a-f685-c534-9fd8fa88b985",
+        "name": "Moscow Time",
+        "code": "Europe/Minsk",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "MSK"
+    },
+    {
+        "id": "2efaae56-24ad-2fc9-c7a1-271652ccea98",
+        "name": "Central European Time",
+        "code": "Europe/Brussels",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "d00e3d31-6e01-095c-99e7-6f28e83b41a7",
+        "name": "Central Standard Time (North America)",
+        "code": "America/Belize",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "c573ce5d-6df1-3d62-1539-497b09474b8f",
+        "name": "West Africa Time",
+        "code": "Africa/Porto-Novo",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "de275913-9284-806b-a635-34b6afe369b7",
+        "name": "Atlantic Standard Time",
+        "code": "Atlantic/Bermuda",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "ff772f4f-08f9-20dd-7798-3f9b3cd6cf31",
+        "name": "Bhutan Time",
+        "code": "Asia/Thimphu",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "BTT"
+    },
+    {
+        "id": "1d50dc78-1030-ab19-8ee8-ec7f5293ef62",
+        "name": "Bolivia Time",
+        "code": "America/La_Paz",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "BOT"
+    },
+    {
+        "id": "5f5df736-122c-34ed-f859-0a549937db38",
+        "name": "Central European Time",
+        "code": "Europe/Sarajevo",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "68ff0d8f-ca80-72d3-1c2b-ab1c3c37a3cc",
+        "name": "Central Africa Time",
+        "code": "Africa/Gaborone",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "ff9dc14a-d0b6-9309-7458-7620d4ae0fda",
+        "name": "Central European Time",
+        "code": "Europe/Oslo",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "7336028c-1c88-63d5-24c8-c255dde7f0fe",
+        "name": "Brasília Time",
+        "code": "America/Araguaina",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "66e0f94b-7d43-7c9b-204c-46f74cdfff90",
+        "name": "Brasília Time",
+        "code": "America/Bahia",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "438d7fdb-5298-870a-cdb3-f6239f9f0eeb",
+        "name": "Brasília Time",
+        "code": "America/Belem",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "56bb7955-c882-e9b1-4b42-63c23a02b902",
+        "name": "Amazon Time (Brazil)[3",
+        "code": "America/Boa_Vista",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AMT"
+    },
+    {
+        "id": "ef367c59-5daf-b556-2ff5-075f974237c3",
+        "name": "Amazon Time (Brazil)[3",
+        "code": "America/Campo_Grande",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AMT"
+    },
+    {
+        "id": "2675fdf0-6428-4aba-f30f-91cd40302783",
+        "name": "Brasilia Time",
+        "code": "America/Cuiaba",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "b70725ae-0bea-e0b3-b4ca-5c686429c714",
+        "name": "Acre Time",
+        "code": "America/Eirunepe",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "ACT"
+    },
+    {
+        "id": "16c6c69b-3d52-43ec-60da-e46babda8f02",
+        "name": "Brasília Time",
+        "code": "America/Fortaleza",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "e278530c-1fca-47aa-6f02-9131860e1256",
+        "name": "Brasília Time",
+        "code": "America/Maceio",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "6de6c360-2d22-6ff5-f9bc-8507f92e7868",
+        "name": "Amazon Time (Brazil)",
+        "code": "America/Manaus",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AMT"
+    },
+    {
+        "id": "8c2a711e-9675-2ede-c4d1-9289fd5d5cbb",
+        "name": "Fernando de Noronha Time",
+        "code": "America/Noronha",
+        "gmt_offset": -7200,
+        "gmt_offset_name": "UTC-02:00",
+        "abbreviation": "FNT"
+    },
+    {
+        "id": "37e4d1f4-cd21-5045-a4eb-ad1f2c00b67d",
+        "name": "Amazon Time (Brazil)[3",
+        "code": "America/Porto_Velho",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AMT"
+    },
+    {
+        "id": "a5a6d609-e8ea-025a-e56c-55e74168bdbd",
+        "name": "Brasília Time",
+        "code": "America/Recife",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "9bdd7dac-784d-61f3-b73f-0745bf9fe702",
+        "name": "Acre Time",
+        "code": "America/Rio_Branco",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "ACT"
+    },
+    {
+        "id": "816ea0b2-0fb6-1e20-eb83-76f15df44ab6",
+        "name": "Brasília Time",
+        "code": "America/Santarem",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "4d70aecc-2d2a-5bd6-4038-eafdeea2ade0",
+        "name": "Brasília Time",
+        "code": "America/Sao_Paulo",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "BRT"
+    },
+    {
+        "id": "e7f5d728-6d2a-1e84-668f-37e571fc711a",
+        "name": "Indian Ocean Time",
+        "code": "Indian/Chagos",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "IOT"
+    },
+    {
+        "id": "1a494369-ac79-d085-0ce3-daa4b26c1f4a",
+        "name": "Brunei Darussalam Time",
+        "code": "Asia/Brunei",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "BNT"
+    },
+    {
+        "id": "32dc2995-418b-771f-aaa6-d7d1862585da",
+        "name": "Eastern European Time",
+        "code": "Europe/Sofia",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "2c6f3fc7-a994-a73e-3e07-eb390b6f9d22",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Ouagadougou",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "06a7e943-788b-9230-ebda-6ac413ff7fa8",
+        "name": "Central Africa Time",
+        "code": "Africa/Bujumbura",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "17b5eef2-da50-eb1f-357b-48924183638d",
+        "name": "Indochina Time",
+        "code": "Asia/Phnom_Penh",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "ICT"
+    },
+    {
+        "id": "08efb96a-1b8d-f075-d55f-8e3bb1fb51d3",
+        "name": "West Africa Time",
+        "code": "Africa/Douala",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "dcfd1925-fcfe-8b10-9934-1fc5cd3e0fe4",
+        "name": "Eastern Standard Time (North America)",
+        "code": "America/Atikokan",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "f9641805-cef4-4be3-7b66-352cfdb21930",
+        "name": "Atlantic Standard Time",
+        "code": "America/Blanc-Sablon",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "cd88c835-bc13-b38b-bb78-f43f5756e560",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Cambridge_Bay",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "e617acc6-b205-17cd-c233-4d790648852a",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Creston",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "d97d9930-edff-9230-97e7-08cde120641b",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Dawson",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "fd10124b-eb4e-29f2-33ed-ceafd81b8d97",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Dawson_Creek",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "42402ad8-b4c7-3cdb-124c-4ce07641b66d",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Edmonton",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "7e853d33-c0bb-6ac7-be0b-0abfc41e4a7e",
+        "name": "Mountain Standard Time (North America)",
+        "code": "America/Fort_Nelson",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "5f63e83d-bb1f-29b3-de14-d7762b59ddef",
+        "name": "Atlantic Standard Time",
+        "code": "America/Glace_Bay",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "baab54ad-825d-cbd8-d09d-4456139e0a16",
+        "name": "Atlantic Standard Time",
+        "code": "America/Goose_Bay",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "ab6c8a1b-ae9e-d886-283f-f599b0d67386",
+        "name": "Atlantic Standard Time",
+        "code": "America/Halifax",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "7987b867-d549-0775-f219-cb1e4cd133d9",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Inuvik",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "236db304-b1c4-5979-3d6c-fbbcfb057679",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Iqaluit",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "afe7a6b8-73ba-1315-c4de-38b19cc3540f",
+        "name": "Atlantic Standard Time",
+        "code": "America/Moncton",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "ed4d13b1-18b4-3461-99b3-614a966e01fc",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Nipigon",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "dfcc13ef-fc56-9e6e-d2c8-c334bf613c42",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Pangnirtung",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "7f86bbc9-0ed9-6581-fa51-852e687f9d94",
+        "name": "Central Standard Time (North America",
+        "code": "America/Rainy_River",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "9557f4cd-db06-034f-5862-a420111d4d7a",
+        "name": "Central Standard Time (North America",
+        "code": "America/Rankin_Inlet",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "83a54736-a3dd-dbee-1003-159311f6b62e",
+        "name": "Central Standard Time (North America",
+        "code": "America/Regina",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "971a33d8-52af-d583-e1bc-949cd39a771f",
+        "name": "Central Standard Time (North America",
+        "code": "America/Resolute",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "1b114df2-5c5f-6f15-714e-dff4fbc5a112",
+        "name": "Newfoundland Standard Time",
+        "code": "America/St_Johns",
+        "gmt_offset": -12600,
+        "gmt_offset_name": "UTC-03:30",
+        "abbreviation": "NST"
+    },
+    {
+        "id": "1a14351b-7b98-8573-6fcb-9ce3324bb876",
+        "name": "Central Standard Time (North America",
+        "code": "America/Swift_Current",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "95340115-be1b-aaff-3b07-27bad56f96d7",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Thunder_Bay",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "c0c13522-8555-bbb1-0b94-f5cb84a6b761",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Toronto",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "ea6249c4-65cb-1a66-6616-35a98998ae72",
+        "name": "Pacific Standard Time (North America",
+        "code": "America/Vancouver",
+        "gmt_offset": -28800,
+        "gmt_offset_name": "UTC-08:00",
+        "abbreviation": "PST"
+    },
+    {
+        "id": "84c70c2a-ec19-e9f0-f134-13c97b5eba47",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Whitehorse",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "db559212-e827-083a-c1c5-7731245a4333",
+        "name": "Central Standard Time (North America",
+        "code": "America/Winnipeg",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "e4e9e3e2-3d37-a878-c4c1-2989db531c5d",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Yellowknife",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "7d265fa4-8a32-32ae-8349-748af34305f7",
+        "name": "Cape Verde Time",
+        "code": "Atlantic/Cape_Verde",
+        "gmt_offset": -3600,
+        "gmt_offset_name": "UTC-01:00",
+        "abbreviation": "CVT"
+    },
+    {
+        "id": "ddc303b1-1e4c-3bda-9e1c-7d5147a8efdd",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Cayman",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "6d6a94cf-498e-229b-8c11-d09d57a4e6dd",
+        "name": "West Africa Time",
+        "code": "Africa/Bangui",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "d82eec96-1f3f-7182-fbad-3152f5be5061",
+        "name": "West Africa Time",
+        "code": "Africa/Ndjamena",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "a7cb2942-0e78-c547-25e0-e538756ccdb7",
+        "name": "Chile Summer Time",
+        "code": "America/Punta_Arenas",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "CLST"
+    },
+    {
+        "id": "f100c88c-5936-af26-9822-2dea53ad1655",
+        "name": "Chile Summer Time",
+        "code": "America/Santiago",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "CLST"
+    },
+    {
+        "id": "c0b70b5a-f294-4a0a-0393-b0b2515551d1",
+        "name": "Easter Island Summer Time",
+        "code": "Pacific/Easter",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EASST"
+    },
+    {
+        "id": "b485a3cf-8082-bc89-5a4a-269f9b3533d2",
+        "name": "China Standard Time",
+        "code": "Asia/Shanghai",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "556499b4-00c0-4d52-1595-2adf567abd58",
+        "name": "China Standard Time",
+        "code": "Asia/Urumqi",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "XJT"
+    },
+    {
+        "id": "6fbc29f6-2665-1922-6850-862377cc8fa0",
+        "name": "Christmas Island Time",
+        "code": "Indian/Christmas",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "CXT"
+    },
+    {
+        "id": "5004fd5a-f668-bb11-fe48-35e37f7b2561",
+        "name": "Cocos Islands Time",
+        "code": "Indian/Cocos",
+        "gmt_offset": 23400,
+        "gmt_offset_name": "UTC+06:30",
+        "abbreviation": "CCT"
+    },
+    {
+        "id": "b3c211c7-c2ae-e27c-8b51-48c9f417b255",
+        "name": "Colombia Time",
+        "code": "America/Bogota",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "COT"
+    },
+    {
+        "id": "8b315ae1-b663-e1c0-8e56-9681bcbd15b5",
+        "name": "East Africa Time",
+        "code": "Indian/Comoro",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "094daa79-2693-8360-5cdc-33a300876f6d",
+        "name": "West Africa Time",
+        "code": "Africa/Brazzaville",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "527b89b6-0901-8a26-1587-8077ab9d074e",
+        "name": "Cook Island Time",
+        "code": "Pacific/Rarotonga",
+        "gmt_offset": -36000,
+        "gmt_offset_name": "UTC-10:00",
+        "abbreviation": "CKT"
+    },
+    {
+        "id": "2059d4d8-97d8-387e-1541-bb64e3b2ed91",
+        "name": "Central Standard Time (North America",
+        "code": "America/Costa_Rica",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "db00f1e7-d9fc-16ae-1efc-6c1a616664c2",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Abidjan",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "9ce7a32d-8188-12cd-e038-2cb16a9f1322",
+        "name": "Central European Time",
+        "code": "Europe/Zagreb",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "f98bff6b-2882-bd86-9b3b-d42cb780949c",
+        "name": "Cuba Standard Time",
+        "code": "America/Havana",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "949a0009-999a-fbcd-8c6e-0c06ce7d39f1",
+        "name": "Atlantic Standard Time",
+        "code": "America/Curacao",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "645392c0-53f2-6a20-fd31-c1f431939a50",
+        "name": "Eastern European Time",
+        "code": "Asia/Famagusta",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "80cdb2e9-74ad-d5e4-b5f7-1cd871069525",
+        "name": "Eastern European Time",
+        "code": "Asia/Nicosia",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "fbfdf42f-8367-5c8d-1278-3e4ae98d92c1",
+        "name": "Central European Time",
+        "code": "Europe/Prague",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "c7aaff46-8da1-8ad8-8afb-554e09ebb616",
+        "name": "West Africa Time",
+        "code": "Africa/Kinshasa",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "8ab76a78-0854-2310-8d1c-e1e70244bff0",
+        "name": "Central Africa Time",
+        "code": "Africa/Lubumbashi",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "e67c350c-f4d6-6413-15dd-60ef11a1b268",
+        "name": "Central European Time",
+        "code": "Europe/Copenhagen",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "10636637-1369-eed5-f8f2-2bd2cba183b3",
+        "name": "East Africa Time",
+        "code": "Africa/Djibouti",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "7e8626a0-6d1b-e466-fa53-e854b473aac5",
+        "name": "Atlantic Standard Time",
+        "code": "America/Dominica",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "6320c9a5-90a6-258d-2c79-681181354b55",
+        "name": "Atlantic Standard Time",
+        "code": "America/Santo_Domingo",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "b7e6a0c0-b916-a5a1-bfad-55c1d266482e",
+        "name": "Ecuador Time",
+        "code": "America/Guayaquil",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "ECT"
+    },
+    {
+        "id": "67a2bfaa-b3ff-99f7-33b7-88a5b35de10f",
+        "name": "Galápagos Time",
+        "code": "Pacific/Galapagos",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "GALT"
+    },
+    {
+        "id": "326b6f87-0259-0123-c710-cb7e19de21e7",
+        "name": "Eastern European Time",
+        "code": "Africa/Cairo",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "c9d02616-1b7e-3a26-dbe3-db24d961a141",
+        "name": "Central Standard Time (North America",
+        "code": "America/El_Salvador",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "a79d9a1d-e871-164c-b7af-4e981ec5ae34",
+        "name": "West Africa Time",
+        "code": "Africa/Malabo",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "aeaf7ee8-18c1-a416-7852-48781bd0d0a2",
+        "name": "East Africa Time",
+        "code": "Africa/Asmara",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "6955c8e4-84db-7e1a-9bf9-d21e430bb37e",
+        "name": "Eastern European Time",
+        "code": "Europe/Tallinn",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "1a70d17e-5c49-1259-569e-d58b55199a13",
+        "name": "South African Standard Time",
+        "code": "Africa/Mbabane",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "SAST"
+    },
+    {
+        "id": "b4e88515-e902-0a52-5e8e-87f51ee38143",
+        "name": "East Africa Time",
+        "code": "Africa/Addis_Ababa",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "c778752e-f43e-da57-145f-c22b4aa0cbdb",
+        "name": "Falkland Islands Summer Time",
+        "code": "Atlantic/Stanley",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "FKST"
+    },
+    {
+        "id": "4aba8503-ff3a-0fab-bfc5-747eb91ecbeb",
+        "name": "Western European Time",
+        "code": "Atlantic/Faroe",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "WET"
+    },
+    {
+        "id": "6ba7fd57-aa38-1e7c-b6aa-7b25376bf65a",
+        "name": "Fiji Time",
+        "code": "Pacific/Fiji",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "FJT"
+    },
+    {
+        "id": "2c45d194-f36e-2a16-2529-905652606074",
+        "name": "Eastern European Time",
+        "code": "Europe/Helsinki",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "f84bc266-a99b-a7f9-0407-348a8c843b99",
+        "name": "Central European Time",
+        "code": "Europe/Paris",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "c2c17ea7-0e13-a450-cbb6-9916f9729482",
+        "name": "French Guiana Time",
+        "code": "America/Cayenne",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "GFT"
+    },
+    {
+        "id": "d05fb414-2d5d-aff7-53f6-09d0c7c9af62",
+        "name": "Gambier Islands Time",
+        "code": "Pacific/Gambier",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "GAMT"
+    },
+    {
+        "id": "0c0471eb-ea0d-c50a-9167-4a71f81c8ffd",
+        "name": "Marquesas Islands Time",
+        "code": "Pacific/Marquesas",
+        "gmt_offset": -34200,
+        "gmt_offset_name": "UTC-09:30",
+        "abbreviation": "MART"
+    },
+    {
+        "id": "6b92abf0-af23-721c-4901-23f9f8c61432",
+        "name": "Tahiti Time",
+        "code": "Pacific/Tahiti",
+        "gmt_offset": -36000,
+        "gmt_offset_name": "UTC-10:00",
+        "abbreviation": "TAHT"
+    },
+    {
+        "id": "ccf71a0d-4dda-8985-3383-a8193686cbbc",
+        "name": "French Southern and Antarctic Time",
+        "code": "Indian/Kerguelen",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "TFT"
+    },
+    {
+        "id": "b1380e95-9712-59b2-e257-63e343d57f47",
+        "name": "West Africa Time",
+        "code": "Africa/Libreville",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "674b72df-5868-1b1c-cdec-5ab96fbeecdd",
+        "name": "Georgia Standard Time",
+        "code": "Asia/Tbilisi",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "GET"
+    },
+    {
+        "id": "d34f4198-76c0-3cf8-5365-d9102477a4f5",
+        "name": "Central European Time",
+        "code": "Europe/Berlin",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "4b17aca1-26cb-491b-9850-a7c73018a395",
+        "name": "Central European Time",
+        "code": "Europe/Busingen",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "6db32a52-16c8-a866-8660-48831e4f00cc",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Accra",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "7e31bec9-ad5c-0e46-ec55-2760da1af2a3",
+        "name": "Central European Time",
+        "code": "Europe/Gibraltar",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "7a191174-41ba-32f3-3f3a-bedf339eebd4",
+        "name": "Eastern European Time",
+        "code": "Europe/Athens",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "81b3df3d-30fa-a9f6-b0f5-9fd8df2bd77e",
+        "name": "Greenwich Mean Time",
+        "code": "America/Danmarkshavn",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "ee4d9f95-c7d7-3042-9046-c76ea8de2479",
+        "name": "West Greenland Time",
+        "code": "America/Nuuk",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "WGT"
+    },
+    {
+        "id": "3680a91e-fa6a-edb4-215f-258dacfa0c40",
+        "name": "Eastern Greenland Time",
+        "code": "America/Scoresbysund",
+        "gmt_offset": -3600,
+        "gmt_offset_name": "UTC-01:00",
+        "abbreviation": "EGT"
+    },
+    {
+        "id": "c05cd78c-abc4-5af7-9ddd-cdf08d29a60b",
+        "name": "Atlantic Standard Time",
+        "code": "America/Thule",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "03d9d845-a3b8-7092-796a-1064503ecb86",
+        "name": "Atlantic Standard Time",
+        "code": "America/Grenada",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "2297f2d5-215e-ce89-2654-3fcc4b421c22",
+        "name": "Atlantic Standard Time",
+        "code": "America/Guadeloupe",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "fec65c2d-2381-4269-d83f-c2200aab0c3c",
+        "name": "Chamorro Standard Time",
+        "code": "Pacific/Guam",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "CHST"
+    },
+    {
+        "id": "d3e7a85e-0a0b-8b45-a72f-9129d65e121b",
+        "name": "Central Standard Time (North America",
+        "code": "America/Guatemala",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "c03e2431-e44a-ac53-68b4-c620d5f6b853",
+        "name": "Greenwich Mean Time",
+        "code": "Europe/Guernsey",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "9cafa0ad-c195-4867-3d19-8417cd79adff",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Conakry",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "e829b77f-d8f1-48dc-2643-27ab75509003",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Bissau",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "0128ad0c-52b3-ee52-6161-250c5ae41b09",
+        "name": "Guyana Time",
+        "code": "America/Guyana",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "GYT"
+    },
+    {
+        "id": "bcad998a-ee6b-5f67-3c49-f082950a23f0",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Port-au-Prince",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "a7f73fa6-fc37-8287-4e7e-7b7993dc4b19",
+        "name": "Central Standard Time (North America",
+        "code": "America/Tegucigalpa",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "5c9ebf4a-ab40-b7b8-a63d-b991f46d59ac",
+        "name": "Hong Kong Time",
+        "code": "Asia/Hong_Kong",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "HKT"
+    },
+    {
+        "id": "fa543d66-0a13-5b1e-0d80-ff97fc2ffad3",
+        "name": "Central European Time",
+        "code": "Europe/Budapest",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "da4e6dc1-4140-94f5-6a9b-8e96618d2031",
+        "name": "Greenwich Mean Time",
+        "code": "Atlantic/Reykjavik",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "781ce87f-55c8-9926-e537-95a9a2098322",
+        "name": "Indian Standard Time",
+        "code": "Asia/Kolkata",
+        "gmt_offset": 19800,
+        "gmt_offset_name": "UTC+05:30",
+        "abbreviation": "IST"
+    },
+    {
+        "id": "699ea136-8c91-ae6e-7e5a-2216321c6d57",
+        "name": "Western Indonesian Time",
+        "code": "Asia/Jakarta",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "WIB"
+    },
+    {
+        "id": "9aa20f8d-3a23-4f47-d30f-304f15a5df23",
+        "name": "Eastern Indonesian Time",
+        "code": "Asia/Jayapura",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "WIT"
+    },
+    {
+        "id": "00c1b922-e82b-846f-b099-8fefa34706b4",
+        "name": "Central Indonesia Time",
+        "code": "Asia/Makassar",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "WITA"
+    },
+    {
+        "id": "e224ca94-7c07-aadd-71ab-7545c05359ca",
+        "name": "Western Indonesian Time",
+        "code": "Asia/Pontianak",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "WIB"
+    },
+    {
+        "id": "1c0f6c49-afcc-2248-4fe1-c17f553498cc",
+        "name": "Iran Daylight Time",
+        "code": "Asia/Tehran",
+        "gmt_offset": 12600,
+        "gmt_offset_name": "UTC+03:30",
+        "abbreviation": "IRDT"
+    },
+    {
+        "id": "601efc6d-44c9-1bff-98f1-1883782770bc",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Baghdad",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "8bed53e5-ef30-0308-711a-df2ad19333fd",
+        "name": "Greenwich Mean Time",
+        "code": "Europe/Dublin",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "f842d201-42cb-a06a-28f4-81c8cce3dd9f",
+        "name": "Israel Standard Time",
+        "code": "Asia/Jerusalem",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "IST"
+    },
+    {
+        "id": "6a5576ae-b7a6-5451-b5e7-75cd4941de32",
+        "name": "Central European Time",
+        "code": "Europe/Rome",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "e47b324b-9668-1d94-4c15-86a517c6d05e",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Jamaica",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "48e76fa2-960d-27a9-58cb-66f96ebc2129",
+        "name": "Japan Standard Time",
+        "code": "Asia/Tokyo",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "JST"
+    },
+    {
+        "id": "cee88c3c-5783-a140-3c94-1d6a0582beb9",
+        "name": "Greenwich Mean Time",
+        "code": "Europe/Jersey",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "25df39ff-a7af-ce56-8cfe-33f9b05723d7",
+        "name": "Eastern European Time",
+        "code": "Asia/Amman",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "5fef1f03-b79a-608c-e897-2d87b2ec44d3",
+        "name": "Alma-Ata Time[1",
+        "code": "Asia/Almaty",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "ALMT"
+    },
+    {
+        "id": "e4590b8e-0ebf-23f8-c3fb-a8f8d251c538",
+        "name": "Aqtobe Time",
+        "code": "Asia/Aqtau",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "AQTT"
+    },
+    {
+        "id": "57911d45-765e-fc31-2541-b74658244f17",
+        "name": "Aqtobe Time",
+        "code": "Asia/Aqtobe",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "AQTT"
+    },
+    {
+        "id": "9f908e3c-d6d3-b131-2cb5-50e4a9b31ef4",
+        "name": "Moscow Daylight Time+1",
+        "code": "Asia/Atyrau",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "MSD+1"
+    },
+    {
+        "id": "2fb77ad1-cf71-6382-0742-135afadc6c41",
+        "name": "Oral Time",
+        "code": "Asia/Oral",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "ORAT"
+    },
+    {
+        "id": "e658fad1-8c4b-5383-e720-778c932409b5",
+        "name": "Qyzylorda Summer Time",
+        "code": "Asia/Qostanay",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "QYZST"
+    },
+    {
+        "id": "d1542782-9ecc-7e1b-eecc-150dedf9e000",
+        "name": "Qyzylorda Summer Time",
+        "code": "Asia/Qyzylorda",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "QYZT"
+    },
+    {
+        "id": "fa13d83c-c7d7-a45c-c7b4-04b63cb1464e",
+        "name": "East Africa Time",
+        "code": "Africa/Nairobi",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "b90e17df-4fd2-69e4-44a4-620983ee96c3",
+        "name": "Phoenix Island Time",
+        "code": "Pacific/Enderbury",
+        "gmt_offset": 46800,
+        "gmt_offset_name": "UTC+13:00",
+        "abbreviation": "PHOT"
+    },
+    {
+        "id": "fc23e0a5-698c-d0c0-64d9-d50aca7dae9c",
+        "name": "Line Islands Time",
+        "code": "Pacific/Kiritimati",
+        "gmt_offset": 50400,
+        "gmt_offset_name": "UTC+14:00",
+        "abbreviation": "LINT"
+    },
+    {
+        "id": "07518cc1-5ea5-dbcd-56ff-50dc592b912a",
+        "name": "Gilbert Island Time",
+        "code": "Pacific/Tarawa",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "GILT"
+    },
+    {
+        "id": "ef58b851-9483-ec34-8ac1-8620e4edce51",
+        "name": "Central European Time",
+        "code": "Europe/Belgrade",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "3b636066-b551-c9eb-54d3-71346be503fb",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Kuwait",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "84467ccb-b59a-ad22-80b7-f50130d0e89f",
+        "name": "Kyrgyzstan Time",
+        "code": "Asia/Bishkek",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "KGT"
+    },
+    {
+        "id": "cdae82b5-46ad-d18c-1faa-806a7b822b61",
+        "name": "Indochina Time",
+        "code": "Asia/Vientiane",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "ICT"
+    },
+    {
+        "id": "fbb61deb-16e6-61d1-72b8-04212a2f8d04",
+        "name": "Eastern European Time",
+        "code": "Europe/Riga",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "38310dfe-86ab-453c-bc6a-885be973db85",
+        "name": "Eastern European Time",
+        "code": "Asia/Beirut",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "9baef8ef-85c3-41a1-6f8a-c8a77ee51639",
+        "name": "South African Standard Time",
+        "code": "Africa/Maseru",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "SAST"
+    },
+    {
+        "id": "8df3b823-22e7-dc16-20b8-80f3ee4e9710",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Monrovia",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "277d57f3-7634-0508-0056-6165472ce756",
+        "name": "Eastern European Time",
+        "code": "Africa/Tripoli",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "bcc95a2c-4f8e-8772-0145-8a12daeced50",
+        "name": "Central European Time",
+        "code": "Europe/Vaduz",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "a0ad94b7-3202-28e5-a099-cdf221e89868",
+        "name": "Eastern European Time",
+        "code": "Europe/Vilnius",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "704ce6dd-c60b-f551-13ac-559cdf5a55f1",
+        "name": "Central European Time",
+        "code": "Europe/Luxembourg",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "8427af39-a0e4-2586-1124-73d9e90d03bc",
+        "name": "China Standard Time",
+        "code": "Asia/Macau",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "d307f0ab-454e-3cd9-b705-a1412adfee64",
+        "name": "East Africa Time",
+        "code": "Indian/Antananarivo",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "c1b7c5e1-065a-67c9-4d89-c37a33fef516",
+        "name": "Central Africa Time",
+        "code": "Africa/Blantyre",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "8729c8ed-a1b9-f178-3654-1e766fbebc35",
+        "name": "Malaysia Time",
+        "code": "Asia/Kuala_Lumpur",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "MYT"
+    },
+    {
+        "id": "4493a3f2-8aa1-cfab-5ee9-a7b19e0bca01",
+        "name": "Malaysia Time",
+        "code": "Asia/Kuching",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "MYT"
+    },
+    {
+        "id": "f3484df1-4467-c021-1913-873d1bfc08b1",
+        "name": "Maldives Time",
+        "code": "Indian/Maldives",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "MVT"
+    },
+    {
+        "id": "6ec17cee-1d4e-2674-8bf3-1a1a9d7c4abf",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Bamako",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "f3d4aa48-0955-2e0b-1837-9b2389efb596",
+        "name": "Central European Time",
+        "code": "Europe/Malta",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "f3e43da1-8ad4-bfc4-8190-fd67b750a8ca",
+        "name": "Greenwich Mean Time",
+        "code": "Europe/Isle_of_Man",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "de7202d2-720e-e4d2-4971-deea497b9a1d",
+        "name": "Marshall Islands Time",
+        "code": "Pacific/Kwajalein",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "MHT"
+    },
+    {
+        "id": "a143b64b-74ff-c144-3bf0-db1311ae844f",
+        "name": "Marshall Islands Time",
+        "code": "Pacific/Majuro",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "MHT"
+    },
+    {
+        "id": "bd28d756-717d-83bf-21ce-bdc300c8448a",
+        "name": "Atlantic Standard Time",
+        "code": "America/Martinique",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "bc4e3b84-903f-9b33-6beb-8310e7200163",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Nouakchott",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "cd2cb461-8149-7d7a-c362-9f1fa08b9f22",
+        "name": "Mauritius Time",
+        "code": "Indian/Mauritius",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "MUT"
+    },
+    {
+        "id": "1f0edebc-a749-92ac-4324-00d00b6445db",
+        "name": "East Africa Time",
+        "code": "Indian/Mayotte",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "6db78344-8065-9497-b900-42188bd77c14",
+        "name": "Central Standard Time (North America",
+        "code": "America/Bahia_Banderas",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "37083c06-accf-5daf-212f-c7191c755e2f",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Cancun",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "d3c0a236-5848-4b7f-5e96-b3b568b30ff8",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Chihuahua",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "d622b64a-9a60-e0d9-962b-6d1e5367aed7",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Hermosillo",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "d6457d12-c0fd-f0cf-fbeb-7a82955d860a",
+        "name": "Central Standard Time (North America",
+        "code": "America/Matamoros",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "4426e02d-ec92-72d3-f994-309f81fd23f9",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Mazatlan",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "fd963cbe-b625-2ac9-1fc9-7ca787ad4ba5",
+        "name": "Central Standard Time (North America",
+        "code": "America/Merida",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "4febf0d7-25b5-a4f9-a557-48765721fa72",
+        "name": "Central Standard Time (North America",
+        "code": "America/Mexico_City",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "06d34eb7-823f-f8cd-e6da-4ff2a1a9e464",
+        "name": "Central Standard Time (North America",
+        "code": "America/Monterrey",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "7d77c42e-66f4-2951-de3e-fbcde72d566c",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Ojinaga",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "1ca3d51a-5733-ad0c-f0d3-9bbb929219c2",
+        "name": "Pacific Standard Time (North America",
+        "code": "America/Tijuana",
+        "gmt_offset": -28800,
+        "gmt_offset_name": "UTC-08:00",
+        "abbreviation": "PST"
+    },
+    {
+        "id": "3f34623a-c07e-2b01-f90c-7548dd5d6340",
+        "name": "Chuuk Time",
+        "code": "Pacific/Chuuk",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "CHUT"
+    },
+    {
+        "id": "6e56c0d7-75e0-0511-1219-84bed8b9fc42",
+        "name": "Kosrae Time",
+        "code": "Pacific/Kosrae",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "KOST"
+    },
+    {
+        "id": "a7a3dec1-4359-16c8-4631-320b513e5212",
+        "name": "Pohnpei Standard Time",
+        "code": "Pacific/Pohnpei",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "PONT"
+    },
+    {
+        "id": "763ce276-e36a-fcec-5ee2-fd1da7f4b39d",
+        "name": "Eastern European Time",
+        "code": "Europe/Chisinau",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "7580abae-e4eb-dd47-7a07-047c341edf3f",
+        "name": "Central European Time",
+        "code": "Europe/Monaco",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "9e1e4fef-5c22-5f6f-c4d5-fd055697127d",
+        "name": "Choibalsan Standard Time",
+        "code": "Asia/Choibalsan",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "CHOT"
+    },
+    {
+        "id": "1834e43d-ca0a-8a06-9c06-0bb34a56e83e",
+        "name": "Hovd Time",
+        "code": "Asia/Hovd",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "HOVT"
+    },
+    {
+        "id": "7f9a362c-277b-392d-298d-70e8361ca8a1",
+        "name": "Ulaanbaatar Standard Time",
+        "code": "Asia/Ulaanbaatar",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "ULAT"
+    },
+    {
+        "id": "935876f8-2639-6943-1ad6-17713c820e7e",
+        "name": "Central European Time",
+        "code": "Europe/Podgorica",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "40fd6b7a-187b-027e-f878-6d8a7bfc63dc",
+        "name": "Atlantic Standard Time",
+        "code": "America/Montserrat",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "4ca96d8b-8bd0-26f7-66b4-14bed765b7c6",
+        "name": "Western European Summer Time",
+        "code": "Africa/Casablanca",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WEST"
+    },
+    {
+        "id": "7a5f0a12-d114-5867-c66f-def1fe25eef2",
+        "name": "Central Africa Time",
+        "code": "Africa/Maputo",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "e521187c-fe3e-291b-aa3f-c6cde87b7863",
+        "name": "Myanmar Standard Time",
+        "code": "Asia/Yangon",
+        "gmt_offset": 23400,
+        "gmt_offset_name": "UTC+06:30",
+        "abbreviation": "MMT"
+    },
+    {
+        "id": "959ce8f3-f590-0c77-8449-58442d8809bc",
+        "name": "West Africa Summer Time",
+        "code": "Africa/Windhoek",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "WAST"
+    },
+    {
+        "id": "b527ff7a-940a-1ae6-d463-2532e8c47002",
+        "name": "Nauru Time",
+        "code": "Pacific/Nauru",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "NRT"
+    },
+    {
+        "id": "2fe36a36-62f6-0237-8f36-0867fd5a12c4",
+        "name": "Nepal Time",
+        "code": "Asia/Kathmandu",
+        "gmt_offset": 20700,
+        "gmt_offset_name": "UTC+05:45",
+        "abbreviation": "NPT"
+    },
+    {
+        "id": "5bb9fd02-576b-2db4-3f3d-93761aa8e1ac",
+        "name": "Central European Time",
+        "code": "Europe/Amsterdam",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "6a51cbf9-098f-8e65-c7e4-ecf0cd1859cb",
+        "name": "New Caledonia Time",
+        "code": "Pacific/Noumea",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "NCT"
+    },
+    {
+        "id": "75b0ffc6-baf5-4973-a622-5af2b68b5a95",
+        "name": "New Zealand Daylight Time",
+        "code": "Pacific/Auckland",
+        "gmt_offset": 46800,
+        "gmt_offset_name": "UTC+13:00",
+        "abbreviation": "NZDT"
+    },
+    {
+        "id": "4f7e0b3f-1bb1-1c46-66f3-7472c6edd317",
+        "name": "Chatham Standard Time",
+        "code": "Pacific/Chatham",
+        "gmt_offset": 49500,
+        "gmt_offset_name": "UTC+13:45",
+        "abbreviation": "CHAST"
+    },
+    {
+        "id": "245ae325-9c1e-2e9b-40b6-96989f4ca2db",
+        "name": "Central Standard Time (North America",
+        "code": "America/Managua",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "84eb53e0-dce2-8447-2c96-4a6d48275443",
+        "name": "West Africa Time",
+        "code": "Africa/Niamey",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "436bf3df-f70f-5544-b0a6-c75795564cd6",
+        "name": "West Africa Time",
+        "code": "Africa/Lagos",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WAT"
+    },
+    {
+        "id": "0c5140a6-f257-7760-834f-6013c71c8959",
+        "name": "Niue Time",
+        "code": "Pacific/Niue",
+        "gmt_offset": -39600,
+        "gmt_offset_name": "UTC-11:00",
+        "abbreviation": "NUT"
+    },
+    {
+        "id": "63fa9dfe-d1f1-befa-4e29-b335943171c4",
+        "name": "Norfolk Time",
+        "code": "Pacific/Norfolk",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "NFT"
+    },
+    {
+        "id": "2f9b87f7-1304-85b6-c48d-dc89f1504863",
+        "name": "Korea Standard Time",
+        "code": "Asia/Pyongyang",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "KST"
+    },
+    {
+        "id": "c0abb70a-ac6b-7ac5-0e5f-29bca51ed494",
+        "name": "Central European Time",
+        "code": "Europe/Skopje",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "33e8c6fd-a774-4f13-fae6-db2e3cee9235",
+        "name": "Chamorro Standard Time",
+        "code": "Pacific/Saipan",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "ChST"
+    },
+    {
+        "id": "1ce4e802-57fd-b179-4352-209b27529525",
+        "name": "Gulf Standard Time",
+        "code": "Asia/Muscat",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "GST"
+    },
+    {
+        "id": "76c30a1d-f3f7-643c-7020-e800be448b69",
+        "name": "Pakistan Standard Time",
+        "code": "Asia/Karachi",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "PKT"
+    },
+    {
+        "id": "a95a021d-8747-7ef2-ce68-0dc0336b30f2",
+        "name": "Palau Time",
+        "code": "Pacific/Palau",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "PWT"
+    },
+    {
+        "id": "c5b16195-ff3c-b81e-3d2d-e00fdbf83f3e",
+        "name": "Eastern European Time",
+        "code": "Asia/Gaza",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "2baaa2ac-4c6f-7268-8429-1068e33b40dd",
+        "name": "Eastern European Time",
+        "code": "Asia/Hebron",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "e9c02e62-ac3c-43e6-ad67-4b8549cd62a6",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Panama",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "1fd517db-9b5d-0c1c-33ea-e9d67963c627",
+        "name": "Bougainville Standard Time[6",
+        "code": "Pacific/Bougainville",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "BST"
+    },
+    {
+        "id": "fa6d097a-f460-eca4-10eb-39c100197d0a",
+        "name": "Papua New Guinea Time",
+        "code": "Pacific/Port_Moresby",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "PGT"
+    },
+    {
+        "id": "ba2d74fa-dbe5-167d-aeab-0b3284b627f8",
+        "name": "Paraguay Summer Time",
+        "code": "America/Asuncion",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "PYST"
+    },
+    {
+        "id": "227aeed4-dca5-469a-13eb-846f1d1d13fa",
+        "name": "Peru Time",
+        "code": "America/Lima",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "PET"
+    },
+    {
+        "id": "34b762cd-db29-c089-454a-84015cf4ce3b",
+        "name": "Philippine Time",
+        "code": "Asia/Manila",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "PHT"
+    },
+    {
+        "id": "45a1c597-a6ec-7b20-85c4-6fafdd68f7cb",
+        "name": "Pacific Standard Time (North America",
+        "code": "Pacific/Pitcairn",
+        "gmt_offset": -28800,
+        "gmt_offset_name": "UTC-08:00",
+        "abbreviation": "PST"
+    },
+    {
+        "id": "7af48e7d-1daa-66af-1ea3-9dcdfc135472",
+        "name": "Central European Time",
+        "code": "Europe/Warsaw",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "f5fe6f57-0c7d-37ef-737c-02641f8e2804",
+        "name": "Azores Standard Time",
+        "code": "Atlantic/Azores",
+        "gmt_offset": -3600,
+        "gmt_offset_name": "UTC-01:00",
+        "abbreviation": "AZOT"
+    },
+    {
+        "id": "83e9f42a-a836-df98-15a6-420eb949b37d",
+        "name": "Western European Time",
+        "code": "Atlantic/Madeira",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "WET"
+    },
+    {
+        "id": "1960f0bb-5f35-2bd5-4c36-e20517082c7c",
+        "name": "Western European Time",
+        "code": "Europe/Lisbon",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "WET"
+    },
+    {
+        "id": "b43a0f77-8fb0-9689-31ef-2d9f2a83f9ef",
+        "name": "Atlantic Standard Time",
+        "code": "America/Puerto_Rico",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "3a6e4884-757d-1548-da40-ec02d48ff074",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Qatar",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "494f076e-cb20-5bfa-8f2c-5133d828196e",
+        "name": "Réunion Time",
+        "code": "Indian/Reunion",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "RET"
+    },
+    {
+        "id": "dba4cb7d-9c68-3527-63d2-690963575aa0",
+        "name": "Eastern European Time",
+        "code": "Europe/Bucharest",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "dded6ba2-8a67-6a89-cb0f-15f65059bd97",
+        "name": "Anadyr Time[4",
+        "code": "Asia/Anadyr",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "ANAT"
+    },
+    {
+        "id": "dca3af6e-6e03-ada3-9aa3-11803417b7bb",
+        "name": "Krasnoyarsk Time",
+        "code": "Asia/Barnaul",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "KRAT"
+    },
+    {
+        "id": "bf772c41-2f72-f2a8-f20f-255e6c32764f",
+        "name": "Yakutsk Time",
+        "code": "Asia/Chita",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "YAKT"
+    },
+    {
+        "id": "0b8f16ce-88a9-9ccd-6c81-6506788b6054",
+        "name": "Irkutsk Time",
+        "code": "Asia/Irkutsk",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "IRKT"
+    },
+    {
+        "id": "f31c9bfb-566f-70f6-e41c-604f45c9cffe",
+        "name": "Kamchatka Time",
+        "code": "Asia/Kamchatka",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "PETT"
+    },
+    {
+        "id": "5261b9c1-f146-aa91-a7d9-12cce65b2cd8",
+        "name": "Yakutsk Time",
+        "code": "Asia/Khandyga",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "YAKT"
+    },
+    {
+        "id": "d6da8c72-e000-582c-b182-8b4d735b6674",
+        "name": "Krasnoyarsk Time",
+        "code": "Asia/Krasnoyarsk",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "KRAT"
+    },
+    {
+        "id": "91780233-80e1-336d-de1e-12054d5dbbd6",
+        "name": "Magadan Time",
+        "code": "Asia/Magadan",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "MAGT"
+    },
+    {
+        "id": "d48959a4-e294-45dd-72f7-53952aab2494",
+        "name": "Krasnoyarsk Time",
+        "code": "Asia/Novokuznetsk",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "KRAT"
+    },
+    {
+        "id": "0c1efcfb-a2c2-aaf5-8b68-099165663c98",
+        "name": "Novosibirsk Time",
+        "code": "Asia/Novosibirsk",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "NOVT"
+    },
+    {
+        "id": "6dcf882b-5b22-9fad-7ec1-d42d5e4aca04",
+        "name": "Omsk Time",
+        "code": "Asia/Omsk",
+        "gmt_offset": 21600,
+        "gmt_offset_name": "UTC+06:00",
+        "abbreviation": "OMST"
+    },
+    {
+        "id": "b35d21b0-bab5-9423-8475-8aa172a301a9",
+        "name": "Sakhalin Island Time",
+        "code": "Asia/Sakhalin",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "SAKT"
+    },
+    {
+        "id": "f5128fbe-e0b5-e03f-7eb6-6d30fdc7729d",
+        "name": "Srednekolymsk Time",
+        "code": "Asia/Srednekolymsk",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "SRET"
+    },
+    {
+        "id": "a17bfbe4-5d97-8f34-8d4c-78c9a7f411d6",
+        "name": "Moscow Daylight Time+3",
+        "code": "Asia/Tomsk",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "MSD+3"
+    },
+    {
+        "id": "7b2bb7b4-b032-c8c9-e3ae-96b88136ce05",
+        "name": "Vladivostok Time",
+        "code": "Asia/Ust-Nera",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "VLAT"
+    },
+    {
+        "id": "58db5ba2-9c01-7afa-b059-396c22e8cf3b",
+        "name": "Vladivostok Time",
+        "code": "Asia/Vladivostok",
+        "gmt_offset": 36000,
+        "gmt_offset_name": "UTC+10:00",
+        "abbreviation": "VLAT"
+    },
+    {
+        "id": "2a2fcfe7-da4c-1daa-c1a6-b91d136eb3c9",
+        "name": "Yakutsk Time",
+        "code": "Asia/Yakutsk",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "YAKT"
+    },
+    {
+        "id": "8dcb9aa4-cd05-6786-ab0f-ca6c76ad121b",
+        "name": "Yekaterinburg Time",
+        "code": "Asia/Yekaterinburg",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "YEKT"
+    },
+    {
+        "id": "b32c9dab-1c5c-14bf-af31-1d0d112447ec",
+        "name": "Samara Time",
+        "code": "Europe/Astrakhan",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "SAMT"
+    },
+    {
+        "id": "cdb4958b-723a-391b-6140-f7eb5745c00a",
+        "name": "Eastern European Time",
+        "code": "Europe/Kaliningrad",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "e46b3540-a73d-f70f-97ed-1dcf709663e8",
+        "name": "Moscow Time",
+        "code": "Europe/Kirov",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "MSK"
+    },
+    {
+        "id": "ec0ba92c-0702-ed46-64f2-238d56edd1b4",
+        "name": "Moscow Time",
+        "code": "Europe/Moscow",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "MSK"
+    },
+    {
+        "id": "1edbeae5-924e-9969-eb15-9cdddb2d55d4",
+        "name": "Samara Time",
+        "code": "Europe/Samara",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "SAMT"
+    },
+    {
+        "id": "96829c3c-5b3f-0ac3-5d6c-52e230909e7d",
+        "name": "Moscow Daylight Time+4",
+        "code": "Europe/Saratov",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "MSD"
+    },
+    {
+        "id": "99fda19f-8c09-0bac-ddca-c89d3af8cfcf",
+        "name": "Samara Time",
+        "code": "Europe/Ulyanovsk",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "SAMT"
+    },
+    {
+        "id": "c15b365c-9505-8aa5-edb4-34fcbc0c76a5",
+        "name": "Moscow Standard Time",
+        "code": "Europe/Volgograd",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "MSK"
+    },
+    {
+        "id": "2c340631-7b56-b3be-1a88-2c7ee817d9c0",
+        "name": "Central Africa Time",
+        "code": "Africa/Kigali",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "81a6f475-4658-6e2c-5cea-f7269d4cd129",
+        "name": "Greenwich Mean Time",
+        "code": "Atlantic/St_Helena",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "bac37ab9-d2f6-0f40-2d85-d24e8f697658",
+        "name": "Atlantic Standard Time",
+        "code": "America/St_Kitts",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "6b0f311a-6762-5ae7-add3-b4837a22dcb8",
+        "name": "Atlantic Standard Time",
+        "code": "America/St_Lucia",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "49756abb-8f41-5368-f57d-1b25d07df6bb",
+        "name": "Pierre & Miquelon Daylight Time",
+        "code": "America/Miquelon",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "PMDT"
+    },
+    {
+        "id": "b56909db-a52d-5a03-3c93-8de32999458d",
+        "name": "Atlantic Standard Time",
+        "code": "America/St_Vincent",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "3d466ac4-f49f-8600-a6bb-85a678c4d748",
+        "name": "Atlantic Standard Time",
+        "code": "America/St_Barthelemy",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "b45379e4-7deb-5497-a260-6fc517cdd76a",
+        "name": "Atlantic Standard Time",
+        "code": "America/Marigot",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "b47bff57-e52e-7596-6693-aa151ba3ba45",
+        "name": "West Samoa Time",
+        "code": "Pacific/Apia",
+        "gmt_offset": 50400,
+        "gmt_offset_name": "UTC+14:00",
+        "abbreviation": "WST"
+    },
+    {
+        "id": "d03b6d00-06c8-2cf2-5731-b6673015f6bd",
+        "name": "Central European Time",
+        "code": "Europe/San_Marino",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "aa3ff8ac-5d5d-37be-06b3-1fe6dc9e5936",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Sao_Tome",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "10ea1cdd-11ea-b5e3-0018-107cabc07026",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Riyadh",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "72e60dfa-245f-4a56-9221-ede34a5b40f4",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Dakar",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "b50f557d-305f-61bb-3a69-76e4fd761411",
+        "name": "Seychelles Time",
+        "code": "Indian/Mahe",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "SCT"
+    },
+    {
+        "id": "b2e74fc6-d024-3da9-5344-c4ab10cdea13",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Freetown",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "c904bc4a-5abb-c90b-2322-793dfa90c2bb",
+        "name": "Singapore Time",
+        "code": "Asia/Singapore",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "SGT"
+    },
+    {
+        "id": "503c32ea-ac2f-23e0-b184-8bfa89774d4b",
+        "name": "Central European Time",
+        "code": "Europe/Bratislava",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "418cf444-8585-0241-4c5e-d273669d8968",
+        "name": "Central European Time",
+        "code": "Europe/Ljubljana",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "e7d57eac-d2ef-5b9c-e077-40a5eb0d3821",
+        "name": "Solomon Islands Time",
+        "code": "Pacific/Guadalcanal",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "SBT"
+    },
+    {
+        "id": "36c4d120-08dd-5bd9-2cdf-a26f2323b2a3",
+        "name": "East Africa Time",
+        "code": "Africa/Mogadishu",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "90b8c3a4-f1bc-2708-f17b-46ed62538043",
+        "name": "South African Standard Time",
+        "code": "Africa/Johannesburg",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "SAST"
+    },
+    {
+        "id": "5d21bce0-e6eb-8cab-1393-ffffbfc27941",
+        "name": "South Georgia and the South Sandwich Islands Time",
+        "code": "Atlantic/South_Georgia",
+        "gmt_offset": -7200,
+        "gmt_offset_name": "UTC-02:00",
+        "abbreviation": "GST"
+    },
+    {
+        "id": "4d910a87-25a5-7c65-bde7-79804f386b1a",
+        "name": "Korea Standard Time",
+        "code": "Asia/Seoul",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "KST"
+    },
+    {
+        "id": "7b745703-baa6-adf6-275e-752048e961a4",
+        "name": "East Africa Time",
+        "code": "Africa/Juba",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "2f9801f3-ad0f-eea7-9b79-c96fae4adce2",
+        "name": "Central European Time",
+        "code": "Africa/Ceuta",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "e8e646ef-6596-8ad7-36f4-aa9ee891093d",
+        "name": "Western European Time",
+        "code": "Atlantic/Canary",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "WET"
+    },
+    {
+        "id": "971b64ad-987b-7ad1-7501-8ac02b389c1b",
+        "name": "Central European Time",
+        "code": "Europe/Madrid",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "7ad98867-ee7c-21a9-9300-37d6cd6af598",
+        "name": "Indian Standard Time",
+        "code": "Asia/Colombo",
+        "gmt_offset": 19800,
+        "gmt_offset_name": "UTC+05:30",
+        "abbreviation": "IST"
+    },
+    {
+        "id": "0909c60f-1eb4-cd5b-38b9-60cf5aaa534f",
+        "name": "Eastern African Time",
+        "code": "Africa/Khartoum",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "e0daf34c-c697-ad4f-2004-64b3b798f04b",
+        "name": "Suriname Time",
+        "code": "America/Paramaribo",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "SRT"
+    },
+    {
+        "id": "5368e79e-a1ba-6b1b-a849-4dae36e874f4",
+        "name": "Central European Time",
+        "code": "Arctic/Longyearbyen",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "5cecf753-86ce-acb8-279f-c32d13202a0f",
+        "name": "Central European Time",
+        "code": "Europe/Stockholm",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "2150d066-fad6-ecda-c0bc-1d1befc92841",
+        "name": "Central European Time",
+        "code": "Europe/Zurich",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "3546cae6-677c-04a4-2a8b-064fcbdf093d",
+        "name": "Eastern European Time",
+        "code": "Asia/Damascus",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "ca697107-af2f-14d3-edab-22b5268c4790",
+        "name": "China Standard Time",
+        "code": "Asia/Taipei",
+        "gmt_offset": 28800,
+        "gmt_offset_name": "UTC+08:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "8eccd36e-a151-379f-442a-5e2f85fbb36d",
+        "name": "Tajikistan Time",
+        "code": "Asia/Dushanbe",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "TJT"
+    },
+    {
+        "id": "32a66fa1-20d1-9fd2-e548-5d60ca07ab02",
+        "name": "East Africa Time",
+        "code": "Africa/Dar_es_Salaam",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "14d588f0-68b3-0aef-6ca5-c0fe3e6dd599",
+        "name": "Indochina Time",
+        "code": "Asia/Bangkok",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "ICT"
+    },
+    {
+        "id": "0fb9eb3c-11f0-a6f5-9eaf-18842f0e069d",
+        "name": "Eastern Standard Time (North America)",
+        "code": "America/Nassau",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "a0962429-765e-de63-bc1c-61ed9f0ff650",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Banjul",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "ad6a5c31-301d-b645-b82a-d977740b432b",
+        "name": "Timor Leste Time",
+        "code": "Asia/Dili",
+        "gmt_offset": 32400,
+        "gmt_offset_name": "UTC+09:00",
+        "abbreviation": "TLT"
+    },
+    {
+        "id": "a5b30c86-a4d6-cc6a-b8b6-94fd2a4a5864",
+        "name": "Greenwich Mean Time",
+        "code": "Africa/Lome",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "25e46db5-2ef8-e20e-45a3-6714aeddf92c",
+        "name": "Tokelau Time",
+        "code": "Pacific/Fakaofo",
+        "gmt_offset": 46800,
+        "gmt_offset_name": "UTC+13:00",
+        "abbreviation": "TKT"
+    },
+    {
+        "id": "d6fdd198-3e89-f29f-4fc5-d6fdb473b85c",
+        "name": "Tonga Time",
+        "code": "Pacific/Tongatapu",
+        "gmt_offset": 46800,
+        "gmt_offset_name": "UTC+13:00",
+        "abbreviation": "TOT"
+    },
+    {
+        "id": "797d028b-9863-c6e4-14f0-c1b3819734f4",
+        "name": "Atlantic Standard Time",
+        "code": "America/Port_of_Spain",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "a4264667-8781-db9d-203b-10fdccdc01a3",
+        "name": "Central European Time",
+        "code": "Africa/Tunis",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "1f4fd974-1255-1015-74cd-8aff723d326b",
+        "name": "Eastern European Time",
+        "code": "Europe/Istanbul",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "2637eacf-628f-9f8d-b202-53ad65107a41",
+        "name": "Turkmenistan Time",
+        "code": "Asia/Ashgabat",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "TMT"
+    },
+    {
+        "id": "d78bbc12-1b7e-36db-8b86-e61855855f51",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Grand_Turk",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "c15dc338-c21a-e732-c1e8-85d612dfb656",
+        "name": "Tuvalu Time",
+        "code": "Pacific/Funafuti",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "TVT"
+    },
+    {
+        "id": "ca630497-f7bb-a5fa-5f40-f7fdea0e3a0b",
+        "name": "East Africa Time",
+        "code": "Africa/Kampala",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "EAT"
+    },
+    {
+        "id": "b884fcd8-f27c-8a62-cdba-ce3b1add548f",
+        "name": "Eastern European Time",
+        "code": "Europe/Kiev",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "0ba43153-6c1e-2574-9286-cc3242dfc8fa",
+        "name": "Moscow Time",
+        "code": "Europe/Simferopol",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "MSK"
+    },
+    {
+        "id": "f9cc8eed-7e7a-46d2-654a-f34239f48a4b",
+        "name": "Eastern European Time",
+        "code": "Europe/Uzhgorod",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "f02ff267-d8ad-b324-f908-e9a5a6873f03",
+        "name": "Eastern European Time",
+        "code": "Europe/Zaporozhye",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "EET"
+    },
+    {
+        "id": "f9688dfd-f7ff-9a04-fddd-2f106ade3228",
+        "name": "Gulf Standard Time",
+        "code": "Asia/Dubai",
+        "gmt_offset": 14400,
+        "gmt_offset_name": "UTC+04:00",
+        "abbreviation": "GST"
+    },
+    {
+        "id": "3619d14f-bb18-9fdd-111b-24de652b6fa8",
+        "name": "Greenwich Mean Time",
+        "code": "Europe/London",
+        "gmt_offset": 0,
+        "gmt_offset_name": "UTC±00",
+        "abbreviation": "GMT"
+    },
+    {
+        "id": "a2296b61-cf11-b3b1-0f7e-fb6b6e2b0ea2",
+        "name": "Hawaii–Aleutian Standard Time",
+        "code": "America/Adak",
+        "gmt_offset": -36000,
+        "gmt_offset_name": "UTC-10:00",
+        "abbreviation": "HST"
+    },
+    {
+        "id": "1c0d22b5-82a8-ae1b-70ae-720c7d3d5400",
+        "name": "Alaska Standard Time",
+        "code": "America/Anchorage",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "9978c81a-7abd-2df7-8703-63f3b82f0807",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Boise",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "797d8bd8-89fd-6af0-b6f2-96f065e29d38",
+        "name": "Central Standard Time (North America",
+        "code": "America/Chicago",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "9c6e782c-1675-318b-5d49-c89d029a3891",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Denver",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "e4d31355-6874-45ac-be35-13b788dc8fa6",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Detroit",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "fd28b42a-6b9b-e2fc-0696-f073a578aeb6",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Indianapolis",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "981b7e09-b832-60ea-4dc0-946e917e2c01",
+        "name": "Central Standard Time (North America",
+        "code": "America/Indiana/Knox",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "bb2ddefe-460f-7b24-e76b-a288fd75fc80",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Marengo",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "4481c8f6-373d-2a26-6001-985443f9df52",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Petersburg",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "9c902bfe-6656-59c3-9b51-5d1a8cb6dfeb",
+        "name": "Central Standard Time (North America",
+        "code": "America/Indiana/Tell_City",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "3fec11cd-c409-57c5-e5c8-ab69ca3a688d",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Vevay",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "7ff33728-9f89-60e5-c8f9-03476eeed86e",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Vincennes",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "0d611841-2cdf-6fde-3ce3-cd204b024d22",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Indiana/Winamac",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "2168e1c6-5379-9ab5-194b-dcabce4a4190",
+        "name": "Alaska Standard Time",
+        "code": "America/Juneau",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "58f02f49-b219-9bf2-f32c-84e4f085dae0",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Kentucky/Louisville",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "6dc75faa-6a8b-9140-5eae-d9048aae106f",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/Kentucky/Monticello",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "c5095924-a41a-c815-d5f3-55767d82b1d4",
+        "name": "Pacific Standard Time (North America",
+        "code": "America/Los_Angeles",
+        "gmt_offset": -28800,
+        "gmt_offset_name": "UTC-08:00",
+        "abbreviation": "PST"
+    },
+    {
+        "id": "90fc48d9-3f9c-8e00-b6c6-2a7f28c457ea",
+        "name": "Central Standard Time (North America",
+        "code": "America/Menominee",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "aa7cc6bc-3d48-68a2-edf8-2ce94277ab0e",
+        "name": "Alaska Standard Time",
+        "code": "America/Metlakatla",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "91a5e4a6-39ea-1d19-fe47-cb47488e3a8f",
+        "name": "Eastern Standard Time (North America",
+        "code": "America/New_York",
+        "gmt_offset": -18000,
+        "gmt_offset_name": "UTC-05:00",
+        "abbreviation": "EST"
+    },
+    {
+        "id": "40a95b22-af07-27b0-cfb8-5870e73fd521",
+        "name": "Alaska Standard Time",
+        "code": "America/Nome",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "cd6a655e-6428-2be6-73c2-aed84b32b13a",
+        "name": "Central Standard Time (North America",
+        "code": "America/North_Dakota/Beulah",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "17fab2da-5d59-8302-6ec2-d8467eae032b",
+        "name": "Central Standard Time (North America",
+        "code": "America/North_Dakota/Center",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "a1622f7e-9155-24c1-f82a-64a164e042ab",
+        "name": "Central Standard Time (North America",
+        "code": "America/North_Dakota/New_Salem",
+        "gmt_offset": -21600,
+        "gmt_offset_name": "UTC-06:00",
+        "abbreviation": "CST"
+    },
+    {
+        "id": "29f71b46-6c22-d2fa-5635-a01969c96c8d",
+        "name": "Mountain Standard Time (North America",
+        "code": "America/Phoenix",
+        "gmt_offset": -25200,
+        "gmt_offset_name": "UTC-07:00",
+        "abbreviation": "MST"
+    },
+    {
+        "id": "d6a0784e-7965-e429-a5e4-2102d71eab8b",
+        "name": "Alaska Standard Time",
+        "code": "America/Sitka",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "43044a0d-5bd4-1a71-cfdd-7c1bb08d91bd",
+        "name": "Alaska Standard Time",
+        "code": "America/Yakutat",
+        "gmt_offset": -32400,
+        "gmt_offset_name": "UTC-09:00",
+        "abbreviation": "AKST"
+    },
+    {
+        "id": "8eea1e4a-a263-9703-1403-b156777e9b9d",
+        "name": "Hawaii–Aleutian Standard Time",
+        "code": "Pacific/Honolulu",
+        "gmt_offset": -36000,
+        "gmt_offset_name": "UTC-10:00",
+        "abbreviation": "HST"
+    },
+    {
+        "id": "d3b7e95c-e6bf-c27d-1568-a41ae65939e0",
+        "name": "Samoa Standard Time",
+        "code": "Pacific/Midway",
+        "gmt_offset": -39600,
+        "gmt_offset_name": "UTC-11:00",
+        "abbreviation": "SST"
+    },
+    {
+        "id": "aa765230-9b7e-6099-0b96-49a76d35725e",
+        "name": "Wake Island Time",
+        "code": "Pacific/Wake",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "WAKT"
+    },
+    {
+        "id": "10890e57-78da-8f30-0006-cbc3cb0dbfa3",
+        "name": "Uruguay Standard Time",
+        "code": "America/Montevideo",
+        "gmt_offset": -10800,
+        "gmt_offset_name": "UTC-03:00",
+        "abbreviation": "UYT"
+    },
+    {
+        "id": "5b89bb72-dca2-c57e-0829-e57d7e1c4231",
+        "name": "Uzbekistan Time",
+        "code": "Asia/Samarkand",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "UZT"
+    },
+    {
+        "id": "b9ff0d35-c66d-5fc0-138e-06f8be257117",
+        "name": "Uzbekistan Time",
+        "code": "Asia/Tashkent",
+        "gmt_offset": 18000,
+        "gmt_offset_name": "UTC+05:00",
+        "abbreviation": "UZT"
+    },
+    {
+        "id": "5d614705-625d-a3b0-4b31-e3e731722545",
+        "name": "Vanuatu Time",
+        "code": "Pacific/Efate",
+        "gmt_offset": 39600,
+        "gmt_offset_name": "UTC+11:00",
+        "abbreviation": "VUT"
+    },
+    {
+        "id": "88a8232b-8902-8288-b3a1-c3161d1ac79a",
+        "name": "Central European Time",
+        "code": "Europe/Vatican",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "CET"
+    },
+    {
+        "id": "ca48baf7-aafe-45db-9aa1-7399992fe28e",
+        "name": "Venezuelan Standard Time",
+        "code": "America/Caracas",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "VET"
+    },
+    {
+        "id": "703c11f3-f25c-26a3-34b1-339b9f8f9e36",
+        "name": "Indochina Time",
+        "code": "Asia/Ho_Chi_Minh",
+        "gmt_offset": 25200,
+        "gmt_offset_name": "UTC+07:00",
+        "abbreviation": "ICT"
+    },
+    {
+        "id": "56cff2d0-a60b-8a3e-3329-97106928f8ee",
+        "name": "Atlantic Standard Time",
+        "code": "America/Tortola",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "722bc3f4-d74b-b2c5-7669-72780fab78b5",
+        "name": "Atlantic Standard Time",
+        "code": "America/St_Thomas",
+        "gmt_offset": -14400,
+        "gmt_offset_name": "UTC-04:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "b6ad569c-11f9-2ef6-122b-9ab1a17b2fa9",
+        "name": "Wallis & Futuna Time",
+        "code": "Pacific/Wallis",
+        "gmt_offset": 43200,
+        "gmt_offset_name": "UTC+12:00",
+        "abbreviation": "WFT"
+    },
+    {
+        "id": "f8f01619-256a-e5f4-b8ef-273917872cad",
+        "name": "Western European Summer Time",
+        "code": "Africa/El_Aaiun",
+        "gmt_offset": 3600,
+        "gmt_offset_name": "UTC+01:00",
+        "abbreviation": "WEST"
+    },
+    {
+        "id": "c34219ce-3a84-4513-c7e8-fd7d4d24fa31",
+        "name": "Arabia Standard Time",
+        "code": "Asia/Aden",
+        "gmt_offset": 10800,
+        "gmt_offset_name": "UTC+03:00",
+        "abbreviation": "AST"
+    },
+    {
+        "id": "e6669c9b-30e7-683d-1bc6-ff45f0f8d9c5",
+        "name": "Central Africa Time",
+        "code": "Africa/Lusaka",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    },
+    {
+        "id": "09c1bd73-a629-fe2b-f5f9-5cb0be26287e",
+        "name": "Central Africa Time",
+        "code": "Africa/Harare",
+        "gmt_offset": 7200,
+        "gmt_offset_name": "UTC+02:00",
+        "abbreviation": "CAT"
+    }
+]

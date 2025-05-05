@@ -1,0 +1,30 @@
+{
+    "name": "brainplusplus/$KEBAB_NAME$",
+    "description": "",
+    "authors": [
+        {
+            "name": "Muhammad Tri Wibowo",
+            "email": "akhmad.mib@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\$STUDLY_NAME$\\": "app/",
+            "Modules\\$STUDLY_NAME$\\Database\\Factories\\": "database/factories/",
+            "Modules\\$STUDLY_NAME$\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\$STUDLY_NAME$\\Tests\\": "tests/"
+        }
+    }
+}
