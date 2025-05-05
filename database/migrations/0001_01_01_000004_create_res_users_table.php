@@ -18,34 +18,41 @@ return new class extends Migration
         $schema->blueprintResolver(function($table, $callback) {
             return new Blueprint($table, $callback);
         });
+        if (!Schema::hasTable('res_users')) {
 
-        $schema->create('res_users', function (Blueprint $table) use ($driver) {
-            $table->uuid('id')->primary();
-            $table->string('name');
-            $table->string('email')->unique();
-            $table->timestamp('email_verified_at')->nullable();
-            $table->string('password');
-            $table->string('avatar_url')->nullable();
-            $table->boolean('is_administrator')->default(true);
-            $table->group_id($driver);
-            $table->rememberToken();
-            $table->userByAndTimestampsAndSoftDelete();
-        });
+            $schema->create('res_users', function (Blueprint $table) use ($driver) {
+                $table->uuid('id')->primary();
+                $table->string('name');
+                $table->string('email')->unique();
+                $table->timestamp('email_verified_at')->nullable();
+                $table->string('password');
+                $table->string('avatar_url')->nullable();
+                $table->boolean('is_administrator')->default(true);
+                $table->group_id($driver);
+                $table->rememberToken();
+                $table->userByAndTimestampsAndSoftDelete();
+            });
+        }
 
-        $schema->create('res_password_reset_tokens', function (Blueprint $table) {
-            $table->string('email')->primary();
-            $table->string('token');
-            $table->timestamp('created_at')->nullable();
-        });
+        if (!Schema::hasTable('res_password_reset_tokens')) {
 
-        $schema->create('res_sessions', function (Blueprint $table) {
-            $table->string('id')->primary();
-            $table->uuid('user_id')->nullable()->index();
-            $table->string('ip_address', 45)->nullable();
-            $table->text('user_agent')->nullable();
-            $table->longText('payload');
-            $table->integer('last_activity')->index();
-        });
+            $schema->create('res_password_reset_tokens', function (Blueprint $table) {
+                $table->string('email')->primary();
+                $table->string('token');
+                $table->timestamp('created_at')->nullable();
+            });
+        }
+
+        if (!Schema::hasTable('res_sessions')) {
+            $schema->create('res_sessions', function (Blueprint $table) {
+                $table->string('id')->primary();
+                $table->uuid('user_id')->nullable()->index();
+                $table->string('ip_address', 45)->nullable();
+                $table->text('user_agent')->nullable();
+                $table->longText('payload');
+                $table->integer('last_activity')->index();
+            });
+        }
     }
 
     /**
@@ -53,8 +60,8 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('res_users');
-        Schema::dropIfExists('res_password_reset_tokens');
-        Schema::dropIfExists('res_sessions');
+//        Schema::dropIfExists('res_users');
+//        Schema::dropIfExists('res_password_reset_tokens');
+//        Schema::dropIfExists('res_sessions');
     }
 };

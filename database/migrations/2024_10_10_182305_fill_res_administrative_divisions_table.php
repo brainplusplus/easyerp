@@ -18,7 +18,7 @@ return new class extends Migration
      */
     public function up()
     {
-       // \Database\Seeders\ResAdministrativeDivisionsSeeder::up();
+        \Database\Seeders\ResAdministrativeDivisionsSeeder::up();
     }
 
     /**
@@ -29,6 +29,6 @@ return new class extends Migration
     public function down()
     {
         //
-        DB::table(self::TABLE)->truncate();
+//        DB::table(self::TABLE)->truncate();
     }
 };
