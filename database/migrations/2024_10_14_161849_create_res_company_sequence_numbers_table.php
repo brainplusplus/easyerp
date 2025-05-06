@@ -22,6 +22,8 @@ return new class extends Migration
         $schema->create('res_company_sequence_numbers', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
             $table->company_id($driver);
+            $table->string('model')->nullable();
+            $table->string('table_name')->nullable();
             $table->string('code',20);
             $table->string('name',100);
             $table->string('numbering_default',100)->nullable();
@@ -32,7 +34,7 @@ return new class extends Migration
             $table->integer('next_sequence')->default(1);
             $table->integer('digit_size')->default(5);
             $table->timestamps();
-            $table->unique(["company_id", "code"], 'res_company_sequence_numbers_unique');
+            $table->unique(["company_id", "code", "table_name"], 'res_company_sequence_numbers_unique');
         });
     }
 

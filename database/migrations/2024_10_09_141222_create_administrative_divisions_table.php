@@ -44,6 +44,10 @@ return new class extends Migration
             });
 
             \Database\Seeders\ResAdministrativeDivisionsSeeder::up();
+        }else {
+            $schema->table('res_administrative_divisions', function (Blueprint $table) use ($driver) {
+
+            });
         }
     }
 

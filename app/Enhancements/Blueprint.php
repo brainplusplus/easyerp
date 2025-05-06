@@ -2,10 +2,10 @@
 
 namespace App\Enhancements;
 
+use App\Helpers\StringHelper;
+use App\Models\InternalResources\Modules\IrTriggerJsonColumn;
 use Illuminate\Database\Query\Expression;
 use Illuminate\Database\Schema\Blueprint as BaseBlueprint;
-use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Str;
 
 class Blueprint extends BaseBlueprint
 {
@@ -86,15 +86,29 @@ class Blueprint extends BaseBlueprint
         $sourceTable, $sourceFieldId, $destinationFieldId,
         $destinationFieldTarget, $destinationFieldType)
     {
-        DB::table('ir_trigger_json_columns')->insert([
-            'id' => Str::orderedUuid(),
+//        DB::table('ir_trigger_json_columns')->insert([
+//            'id' => Str::orderedUuid(),
+//            'source_table' => $sourceTable,
+//            'source_field_id' => $sourceFieldId,
+//            'destination_table' => $this->getTable(),
+//            'destination_field_id' => $destinationFieldId,
+//            'destination_field_target' => $destinationFieldTarget,
+//            'destination_field_type' => $destinationFieldType,
+//        ]);
+        $id = $sourceTable.$sourceFieldId.$this->getTable().$destinationFieldId.$destinationFieldTarget.$destinationFieldType;
+        $id = StringHelper::GenerateUUIDFromString($id);
+        $data = [
+            'id' =>$id,
             'source_table' => $sourceTable,
             'source_field_id' => $sourceFieldId,
             'destination_table' => $this->getTable(),
             'destination_field_id' => $destinationFieldId,
             'destination_field_target' => $destinationFieldTarget,
             'destination_field_type' => $destinationFieldType,
-        ]);
+        ];
+        $list = [];
+        $list[] = $data;
+        IrTriggerJsonColumn::upsert($list,['id'],['destination_field_type']);
     }
 
 
@@ -241,17 +255,18 @@ class Blueprint extends BaseBlueprint
     public function addressAndAdministrativeDivision($driver)
     {
         $this->country_id($driver);
-        $this->uuid('province_id')->nullable()->index();
-        $this->jsonObject($driver, 'province');
+        $this->uuid('state_id')->nullable()->index();
+        $this->jsonObject($driver, 'state');
         $this->uuid('city_id')->nullable()->index();
         $this->jsonObject($driver, 'city');
-        $this->uuid('district_id')->nullable()->index();
-        $this->jsonObject($driver, 'district');
+        $this->uuid('sub_district_id')->nullable()->index();
+        $this->jsonObject($driver, 'sub_district');
         $this->uuid('village_id')->nullable()->index();
         $this->jsonObject($driver, 'village');
         $this->jsonArray($driver, 'administrative_divisions');
         $this->text('address')->nullable();
+        $this->text('address_line_2')->nullable();
         $this->string('postal_code')->nullable();
-        $this->string('rt_rw')->nullable();
+        $this->string('neighborhood_code')->nullable();
     }
 }

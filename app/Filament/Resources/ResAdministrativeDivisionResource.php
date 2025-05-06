@@ -17,6 +17,8 @@ class ResAdministrativeDivisionResource extends Resource
 {
     protected static ?string $model = ResAdministrativeDivision::class;
 
+    protected static ?string $navigationGroup = 'Configuration - Location';
+
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
     public static function form(Form $form): Form

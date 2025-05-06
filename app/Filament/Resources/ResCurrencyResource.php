@@ -17,6 +17,8 @@ class ResCurrencyResource extends Resource
 {
     protected static ?string $model = ResCurrency::class;
 
+    protected static ?string $navigationGroup = 'Configuration - Bank & Currency';
+
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
     public static function form(Form $form): Form

@@ -21,14 +21,14 @@ return new class extends Migration
 
         $schema->create('res_banks', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->string('code',20)->unique();
+            $table->string('code',20);
             $table->string('swift_code',20);
             $table->string('name',100);
             $table->currency_id($driver);
             $table->country_id($driver);
             $table->imageLogo();
             $table->string('website',255)->nullable();
-            $table->timestampsAndSoftDelete();
+            $table->userByAndTimestampsAndSoftDelete();
         });
     }
 

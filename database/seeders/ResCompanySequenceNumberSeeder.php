@@ -1,6 +1,7 @@
 <?php
 
 namespace Database\Seeders;
+use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\DB;
@@ -43,6 +44,10 @@ class ResCompanySequenceNumberSeeder extends Seeder
         $mapDuplicated = [];
         $listDuplicated = [];
 
+        $company = ResCompany::query()->first();
+        $company_id = $company->id;
+        $company_json = json_encode($company->toArray());
+
         foreach ($rows as $data) {
 
             if(!isset($mapDuplicated[$data['code']])) {
@@ -52,15 +57,17 @@ class ResCompanySequenceNumberSeeder extends Seeder
             }
 
             $rowData = [...$data,
+                'company_id' => $company_id,
+                'company' => $company_json,
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
-            $rowData['company_id'] = '01928bdc-5ece-7113-97b0-3ee48f1ebabe';
+//            $rowData['company_id'] = '01928bdc-5ece-7113-97b0-3ee48f1ebabe';
             $rowData['module'] = json_encode($rowData['module'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
             $upsertData[] = $rowData;
             // When the batch size is reached, perform the upsert and reset the array
             if (count($upsertData) >= $batchSize) {
-                DB::table(self::TABLE)->upsert($upsertData, ['company_id','code'], ['name', 'updated_at']);
+                DB::table(self::TABLE)->upsert($upsertData, ['company_id','code', 'table_name'], ['name', 'updated_at']);
                 $upsertData = []; // Reset the array for the next batch
             }
         }
@@ -68,7 +75,7 @@ class ResCompanySequenceNumberSeeder extends Seeder
         // Perform upsert for any remaining data
         if (!empty($upsertData)) {
             print_r($listDuplicated);
-            DB::table(self::TABLE)->upsert($upsertData, ['company_id','code'], ['name', 'updated_at']);
+            DB::table(self::TABLE)->upsert($upsertData, ['company_id','code', 'table_name'], ['name', 'updated_at']);
         }
     }
 }

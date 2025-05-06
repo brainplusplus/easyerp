@@ -11,6 +11,8 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Facades\Storage;
+use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
+
 //use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 //use Laravel\Sanctum\HasApiTokens;
 //use Spatie\Permission\Traits\HasRoles;
@@ -19,7 +21,7 @@ class ResUser extends Authenticatable
 //    implements FilamentUser, HasAvatar
 {
 //    use HasApiTokens, HasFactory, Notifiable, TwoFactorAuthenticatable, HasRoles, OrderedUuid;
-    use HasFactory, Notifiable, OrderedUuid;
+    use HasFactory, Notifiable, OrderedUuid, TwoFactorAuthenticatable;
 
     protected $table = 'res_users';
 

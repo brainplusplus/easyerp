@@ -16,7 +16,6 @@ class AppServiceProvider extends ServiceProvider
     public function register(): void
     {
         //
-        $this->app->register(\App\Providers\Filament\AdminPanelProvider::class);
         $moduleList = IrModuleHelper::getModuleList();
         foreach ($moduleList as $moduleName => $active) {
             if($active) {
@@ -26,6 +25,7 @@ class AppServiceProvider extends ServiceProvider
                 }
             }
         }
+        $this->app->register(\App\Providers\Filament\AdminPanelProvider::class);
 //        $this->app->register(\Modules\MyModule\Providers\MyModulePanelProvider::class);
 
     }

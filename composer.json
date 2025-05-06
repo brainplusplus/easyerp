@@ -11,6 +11,7 @@
         "bezhansalleh/filament-panel-switch": "^1.0",
         "calebporzio/sushi": "^2.5",
         "filament/filament": "^3.3.13",
+        "jeffgreco13/filament-breezy": "^2.6",
         "laravel/framework": "^12.0",
         "laravel/octane": "^2.9",
         "laravel/tinker": "^2.10.1",

@@ -20,6 +20,7 @@ return new class extends Migration
             $table->string('destination_field_target')->nullable();
             $table->string('destination_field_type')->nullable(); // single or array
             $table->boolean('is_active')->default(true);
+            $table->timestamps();
         });
     }
 

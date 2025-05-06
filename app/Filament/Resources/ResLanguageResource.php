@@ -17,6 +17,8 @@ class ResLanguageResource extends Resource
 {
     protected static ?string $model = ResLanguage::class;
 
+    protected static ?string $navigationGroup = 'Configuration - Translations';
+
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
     public static function form(Form $form): Form

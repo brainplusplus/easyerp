@@ -17,6 +17,8 @@ class ResSequenceNumberResource extends Resource
 {
     protected static ?string $model = ResSequenceNumber::class;
 
+    protected static ?string $navigationGroup = 'Configuration - Company';
+
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
     public static function form(Form $form): Form

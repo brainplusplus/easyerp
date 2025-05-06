@@ -33,6 +33,11 @@ return new class extends Migration
                 $table->userByAndTimestampsAndSoftDelete();
             });
         }
+        else {
+            $schema->table('res_users', function (Blueprint $table) use ($driver) {
+                $table->group_id($driver);
+            });
+        }
 
         if (!Schema::hasTable('res_password_reset_tokens')) {
 

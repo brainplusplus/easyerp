@@ -17,6 +17,8 @@ class ResCountryResource extends Resource
 {
     protected static ?string $model = ResCountry::class;
 
+    protected static ?string $navigationGroup = 'Configuration - Location';
+
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
     public static function form(Form $form): Form
