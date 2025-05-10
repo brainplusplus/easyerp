@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResCurrencyResource\Pages;
 use App\Filament\Resources\ResCurrencyResource\RelationManagers;
 use App\Models\Resources\ResCurrency;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResCurrencyResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResCurrency::class;
 
     protected static ?string $navigationGroup = 'Configuration - Bank & Currency';

@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResCountryResource\Pages;
 use App\Filament\Resources\ResCountryResource\RelationManagers;
 use App\Models\Resources\ResCountry;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResCountryResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResCountry::class;
 
     protected static ?string $navigationGroup = 'Configuration - Location';
@@ -47,7 +50,7 @@ class ResCountryResource extends Resource
                 Forms\Components\Toggle::make('zip_required')
                     ->required(),
                 Forms\Components\TextInput::make('currency_id'),
-                Forms\Components\TextInput::make('currency'),
+                Forms\Components\TextInput::make('currency_row'),
                 Forms\Components\TextInput::make('numeric_code')
                     ->maxLength(5),
                 Forms\Components\TextInput::make('capital')
@@ -70,7 +73,7 @@ class ResCountryResource extends Resource
                     ->maxLength(30),
                 Forms\Components\Textarea::make('timezone_ids')
                     ->columnSpanFull(),
-                Forms\Components\TextInput::make('timezones'),
+                Forms\Components\TextInput::make('timezone_rows'),
             ]);
     }
 

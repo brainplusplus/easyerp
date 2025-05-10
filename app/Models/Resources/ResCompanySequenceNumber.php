@@ -20,24 +20,27 @@ class ResCompanySequenceNumber extends Model
      *
      * @var array<int, string>
      */
-    protected $fillable = [
-        'company_id',
-        'company',
-        'name',
-        'code',
-        'numbering_default',
-        'module_id',
-        'module',
-        'prefix',
-        'suffix',
-        'step_sequence',
-        'next_sequence',
-        'digit_size',
-    ];
+//    protected $fillable = [
+//        'company_id',
+//        'company',
+//        'name',
+//        'code',
+//        'numbering_default',
+//        'module_id',
+//        'module',
+//        'prefix',
+//        'suffix',
+//        'step_sequence',
+//        'next_sequence',
+//        'digit_size',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
 
     protected $casts = [
-        'company' => JsonObject::class,
-        'module' => JsonObject::class,
+        'company_row' => JsonObject::class,
+        'module_row' => JsonObject::class,
     ];
 
     protected function casts(): array

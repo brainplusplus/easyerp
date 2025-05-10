@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResBranchResource\Pages;
 use App\Filament\Resources\ResBranchResource\RelationManagers;
 use App\Models\Resources\ResBranch;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -13,6 +14,8 @@ use Filament\Tables\Table;
 
 class ResBranchResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResBranch::class;
 
     protected static ?string $navigationGroup = 'Configuration - Company';
@@ -24,21 +27,21 @@ class ResBranchResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('company_id')->required(),
-Forms\Components\TextInput::make('company')->required(),
+Forms\Components\TextInput::make('company_row')->required(),
 Forms\Components\TextInput::make('village_id')->required(),
-Forms\Components\TextInput::make('village')->required(),
-Forms\Components\TextInput::make('administrative_divisions')->required(),
+Forms\Components\TextInput::make('village_row')->required(),
+//Forms\Components\TextInput::make('administrative_divisions')->required(),
 Forms\Components\TextInput::make('created_by')->required(),
 Forms\Components\TextInput::make('updated_by')->required(),
 Forms\Components\TextInput::make('deleted_by')->required(),
 Forms\Components\TextInput::make('country_id')->required(),
-Forms\Components\TextInput::make('country')->required(),
+Forms\Components\TextInput::make('country_row')->required(),
 Forms\Components\TextInput::make('state_id')->required(),
-Forms\Components\TextInput::make('state')->required(),
+Forms\Components\TextInput::make('state_row')->required(),
 Forms\Components\TextInput::make('city_id')->required(),
-Forms\Components\TextInput::make('city')->required(),
+Forms\Components\TextInput::make('city_row')->required(),
 Forms\Components\TextInput::make('sub_district_id')->required(),
-Forms\Components\TextInput::make('sub_district')->required(),
+Forms\Components\TextInput::make('sub_district_row')->required(),
 Forms\Components\TextInput::make('code')->required(),
 Forms\Components\TextInput::make('name')->required(),
 Forms\Components\TextInput::make('neighborhood_code')->required(),
@@ -56,21 +59,21 @@ Forms\Components\TextInput::make('postal_code')->required()
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('company_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('company')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('company_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('village_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('village')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('village_row')->sortable()->searchable(),
+//Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('created_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('updated_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('deleted_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('country_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('country')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('country_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('state_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('state')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('state_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('city_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('city')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('city_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('sub_district_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('sub_district')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('sub_district_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('name')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('neighborhood_code')->sortable()->searchable(),

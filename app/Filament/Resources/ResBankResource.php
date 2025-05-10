@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResBankResource\Pages;
 use App\Filament\Resources\ResBankResource\RelationManagers;
 use App\Models\Resources\ResBank;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -13,6 +14,8 @@ use Filament\Tables\Table;
 
 class ResBankResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResBank::class;
 
     protected static ?string $navigationGroup = 'Configuration - Bank & Currency';
@@ -24,9 +27,9 @@ class ResBankResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('country_id')->required(),
-Forms\Components\TextInput::make('country')->required(),
+Forms\Components\TextInput::make('country_row')->required(),
 Forms\Components\TextInput::make('currency_id')->required(),
-Forms\Components\TextInput::make('currency')->required(),
+Forms\Components\TextInput::make('currency_row')->required(),
 Forms\Components\TextInput::make('code')->required(),
 Forms\Components\TextInput::make('swift_code')->required(),
 Forms\Components\TextInput::make('name')->required(),
@@ -40,9 +43,9 @@ Forms\Components\TextInput::make('website')->required()
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('country_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('country')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('country_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('currency_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('currency')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('currency_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('swift_code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('name')->sortable()->searchable(),

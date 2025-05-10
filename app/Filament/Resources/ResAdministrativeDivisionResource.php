@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResAdministrativeDivisionResource\Pages;
 use App\Filament\Resources\ResAdministrativeDivisionResource\RelationManagers;
 use App\Models\Resources\ResAdministrativeDivision;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResAdministrativeDivisionResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResAdministrativeDivision::class;
 
     protected static ?string $navigationGroup = 'Configuration - Location';

@@ -56,8 +56,9 @@ class ResCountrySeeder extends Seeder
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
-            $rowData['currency'] = json_encode($rowData['currency'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
-            $rowData['timezones'] = json_encode($rowData['timezones'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
+            $rowData['currency_row'] = json_encode($rowData['currency_row'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
+            $rowData['timezone_ids'] = json_encode($rowData['timezone_ids'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
+            $rowData['timezone_rows'] = json_encode($rowData['timezone_rows'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
             $upsertData[] = $rowData;
 
             // When the batch size is reached, perform the upsert and reset the array

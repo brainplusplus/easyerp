@@ -50,7 +50,7 @@ class AppServiceProvider extends ServiceProvider
         PanelSwitch::configureUsing(function (PanelSwitch $panelSwitch) use ($moduleLabels, $moduleIcons) {
                 $panelSwitch->labels($moduleLabels);
                 $panelSwitch->icons($moduleIcons);
-    //            $panelSwitch->modalHeading('Available Panels');
+//                $panelSwitch->modalHeading('Available Panels');
     //            $panelSwitch->modalWidth('sm');
 //                $panelSwitch->modalWidth('2xl');
     //            $panelSwitch->slideOver()->modalWidth('sm');

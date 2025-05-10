@@ -12,15 +12,17 @@ class ResTimezone extends Model
 
     protected $table = 'res_timezones';
 
-    protected $fillable = [
-        'code',
-        'name',
-        'gmt_offset',
-        'gmt_offset_name',
-        'abbreviation',
-        'currency_subunit_label',
-        'zone_name',
-    ];
+//    protected $fillable = [
+//        'code',
+//        'name',
+//        'gmt_offset',
+//        'gmt_offset_name',
+//        'abbreviation',
+//        'currency_subunit_label',
+//        'zone_name',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
 
     protected $casts = [
 //        'grouping' => JsonArray::class,

@@ -4,10 +4,11 @@ namespace App\Traits;
 use Illuminate\Support\Str;
 
 trait OrderedUuid {
-    protected static function boot() {
-        parent::boot();
+    public static function bootOrderedUuid() {
         static::creating(function ($model) {
-            $model->id = (string)Str::orderedUuid();
+            if(empty($model->id) || !Str::isUuid($model->id)) {
+                $model->id = (string)Str::uuid7();
+            }
         });
     }
     public function getIncrementing(): bool {

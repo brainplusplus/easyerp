@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResTableResource\Pages;
 use App\Filament\Resources\ResTableResource\RelationManagers;
 use App\Models\Resources\ResTable;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResTableResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResTable::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';

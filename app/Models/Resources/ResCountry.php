@@ -14,34 +14,37 @@ class ResCountry extends Model
 
     protected $table = 'res_countries';
 
-    protected $fillable = [
-        'code',
-        'name',
-        'name_position',
-        'phone_code',
-        'vat_label',
-        'address_format',
-        'state_required',
-        'zip_required',
-        'currency_id',
-        'currency',
-        'numeric_code',
-        'capital',
-        'tld',
-        'region',
-        'subregion',
-        'nationality',
-        'date_format',
-        'time_format',
-        'date_format_excel',
-        'time_format_excel',
-        'timezone_ids',
-        'timezones',
-    ];
+//    protected $fillable = [
+//        'code',
+//        'name',
+//        'name_position',
+//        'phone_code',
+//        'vat_label',
+//        'address_format',
+//        'state_required',
+//        'zip_required',
+//        'currency_id',
+//        'currency',
+//        'numeric_code',
+//        'capital',
+//        'tld',
+//        'region',
+//        'subregion',
+//        'nationality',
+//        'date_format',
+//        'time_format',
+//        'date_format_excel',
+//        'time_format_excel',
+//        'timezone_ids',
+//        'timezones',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
 
     protected $casts = [
-        'currency' => JsonObject::class,
-        'timezones' => JsonArray::class,
+        'currency_row' => JsonObject::class,
+        'timezone_rows' => JsonArray::class,
     ];
 
     protected function casts(): array

@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResSequenceNumberResource\Pages;
 use App\Filament\Resources\ResSequenceNumberResource\RelationManagers;
 use App\Models\Resources\ResSequenceNumber;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResSequenceNumberResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResSequenceNumber::class;
 
     protected static ?string $navigationGroup = 'Configuration - Company';
@@ -34,7 +37,7 @@ class ResSequenceNumberResource extends Resource
                 Forms\Components\TextInput::make('numbering_default')
                     ->maxLength(100),
                 Forms\Components\TextInput::make('module_id'),
-                Forms\Components\TextInput::make('module'),
+                Forms\Components\TextInput::make('module_row'),
                 Forms\Components\TextInput::make('prefix')
                     ->maxLength(50),
                 Forms\Components\TextInput::make('suffix')

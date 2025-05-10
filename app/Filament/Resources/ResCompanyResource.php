@@ -4,6 +4,7 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\ResCompanyResource\Pages;
 use App\Models\Resources\ResCompany;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -14,6 +15,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResCompanyResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResCompany::class;
 
     protected static ?string $navigationGroup = 'Configuration - Company';
@@ -26,24 +29,24 @@ class ResCompanyResource extends Resource
             ->schema([
                 Forms\Components\TextInput::make('state')->required(),
 Forms\Components\TextInput::make('city_id')->required(),
-Forms\Components\TextInput::make('city')->required(),
+Forms\Components\TextInput::make('city_row')->required(),
 Forms\Components\TextInput::make('sub_district_id')->required(),
-Forms\Components\TextInput::make('sub_district')->required(),
+Forms\Components\TextInput::make('sub_district_row')->required(),
 Forms\Components\TextInput::make('village_id')->required(),
-Forms\Components\TextInput::make('village')->required(),
-Forms\Components\TextInput::make('administrative_divisions')->required(),
+Forms\Components\TextInput::make('village_row')->required(),
+//Forms\Components\TextInput::make('administrative_divisions')->required(),
 Forms\Components\TextInput::make('created_by')->required(),
 Forms\Components\TextInput::make('updated_by')->required(),
 Forms\Components\TextInput::make('deleted_by')->required(),
 Forms\Components\TextInput::make('currency_id')->required(),
-Forms\Components\TextInput::make('currency')->required(),
+Forms\Components\TextInput::make('currency_row')->required(),
 Forms\Components\TextInput::make('industry_id')->required(),
-Forms\Components\TextInput::make('industry')->required(),
+Forms\Components\TextInput::make('industry_row')->required(),
 Forms\Components\TextInput::make('is_group')->required(),
 Forms\Components\TextInput::make('parent_id')->required(),
-Forms\Components\TextInput::make('parent')->required(),
+Forms\Components\TextInput::make('parent_row')->required(),
 Forms\Components\TextInput::make('country_id')->required(),
-Forms\Components\TextInput::make('country')->required(),
+Forms\Components\TextInput::make('country_row')->required(),
 Forms\Components\TextInput::make('state_id')->required(),
 Forms\Components\TextInput::make('code')->required(),
 Forms\Components\TextInput::make('name')->required(),
@@ -68,24 +71,24 @@ Forms\Components\TextInput::make('website')->required()
             ->columns([
                 Tables\Columns\TextColumn::make('state')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('city_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('city')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('city_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('sub_district_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('sub_district')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('sub_district_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('village_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('village')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('village_row')->sortable()->searchable(),
+//Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('created_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('updated_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('deleted_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('currency_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('currency')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('currency_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('industry_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('industry')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('industry_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('is_group')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('parent_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('parent')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('parent_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('country_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('country')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('country_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('state_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('name')->sortable()->searchable(),

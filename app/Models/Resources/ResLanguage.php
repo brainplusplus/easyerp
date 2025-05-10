@@ -14,20 +14,23 @@ class ResLanguage extends Model
 
     protected $table = 'res_languages';
 
-    protected $fillable = [
-        'code',
-        'name',
-        'keyword',
-        'locale_code',
-        'direction',
-        'date_format',
-        'time_format',
-        'week_start',
-        'grouping',
-        'decimal_point',
-        'thousands_sep',
-        'is_active',
-    ];
+//    protected $fillable = [
+//        'code',
+//        'name',
+//        'keyword',
+//        'locale_code',
+//        'direction',
+//        'date_format',
+//        'time_format',
+//        'week_start',
+//        'grouping',
+//        'decimal_point',
+//        'thousands_sep',
+//        'is_active',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
 
     protected $casts = [
         'grouping' => JsonArray::class,

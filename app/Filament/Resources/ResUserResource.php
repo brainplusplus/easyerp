@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResUserResource\Pages;
 use App\Filament\Resources\ResUserResource\RelationManagers;
 use App\Models\Resources\ResUser;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResUserResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResUser::class;
 
     protected static ?string $navigationGroup = 'Configuration - Company';

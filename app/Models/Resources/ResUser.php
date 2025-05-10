@@ -30,13 +30,16 @@ class ResUser extends Authenticatable
      *
      * @var array<int, string>
      */
-    protected $fillable = [
-        'name',
-        'email',
-        'password',
-        'avatar_url',
-        'lang',
-    ];
+//    protected $fillable = [
+//        'name',
+//        'email',
+//        'password',
+//        'avatar_url',
+//        'lang',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
 
     /**
      * The attributes that should be hidden for serialization.

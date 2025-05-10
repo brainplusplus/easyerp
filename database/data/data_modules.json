@@ -4,55 +4,55 @@
         "name": "Inventory",
         "code": "INV",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
         "name": "Accounting",
         "code": "ACC",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "88e28370-8cee-a85b-8d57-b07fb27f37da",
         "name": "Purchasing",
         "code": "PRC",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
         "name": "Sales",
         "code": "SLS",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "c445e56a-da34-2f95-bb9b-f267b4342100",
         "name": "Human Resource",
         "code": "HRM",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "cd74a166-634b-c79f-8de3-010a3a6d52d6",
         "name": "Manufacture",
         "code": "MRP",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "ef667877-5843-8f5d-6f6f-63967c197fb8",
         "name": "Maintenance",
         "code": "MTC",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     },
     {
         "id": "2a13d05e-afbc-a696-358d-ac2f2d62668e",
         "name": "Customer Relationship",
         "code": "CRM",
         "parent_id": null,
-        "parent": null
+        "parent_row": null
     }
 ]

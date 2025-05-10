@@ -18,21 +18,21 @@ class ResSequenceNumber extends Model
      *
      * @var array<int, string>
      */
-    protected $fillable = [
-        'name',
-        'code',
-        'numbering_default',
-        'module_id',
-        'module',
-        'prefix',
-        'suffix',
-        'step_sequence',
-        'next_sequence',
-        'digit_size',
-    ];
+//    protected $fillable = [
+//        'name',
+//        'code',
+//        'numbering_default',
+//        'module_id',
+//        'module',
+//        'prefix',
+//        'suffix',
+//        'step_sequence',
+//        'next_sequence',
+//        'digit_size',
+//    ];
 
     protected $casts = [
-        'module' => JsonObject::class,
+        'module_row' => JsonObject::class,
     ];
 
     protected function casts(): array

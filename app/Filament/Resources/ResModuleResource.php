@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResModuleResource\Pages;
 use App\Filament\Resources\ResModuleResource\RelationManagers;
 use App\Models\Resources\ResModule;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResModuleResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResModule::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
@@ -30,7 +33,7 @@ class ResModuleResource extends Resource
                     ->required()
                     ->maxLength(100),
                 Forms\Components\TextInput::make('parent_id'),
-                Forms\Components\TextInput::make('parent'),
+                Forms\Components\TextInput::make('parent_row'),
             ]);
     }
 

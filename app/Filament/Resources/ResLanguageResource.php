@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResLanguageResource\Pages;
 use App\Filament\Resources\ResLanguageResource\RelationManagers;
 use App\Models\Resources\ResLanguage;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResLanguageResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResLanguage::class;
 
     protected static ?string $navigationGroup = 'Configuration - Translations';

@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResLocationResource\Pages;
 use App\Filament\Resources\ResLocationResource\RelationManagers;
 use App\Models\Resources\ResLocation;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -13,6 +14,8 @@ use Filament\Tables\Table;
 
 class ResLocationResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResLocation::class;
 
     protected static ?string $navigationGroup = 'Configuration - Location';
@@ -24,31 +27,31 @@ class ResLocationResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('longitude')->required(),
-Forms\Components\TextInput::make('created_by')->required(),
-Forms\Components\TextInput::make('city')->required(),
-Forms\Components\TextInput::make('updated_by')->required(),
-Forms\Components\TextInput::make('sub_district_id')->required(),
-Forms\Components\TextInput::make('deleted_by')->required(),
-Forms\Components\TextInput::make('sub_district')->required(),
-Forms\Components\TextInput::make('village_id')->required(),
-Forms\Components\TextInput::make('village')->required(),
-Forms\Components\TextInput::make('administrative_divisions')->required(),
-Forms\Components\TextInput::make('country_id')->required(),
-Forms\Components\TextInput::make('country')->required(),
-Forms\Components\TextInput::make('state_id')->required(),
-Forms\Components\TextInput::make('state')->required(),
-Forms\Components\TextInput::make('city_id')->required(),
-Forms\Components\TextInput::make('latitude')->required(),
-Forms\Components\TextInput::make('deleted_name')->required(),
-Forms\Components\TextInput::make('name')->required(),
-Forms\Components\TextInput::make('img_photo')->required(),
-Forms\Components\TextInput::make('address')->required(),
-Forms\Components\TextInput::make('address_line_2')->required(),
-Forms\Components\TextInput::make('postal_code')->required(),
-Forms\Components\TextInput::make('neighborhood_code')->required(),
-Forms\Components\TextInput::make('type')->required(),
-Forms\Components\TextInput::make('created_name')->required(),
-Forms\Components\TextInput::make('updated_name')->required()
+                Forms\Components\TextInput::make('created_by')->required(),
+                Forms\Components\TextInput::make('city_row')->required(),
+                Forms\Components\TextInput::make('updated_by')->required(),
+                Forms\Components\TextInput::make('sub_district_id')->required(),
+                Forms\Components\TextInput::make('deleted_by')->required(),
+                Forms\Components\TextInput::make('sub_district_row')->required(),
+                Forms\Components\TextInput::make('village_id')->required(),
+                Forms\Components\TextInput::make('village_row')->required(),
+//                Forms\Components\TextInput::make('administrative_divisions')->required(),
+                Forms\Components\TextInput::make('country_id')->required(),
+                Forms\Components\TextInput::make('country_row')->required(),
+                Forms\Components\TextInput::make('state_id')->required(),
+                Forms\Components\TextInput::make('state_row')->required(),
+                Forms\Components\TextInput::make('city_id')->required(),
+                Forms\Components\TextInput::make('latitude')->required(),
+                Forms\Components\TextInput::make('deleted_name')->required(),
+                Forms\Components\TextInput::make('name')->required(),
+                Forms\Components\TextInput::make('img_photo')->required(),
+                Forms\Components\TextInput::make('address')->required(),
+                Forms\Components\TextInput::make('address_line_2')->required(),
+                Forms\Components\TextInput::make('postal_code')->required(),
+                Forms\Components\TextInput::make('neighborhood_code')->required(),
+                Forms\Components\TextInput::make('type')->required(),
+                Forms\Components\TextInput::make('created_name')->required(),
+                Forms\Components\TextInput::make('updated_name')->required()
             ]);
     }
 
@@ -58,18 +61,18 @@ Forms\Components\TextInput::make('updated_name')->required()
             ->columns([
                 Tables\Columns\TextColumn::make('longitude')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('created_by')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('city')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('city_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('updated_by')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('sub_district_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('deleted_by')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('sub_district')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('sub_district_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('village_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('village')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('village_row')->sortable()->searchable(),
+//Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('country_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('country')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('state_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('state')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('state_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('city_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('latitude')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('deleted_name')->sortable()->searchable(),

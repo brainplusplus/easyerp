@@ -1,202 +1,92 @@
 <?php
 namespace App\Helpers;
 
+use App\Models\Resources\ResAdministrativeDivision;
+use App\Models\Resources\ResCountry;
+use App\Traits\Helpers\Filament\Forms\Components\HasFormTextGenerators;
+use App\Traits\Helpers\Filament\Forms\Components\HasFormUploadFileGenerators;
+use App\Traits\Helpers\Filament\Forms\Components\HasFormSelectAddressGenerators;
+use App\Traits\Helpers\Filament\Forms\Components\HasFormSelectGenerators;
+use Filament\Forms\Components\Hidden;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Get;
+use Filament\Forms\Set;
+use Filament\Tables\Columns\TextColumn;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 use Filament\Forms\Components\FileUpload;
 class FilamentComponentHelper {
-    public static function generateFileUpload(
-        $options = [
-            'id' =>'',
-            'label' => '',
-            'placeholder' => '',
-            'show_placeholder_file_type' => true,
-            'show_placeholder_file_size' => true,
-            'prefix' => 'other',
-            'folder' => 'others',
-            'required' => false,
-            'min_size' => 0,
-            'max_size' => 1024 * 10, // 10Mb
-            'accepts' => ['image/*','application/pdf','video/*'],
-        ]
-    ){
-        $id = $options['id'] ?? '';
-        $label = $options['label'] ?? '';
-        $prefix = $options['prefix'] ?? $id;
-        $folder = $options['folder'] ?? 'document/'.$id;
-        $required = $options['required'] ?? false;
-        $min_size = $options['min_size'] ?? 0;
-        $max_size = $options['max_size'] ?? 10 * 1024;
-        $accepts = $options['accepts'] ?? ['image/*','application/pdf','video/*'];
-        $placeholder_type_file = self::generatePlaceholderFileType($accepts);
-        $placeholder_size = self::generatePlaceholderFileSize($min_size, $max_size);
-        $show_placeholder_file_type = $options['show_placeholder_file_type'] ?? true;
-        $show_placeholder_file_size = $options['show_placeholder_file_size'] ?? true;
-        $placeholder = !empty($options['placeholder']) ? $options['placeholder'] : "Upload ".$label;
-        if($show_placeholder_file_type){
-            $placeholder .= " ".$placeholder_type_file;
-        }
-        if($show_placeholder_file_size){
-            $placeholder .= " ".$placeholder_size;
-        }
+    use HasFormUploadFileGenerators;
+    use HasFormSelectGenerators;
+    use HasFormSelectAddressGenerators;
+    use HasFormTextGenerators;
 
-        $fileUpload = FileUpload::make($id)
-            ->acceptedFileTypes($accepts)
-            ->label($label)
-            ->placeholder($placeholder)
-            ->required($required)
-            ->getUploadedFileNameForStorageUsing(
-                fn (TemporaryUploadedFile $file): string => (string) str($file->getClientOriginalName())
-                    ->prepend($prefix.'-'.time().'-'),
-            )
-            ->directory($folder)
-            ->preserveFilenames()
-            ->minSize($min_size)
-            ->maxSize($max_size)
-            ->fetchFileInformation(false);
-        return $fileUpload;
+
+    public static function generateSelectParentJsonForms(
+        $model = Model::class, $label = "Parent",
+        $isUsingCompleteName = true
+    ){
+        $forms = [
+            Select::make('parent_id')
+                ->label($label)
+                ->options(
+                    $isUsingCompleteName ?
+                        $model::all()->pluck('complete_name', 'id') :
+                        $model::all()->pluck('name', 'id')
+                )
+                ->searchable()
+                ->nullable()
+                ->reactive()
+                ->afterStateUpdated(fn ($state, callable $set, callable $get) =>
+                FilamentComponentHelper::updatePathFields($model, $get('name'), $set, $state)
+                ),
+
+            Hidden::make('parent')
+                ->dehydrateStateUsing(function ($state, callable $get) use ($model) {
+                    $parentId = $get('parent_id');
+                    if ($parentId) {
+                        $parent = $model::find($parentId);
+                        return $parent ? $parent->toArray() : (object)[];
+                    }
+                    return (object)[];
+                }),
+
+            Hidden::make('parent_path'),
+        ];
+        if($isUsingCompleteName){
+            $forms[] = Hidden::make('complete_name');
+        }
+        return $forms;
     }
 
-    private static function generatePlaceholderFileType($accepts){
-        $placeholder_type_file = "";
-        foreach($accepts as $idx => $accept){
-            if($idx == 0){
-                $placeholder_type_file .= "*";
-            }else {
-                $placeholder_type_file .= ", ";
+    public static function updatePathFields($model, ?string $name, callable $set, ?string $parentId = null): void
+    {
+        if (!$name && !$parentId) {
+            return;
+        }
+
+        $uuid = $name ? StringHelper::GenerateUUIDFromString($name) : null;
+
+        if ($parentId) {
+            $parent = $model::find($parentId);
+            if ($parent) {
+                $parentPath = $parent->parent_path . '/' . $uuid;
+                $completeName = $parent->complete_name . ' / ' . $name;
+            } else {
+                $parentPath = $uuid;
+                $completeName = $name;
             }
-            if($accept == "image/*"){
-                $placeholder_type_file .= "JPG, PNG";
-            }
-            if($accept == "video/*"){
-                $placeholder_type_file .= "Video/MP4";
-            }
-            if($accept == "application/pdf"){
-                $placeholder_type_file .= "PDF";
-            }
+        } else {
+            $parentPath = $uuid;
+            $completeName = $name;
         }
-        return $placeholder_type_file;
+
+        $set('parent_path', $parentPath);
+        $set('complete_name', $completeName);
     }
 
-    private static function generatePlaceholderFileSize($min_size, $max_size){
-        $placeholder_size = "";
-        if($min_size > 0) {
-            $placeholder_size .= " min ".($min_size < 1024 ? $min_size." Kb":($min_size/1024)." Mb");
-        }
-        if($max_size > 0) {
-            $placeholder_size .= " max ".($max_size < 1024 ? $max_size." Kb":($max_size/1024)." Mb");
-        }
-        return $placeholder_size;
-    }
 
-    public static function generateFileUploadImage(
-        $options = [
-            'id' =>'',
-            'label' => '',
-            'placeholder' => '',
-            'show_placeholder_file_type' => true,
-            'show_placeholder_file_size' => true,
-            'prefix' => 'other',
-            'folder' => 'others',
-            'required' => false,
-            'min_size' => 0,
-            'max_size' => 1024 * 10, // 10Mb
-            'accepts' => ['image/*'],
-        ]
-    ){
-        $options['id'] = $options['id'] ?? '';
-        $options['label'] = $options['label'] ?? '';
-        $options['min_size'] = $options['min_size'] ?? 0;
-        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
-        $options['accepts']  = ['image/*'];
-        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
-        $options['prefix'] = $options['prefix'] ?? $options['id'];
-        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
-        $options['required'] = $options['required'] ?? false;
-        $options['accepts'] = $options['accepts'] ?? ['image/*'];
-
-        return self::generateFileUpload($options);
-    }
-
-    public static function generateFileUploadImageAndPdf(
-        $options = [
-            'id' =>'',
-            'label' => '',
-            'placeholder' => '',
-            'show_placeholder_file_type' => true,
-            'show_placeholder_file_size' => true,
-            'prefix' => 'other',
-            'folder' => 'others',
-            'required' => false,
-            'min_size' => 0,
-            'max_size' => 1024 * 10, // 10Mb
-        ]
-    ){
-        $options['id'] = $options['id'] ?? '';
-        $options['label'] = $options['label'] ?? '';
-        $options['min_size'] = $options['min_size'] ?? 0;
-        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
-        $options['accepts']  = ['image/*','application/pdf'];
-        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
-        $options['prefix'] = $options['prefix'] ?? $options['id'];
-        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
-        $options['required'] = $options['required'] ?? false;
-
-        return self::generateFileUpload($options);
-    }
-
-    public static function generateFileUploadPdf(
-        $options = [
-            'id' =>'',
-            'label' => '',
-            'placeholder' => '',
-            'show_placeholder_file_type' => true,
-            'show_placeholder_file_size' => true,
-            'prefix' => 'other',
-            'folder' => 'others',
-            'required' => false,
-            'min_size' => 0,
-            'max_size' => 1024 * 10, // 10Mb
-            'accepts' => ['application/pdf'],
-        ]
-    ){
-        $options['id'] = $options['id'] ?? '';
-        $options['label'] = $options['label'] ?? '';
-        $options['min_size'] = $options['min_size'] ?? 0;
-        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
-        $options['accepts']  = ['application/pdf'];
-        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
-        $options['prefix'] = $options['prefix'] ?? $options['id'];
-        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
-        $options['required'] = $options['required'] ?? false;
-
-        return self::generateFileUpload($options);
-    }
-
-    public static function generateFileUploadVideo(
-        $options = [
-            'id' =>'',
-            'label' => '',
-            'placeholder' => '',
-            'show_placeholder_file_type' => true,
-            'show_placeholder_file_size' => true,
-            'prefix' => 'other',
-            'folder' => 'others',
-            'required' => false,
-            'min_size' => 0,
-            'max_size' => 1024 * 10, // 10Mb
-            'accepts' => ['video/*'],
-        ]
-    ){
-        $options['id'] = $options['id'] ?? '';
-        $options['label'] = $options['label'] ?? '';
-        $options['min_size'] = $options['min_size'] ?? 0;
-        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
-        $options['accepts']  = ['video/*'];
-        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
-        $options['prefix'] = $options['prefix'] ?? $options['id'];
-        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
-        $options['required'] = $options['required'] ?? false;
-
-        return self::generateFileUpload($options);
-    }
 }

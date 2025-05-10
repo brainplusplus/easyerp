@@ -41,6 +41,11 @@ class Blueprint extends BaseBlueprint
         $this->softDeletes('deleted_at', $precision)->nullable();
     }
 
+    public function archived_at($precision = 0)
+    {
+        $this->timestamp('archived_at', $precision)->nullable();
+    }
+
     public function jsonObject($driver, $name)
     {
         if ($driver === 'pgsql') {
@@ -60,26 +65,40 @@ class Blueprint extends BaseBlueprint
         }
     }
 
-    public function jsonObjectWithTrigger($driver, $id, $json, $sourceTable, $sourceFieldId, $destinationFieldId,
-                                                          $destinationFieldTarget)
+    public function jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix="", $is_insert_trigger = true)
     {
-        $this->uuid($id)->nullable()->index();
-        $this->jsonArray($driver, $json);
-        $this->insertToIrTriggerJsonColumns(
-            $sourceTable, $sourceFieldId, $destinationFieldId,
-            $destinationFieldTarget, 'object'
-        );
+        if(!empty($prefix)){
+            $prefix = $prefix."_";
+        }
+        $column_id  = $prefix.$column_id;
+        $column_json = $prefix.$column_json;
+
+        $this->uuid($column_id)->nullable()->index();
+        $this->jsonObject($driver, $column_json);
+        if($is_insert_trigger){
+            $this->insertToIrTriggerJsonColumns(
+                $table_source, 'id',
+                $column_id, $column_json,'object'
+            );
+        }
     }
 
-    public function jsonArrayWithTrigger($driver, $id, $json, $sourceTable, $sourceFieldId, $destinationFieldId,
-                                          $destinationFieldTarget)
+    public function jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix="", $is_insert_trigger = true)
     {
-        $this->uuid($id)->nullable()->index();
-        $this->jsonArray($driver, $json);
-        $this->insertToIrTriggerJsonColumns(
-            $sourceTable, $sourceFieldId, $destinationFieldId,
-            $destinationFieldTarget, 'array'
-        );
+        if(!empty($prefix)){
+            $prefix = $prefix."_";
+        }
+        $column_id  = $prefix.$column_id;
+        $column_json = $prefix.$column_json;
+
+        $this->jsonArray($driver, $column_id);
+        $this->jsonArray($driver, $column_json);
+        if($is_insert_trigger) {
+            $this->insertToIrTriggerJsonColumns(
+                $table_source, 'id',
+                $column_id, $column_json, 'array'
+            );
+        }
     }
 
     public function insertToIrTriggerJsonColumns(
@@ -111,121 +130,173 @@ class Blueprint extends BaseBlueprint
         IrTriggerJsonColumn::upsert($list,['id'],['destination_field_type']);
     }
 
-
-    public function industry_id($driver)
+    public function user_id($driver, $prefix="")
     {
-        $this->uuid('industry_id')->nullable()->index();
-        $this->jsonObject($driver, 'industry');
-        $this->insertToIrTriggerJsonColumns(
-            'res_industries', 'id',
-            'industry_id', 'industry','object'
-        );
+        $column_id = "user_id";
+        $column_json = "user_row";
+        $table_source = "res_users";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function currency_id($driver)
+    public function group_id($driver, $prefix="")
     {
-        $this->uuid('currency_id')->nullable()->index();
-        $this->jsonObject($driver, 'currency');
-        $this->insertToIrTriggerJsonColumns(
-            'res_currencies', 'id',
-            'currency_id', 'currency','object'
-        );
+        $column_id = "group_id";
+        $column_json = "group_row";
+        $table_source = "res_groups";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function uom_category_id($driver)
+    public function document_type_id($driver, $prefix="")
     {
-        $this->uuid('uom_category_id')->nullable()->index();
-        $this->jsonObject($driver, 'uom_category');
-        $this->insertToIrTriggerJsonColumns(
-            'inv_uom_categories', 'id',
-            'uom_category_id', 'uom_category','object'
-        );
+        $column_id = "document_type_id";
+        $column_json = "document_type_row";
+        $table_source = "res_document_types";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+
     }
 
-    public function uom_id($driver, $prefix = "")
+    public function industry_id($driver, $prefix="")
     {
-        $column_id = empty($prefix) ? 'uom_id' : $prefix . '_uom_id';
-        $column_json = empty($prefix) ? 'uom' : $prefix . '_uom';
+        $column_id = "industry_id";
+        $column_json = "industry_row";
+        $table_source = "res_industries";
 
-        $this->uuid($column_id)->nullable()->index();
-        $this->jsonObject($driver, $column_json);
-        $this->insertToIrTriggerJsonColumns(
-            'inv_uoms', 'id',
-            $column_id, $column_json,'object'
-        );
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+
     }
 
-    public function company_id($driver)
+    public function currency_id($driver, $prefix="")
     {
-        $this->uuid('company_id')->nullable()->index();
-        $this->jsonObject($driver, 'company');
-        $this->insertToIrTriggerJsonColumns(
-            'res_companies', 'id',
-            'company_id', 'company','object'
-        );
+        $column_id = "currency_id";
+        $column_json = "currency_row";
+        $table_source = "res_currencies";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function timezone_ids($driver)
+    public function uom_category_id($driver, $prefix="")
     {
-        $this->text('timezone_ids')->nullable()->index();
-        $this->jsonArray($driver, 'timezones');
-        $this->insertToIrTriggerJsonColumns(
-            'res_timezones', 'id',
-            'timezone_ids', 'timezones','array'
-        );
+        $column_id = "uom_category_id";
+        $column_json = "uom_category_row";
+        $table_source = "inv_uom_categories";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function country_id($driver)
+    public function uom_id($driver, $prefix="")
     {
-        $this->uuid('country_id')->nullable()->index();
-        $this->jsonObject($driver, 'country');
-        $this->insertToIrTriggerJsonColumns(
-            'res_countries', 'id',
-            'country_id', 'country','object'
-        );
+        $column_id = "uom_id";
+        $column_json = "uom_row";
+        $table_source = "inv_uoms";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function module_id($driver)
+    public function company_id($driver, $prefix="")
     {
-        $this->uuid('module_id')->nullable()->index();
-        $this->jsonObject($driver, 'module');
-        $this->insertToIrTriggerJsonColumns(
-            'res_modules', 'id',
-            'module_id', 'module','object'
-        );
+        $column_id = "company_id";
+        $column_json = "company_row";
+        $table_source = "res_companies";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function group_id($driver)
+    public function branch_id($driver, $prefix="")
     {
-        $this->uuid('group_id')->nullable()->index();
-        $this->jsonObject($driver, 'group');
-        $this->insertToIrTriggerJsonColumns(
-            'res_groups', 'id',
-            'group_id', 'group','object'
-        );
+        $column_id = "branch_id";
+        $column_json = "branch_row";
+        $table_source = "res_branches";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function item_category_id($driver)
+    public function bank_id($driver, $prefix="")
     {
-        $this->uuid('item_category_id')->nullable()->index();
-        $this->jsonObject($driver, 'item_category');
-        $this->insertToIrTriggerJsonColumns(
-            'inv_item_categories', 'id',
-            'item_category_id', 'item_category','object'
-        );
+        $column_id = "bank_id";
+        $column_json = "bank_row";
+        $table_source = "res_banks";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function location_id($driver, $prefix="")
+    {
+        $column_id = "location_id";
+        $column_json = "location_row";
+        $table_source = "res_locations";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+
+    public function timezone_id($driver, $prefix="")
+    {
+        $column_id = "timezone_id";
+        $column_json = "timezone_row";
+        $table_source = "res_timezones";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function timezone_ids($driver, $prefix="")
+    {
+        $column_id = "timezone_ids";
+        $column_json = "timezone_rows";
+        $table_source = "res_timezones";
+
+        $this->jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function country_id($driver, $prefix="")
+    {
+        $column_id = "country_id";
+        $column_json = "country_row";
+        $table_source = "res_countries";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix, false);
+    }
+
+    public function module_id($driver, $prefix="")
+    {
+        $column_id = "module_id";
+        $column_json = "module_row";
+        $table_source = "res_modules";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function language_id($driver, $prefix="")
+    {
+        $column_id = "language_id";
+        $column_json = "language_row";
+        $table_source = "res_languages";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function item_category_id($driver, $prefix="")
+    {
+        $column_id = "item_category_id";
+        $column_json = "item_category_row";
+        $table_source = "inv_item_categories";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
     public function parent_id($driver, $has_complete_name = false)
     {
         $this->uuid('parent_id')->nullable()->index();
-        $this->jsonObject($driver, 'parent');
+        $this->jsonObject($driver, 'parent_row');
         $this->text('parent_path')->nullable();
         if($has_complete_name){
             $this->text('complete_name')->nullable();
         }
         $this->insertToIrTriggerJsonColumns(
             $this->getTable(), 'id',
-            'parent_id', 'parent','object'
+            'parent_id', 'parent_row','object'
         );
     }
 
@@ -239,11 +310,15 @@ class Blueprint extends BaseBlueprint
         $this->string('img_'.$name,255)->nullable();
     }
 
-    public function emailAndPhone()
+    public function emailAndPhone($prefix="")
     {
-        $this->string('email',255)->nullable();
-        $this->string('phone',25)->nullable();
-        $this->string('mobile',25)->nullable();
+        if(!empty($prefix)){
+            $prefix = $prefix."_";
+        }
+
+        $this->string($prefix.'email',255)->nullable();
+        $this->string($prefix.'phone',25)->nullable();
+        $this->string($prefix.'mobile',25)->nullable();
     }
 
     public function lat_lon()
@@ -252,21 +327,49 @@ class Blueprint extends BaseBlueprint
         $this->decimal('longitude', 11, 8)->nullable();
     }
 
-    public function addressAndAdministrativeDivision($driver)
+    public function addressAndAdministrativeDivision($driver, $prefix="")
     {
-        $this->country_id($driver);
-        $this->uuid('state_id')->nullable()->index();
-        $this->jsonObject($driver, 'state');
-        $this->uuid('city_id')->nullable()->index();
-        $this->jsonObject($driver, 'city');
-        $this->uuid('sub_district_id')->nullable()->index();
-        $this->jsonObject($driver, 'sub_district');
-        $this->uuid('village_id')->nullable()->index();
-        $this->jsonObject($driver, 'village');
-        $this->jsonArray($driver, 'administrative_divisions');
-        $this->text('address')->nullable();
-        $this->text('address_line_2')->nullable();
-        $this->string('postal_code')->nullable();
-        $this->string('neighborhood_code')->nullable();
+        if(!empty($prefix)){
+            $prefix = $prefix."_";
+        }
+
+        $this->country_id($driver, $prefix);
+        $this->uuid($prefix.'state_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix.'state_row');
+        $this->uuid($prefix.'city_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix.'city_row');
+        $this->uuid($prefix.'sub_district_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix.'sub_district_row');
+        $this->uuid($prefix.'village_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix.'village_row');
+//        $this->jsonArray($driver, 'administrative_divisions');
+        $this->text($prefix.'address')->nullable();
+        $this->text($prefix.'address_line_2')->nullable();
+        $this->string($prefix.'postal_code')->nullable();
+        $this->string($prefix.'neighborhood_code')->nullable();
     }
+
+    public function cost_center_id($driver, $prefix="")
+    {
+        $column_id = "cost_center_id";
+        $column_json = "cost_center_row";
+        $table_source = "acc_cost_centers";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function money($driver, $name){
+        $this->decimal($name, 18, 4)->default(0)->nullable();
+
+//        if ($driver === 'pgsql') {
+//            $this->numeric($name)->default(0)->nullable();
+//        } else {
+//            $this->decimal($name, 18, 4)->default(0)->nullable();
+//        }
+    }
+
+    public function numeric($name){
+        return $this->addColumn('numeric', $name);
+    }
+
 }

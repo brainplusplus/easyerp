@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\ResCompanySequenceNumberResource\Pages;
 use App\Filament\Resources\ResCompanySequenceNumberResource\RelationManagers;
 use App\Models\Resources\ResCompanySequenceNumber;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -15,6 +16,8 @@ use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ResCompanySequenceNumberResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = ResCompanySequenceNumber::class;
 
     protected static ?string $navigationGroup = 'Configuration - Company';
@@ -26,7 +29,7 @@ class ResCompanySequenceNumberResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('company_id'),
-                Forms\Components\TextInput::make('company'),
+                Forms\Components\TextInput::make('company_row'),
                 Forms\Components\TextInput::make('code')
                     ->required()
                     ->maxLength(20),
@@ -36,7 +39,7 @@ class ResCompanySequenceNumberResource extends Resource
                 Forms\Components\TextInput::make('numbering_default')
                     ->maxLength(100),
                 Forms\Components\TextInput::make('module_id'),
-                Forms\Components\TextInput::make('module'),
+                Forms\Components\TextInput::make('module_row'),
                 Forms\Components\TextInput::make('prefix')
                     ->maxLength(50),
                 Forms\Components\TextInput::make('suffix')

@@ -5,7 +5,7 @@
         "name": "Purchase Order",
         "numbering_default": "PO/00001",
         "module_id": "88e28370-8cee-a85b-8d57-b07fb27f37da",
-        "module": {
+        "module_row": {
             "id": "88e28370-8cee-a85b-8d57-b07fb27f37da",
             "code": "PRC",
             "name": "Purchasing"
@@ -22,7 +22,7 @@
         "name": "Request for Quotation",
         "numbering_default": "RFQ/00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -39,7 +39,7 @@
         "name": "Quotation",
         "numbering_default": "QUO/2024/00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -56,7 +56,7 @@
         "name": "Sales Order",
         "numbering_default": "SO/2024/00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -73,7 +73,7 @@
         "name": "Sales - Customer",
         "numbering_default": "CUST-00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -90,7 +90,7 @@
         "name": "Sales - Customer Group",
         "numbering_default": "CG-00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -107,7 +107,7 @@
         "name": "Sales - Branch",
         "numbering_default": "BRCH-00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -124,7 +124,7 @@
         "name": "Sales - Pricelist",
         "numbering_default": "PL-00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -141,7 +141,7 @@
         "name": "Sales - Vendor",
         "numbering_default": "VEN-00001",
         "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module": {
+        "module_row": {
             "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
             "code": "SLS",
             "name": "Sales"
@@ -158,7 +158,7 @@
         "name": "Invoice",
         "numbering_default": "INV/2024/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -175,7 +175,7 @@
         "name": "Bills",
         "numbering_default": "BILL/2024/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -192,7 +192,7 @@
         "name": "Journal Entry/POS",
         "numbering_default": "POSS/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -209,7 +209,7 @@
         "name": "Journal Entry/Bank Payment",
         "numbering_default": "BNK/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -226,7 +226,7 @@
         "name": "Journal Entry/Cash Payment",
         "numbering_default": "CASH/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -243,7 +243,7 @@
         "name": "Journal Entry/Cash Outstanding",
         "numbering_default": "PCASH/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -260,7 +260,7 @@
         "name": "Journal Entry/Bank Outstanding",
         "numbering_default": "PBANK/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -277,7 +277,7 @@
         "name": "Journal Entry/Misc",
         "numbering_default": "MISC/2024/03/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -294,7 +294,7 @@
         "name": "Register Payment",
         "numbering_default": "RP/2024/00001",
         "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module": {
+        "module_row": {
             "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
             "code": "ACC",
             "name": "Accounting"
@@ -311,7 +311,7 @@
         "name": "POS Session",
         "numbering_default": "POS/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -328,7 +328,7 @@
         "name": "Deliveries",
         "numbering_default": "WH/OUT/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -345,7 +345,7 @@
         "name": "Good Receipt",
         "numbering_default": "WH/IN/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -362,7 +362,7 @@
         "name": "Internal Transfer",
         "numbering_default": "WH/INT/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -379,7 +379,7 @@
         "name": "Bad Stock",
         "numbering_default": "BS/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -396,7 +396,7 @@
         "name": "Scrap",
         "numbering_default": "SP/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -413,7 +413,7 @@
         "name": "POS Stock",
         "numbering_default": "WH/POS/00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -430,7 +430,7 @@
         "name": "Inventory - Product",
         "numbering_default": "MPD-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -447,7 +447,7 @@
         "name": "Inventory - Product Variant",
         "numbering_default": "MPV-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -464,7 +464,7 @@
         "name": "Inventory - Product Category",
         "numbering_default": "MPC-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -481,7 +481,7 @@
         "name": "Inventory - Product Brand",
         "numbering_default": "MPB-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -498,7 +498,7 @@
         "name": "Inventory - Product Group",
         "numbering_default": "PDG-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -515,7 +515,7 @@
         "name": "Inventory - UoM Category",
         "numbering_default": "MUC-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -532,7 +532,7 @@
         "name": "Inventory - UoM",
         "numbering_default": "MU-00001",
         "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module": {
+        "module_row": {
             "id": "49384f29-6595-8bab-4ff1-689e71d23401",
             "code": "INV",
             "name": "Inventory"
@@ -549,7 +549,7 @@
         "name": "Employee Number",
         "numbering_default": "EMP-00001",
         "module_id": "c445e56a-da34-2f95-bb9b-f267b4342100",
-        "module": {
+        "module_row": {
             "id": "c445e56a-da34-2f95-bb9b-f267b4342100",
             "code": "HRM",
             "name": "Human Resource"
@@ -566,7 +566,7 @@
         "name": "Employee ID",
         "numbering_default": "202400001",
         "module_id": "c445e56a-da34-2f95-bb9b-f267b4342100",
-        "module": {
+        "module_row": {
             "id": "c445e56a-da34-2f95-bb9b-f267b4342100",
             "code": "HRM",
             "name": "Human Resource"

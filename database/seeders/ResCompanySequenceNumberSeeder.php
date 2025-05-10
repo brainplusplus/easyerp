@@ -58,12 +58,12 @@ class ResCompanySequenceNumberSeeder extends Seeder
 
             $rowData = [...$data,
                 'company_id' => $company_id,
-                'company' => $company_json,
+                'company_row' => $company_json,
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
 //            $rowData['company_id'] = '01928bdc-5ece-7113-97b0-3ee48f1ebabe';
-            $rowData['module'] = json_encode($rowData['module'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
+            $rowData['module_row'] = json_encode($rowData['module_row'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
             $upsertData[] = $rowData;
             // When the batch size is reached, perform the upsert and reset the array
             if (count($upsertData) >= $batchSize) {

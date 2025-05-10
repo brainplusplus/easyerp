@@ -13,20 +13,23 @@ class ResCurrency extends Model
 
     protected $table = 'res_currencies';
 
-    protected $fillable = [
-        'code',
-        'name',
-        'symbol',
-        'position',
-        'currency_unit_label',
-        'currency_subunit_label',
-        'number_format',
-        'decimal_point',
-        'thousands_sep',
-        'decimal_places',
-        'rounding',
-        'is_active',
-    ];
+//    protected $fillable = [
+//        'code',
+//        'name',
+//        'symbol',
+//        'position',
+//        'currency_unit_label',
+//        'currency_subunit_label',
+//        'number_format',
+//        'decimal_point',
+//        'thousands_sep',
+//        'decimal_places',
+//        'rounding',
+//        'is_active',
+//    ];
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
 
     protected $casts = [
 //        'grouping' => JsonArray::class,

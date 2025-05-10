@@ -55,7 +55,7 @@ class ResSequenceNumberSeeder extends Seeder
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
-            $rowData['module'] = json_encode($rowData['module'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
+            $rowData['module_row'] = json_encode($rowData['module_row'], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES );
             $upsertData[] = $rowData;
             // When the batch size is reached, perform the upsert and reset the array
             if (count($upsertData) >= $batchSize) {

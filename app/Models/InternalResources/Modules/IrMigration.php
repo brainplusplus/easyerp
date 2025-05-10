@@ -18,15 +18,15 @@ class IrMigration extends Model
      *
      * @var array<int, string>
      */
-    protected $fillable = [
-        'name',
-        'code',
-        'parent_id',
-        'parent',
-    ];
+//    protected $fillable = [
+//        'name',
+//        'code',
+//        'parent_id',
+//        'parent_row',
+//    ];
 
     protected $casts = [
-        'parent' => JsonObject::class,
+        'parent_row' => JsonObject::class,
     ];
 
     protected function casts(): array

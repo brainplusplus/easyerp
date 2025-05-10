@@ -19,24 +19,26 @@ class ResAdministrativeDivision extends Model
 //        'timezones' => JsonArray::class,
     ];
 
-    protected $fillable = [
-        'name',
-        'country_id',
-        'country_code',
-        'country_name',
-        'code',
-        'area_code',
-        'parent_id',
-        'parent_code',
-        'parent_area_code',
-        'parent_name',
-        'level',
-        'level_type',
-        'level_name',
-        'latitude',
-        'longitude',
-        'zip_code',
-    ];
+//    protected $fillable = [
+//        'name',
+//        'country_id',
+//        'country_code',
+//        'country_name',
+//        'code',
+//        'area_code',
+//        'parent_id',
+//        'parent_code',
+//        'parent_area_code',
+//        'parent_name',
+//        'level',
+//        'level_type',
+//        'level_name',
+//        'latitude',
+//        'longitude',
+//        'zip_code',
+//    ];
+
+    protected $guarded = [];
 
     protected function casts(): array
     {
