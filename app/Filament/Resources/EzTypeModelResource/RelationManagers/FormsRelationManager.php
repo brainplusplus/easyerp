@@ -2,10 +2,10 @@
 
 namespace App\Filament\Resources\EzTypeModelResource\RelationManagers;
 
-use Filament\Forms;
+use App\Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\RelationManagers\RelationManager;
-use Filament\Tables;
+use App\Filament\Tables;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;

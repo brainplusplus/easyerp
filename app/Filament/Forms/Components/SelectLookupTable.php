@@ -3,7 +3,7 @@
 namespace App\Filament\Forms\Components;
 
 use Filament\Support\Contracts\TranslatableContentDriver;
-use Filament\Tables;
+use App\Filament\Tables;
 use Livewire\Component;
 use Filament\Tables\Concerns\InteractsWithTable;
 

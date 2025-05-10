@@ -22,10 +22,10 @@ use Nwidart\Modules\Facades\Module;
 use Symfony\Component\Process\Exception\ProcessFailedException;
 use Symfony\Component\Process\Process;
 use TomatoPHP\FilamentIcons\Components\IconPicker;
-use Filament\Forms;
+use App\Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
-use Filament\Tables;
+use App\Filament\Tables;
 //https://github.com/filamentphp/filament/discussions/9012
 class EzTypeModelPage extends Page implements HasTable
 {

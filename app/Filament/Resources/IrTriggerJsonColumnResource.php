@@ -4,10 +4,10 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\IrTriggerJsonColumnResource\Pages;
 use App\Models\InternalResources\Modules\IrTriggerJsonColumn;
-use Filament\Forms;
+use App\Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
-use Filament\Tables;
+use App\Filament\Tables;
 use Filament\Tables\Table;
 
 class IrTriggerJsonColumnResource extends Resource

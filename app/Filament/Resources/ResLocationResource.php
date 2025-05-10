@@ -6,10 +6,10 @@ use App\Filament\Resources\ResLocationResource\Pages;
 use App\Filament\Resources\ResLocationResource\RelationManagers;
 use App\Models\Resources\ResLocation;
 use App\Traits\Resources\GeneratesCleanModelLabel;
-use Filament\Forms;
+use App\Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
-use Filament\Tables;
+use App\Filament\Tables;
 use Filament\Tables\Table;
 
 class ResLocationResource extends Resource
