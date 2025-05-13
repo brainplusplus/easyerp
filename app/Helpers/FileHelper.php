@@ -56,5 +56,9 @@ class FileHelper
             'application/vnd.ms-powerpoint', // .ppt
             'application/vnd.openxmlformats-officedocument.presentationml.presentation', // .pptx
         ];
+//        return [
+//            '.jpg', '.jpeg', '.png', '.gif', '.webp',
+//            '.pdf', '.doc', '.docx', '.xls', '.xlsx', '.ppt', '.pptx',
+//        ];
     }
 }

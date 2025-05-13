@@ -16,7 +16,7 @@
 {{--    https://gist.github.com/tzmartin/1cf85dc3d975f94cfddc04bc0dd399be--}}
     <a href="{{ $url }}" target="_blank"
        class='text-primary-600 underline'>
-        📄 Open in new tab of : {{ $name }}
+        📄 Open {{ $name }}
     </a>
 @else
     <p>{{$name}} tidak di upload</p>

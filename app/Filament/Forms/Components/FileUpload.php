@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\HtmlString;
 use Illuminate\Support\Str;
+use Livewire\Features\SupportFileUploads\FileUploadConfiguration;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 class FileUpload extends \Filament\Forms\Components\FileUpload
@@ -51,12 +52,39 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
                 if (!$file instanceof TemporaryUploadedFile) {
                     $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
                 } else {
+                    $prefixPath = 'livewire-tmp/' ;
 //                    $url = $file->temporaryUrl();
-                    $url = URL::temporarySignedRoute(
-                        'custom.preview',
-                        now()->addMinutes(30),
-                        ['filename' => $file->getFilename()]
-                    );
+//                    $disk = FileUploadConfiguration::disk();
+//                    if($disk == 's3'){
+//                        $prefixPath = 'livewire-tmp/' ;
+//                        $path = Storage::disk(FileUploadConfiguration::disk())->path($prefixPath.$file->getFilename());
+////                        dd($path);
+//                        $url = Storage::disk('s3')->temporaryUrl($path, now()->addMinutes(30));
+//                        $url = urldecode($url);
+//                    }else {
+//                        $url = URL::temporarySignedRoute(
+//                            'custom.preview',
+//                            now()->addMinutes(30),
+//                            ['filename' => $file->getFilename()]
+//                        );
+//                    }
+//                    $url = URL::temporarySignedRoute(
+//                        'custom.preview',
+//                        now()->addMinutes(30),
+//                        ['filename' => $file->getFilename()]
+//                    );
+                    $env = env('LIVEWIRE_TEMPORARY_FILESYSTEM', 's3');
+                    if($env == 's3') {
+                        Storage::disk('s3')->put($prefixPath.$file->getFilename(), file_get_contents($file->getPathname()));
+                        $url = Storage::disk('s3')->temporaryUrl($prefixPath.$file->getFilename(), now()->addMinutes(30));
+                        $url = urldecode($url);
+                    }else{
+                        $url = URL::temporarySignedRoute(
+                            'custom.preview',
+                            now()->addMinutes(30),
+                            ['filename' => $file->getFilename()]
+                        );
+                    }
                 }
                 $type = FileHelper::getFileType($url);
                 if (!empty($this->prevView)) {
@@ -72,6 +100,7 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
                 }
                 $this->hasPreviewHtml = true;
                 $this->previewUrl = $url;
+//                $this->state([$file]);
             }
             $this->previewViewHtml = $allRenderedView;
         }
