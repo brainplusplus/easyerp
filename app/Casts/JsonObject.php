@@ -13,14 +13,16 @@ class JsonObject implements CastsAttributes
      * @param array<string, mixed> $attributes
      * @return array<string, mixed>
      */
-    public function get(Model $model, string $key, mixed $value, array $attributes): array
+    public function get(Model $model, string $key, mixed $value, array $attributes): null|\stdClass|array
     {
 
-        $val = json_decode($value, true);
-//        var_dump($value);
-//        var_dump($val);
-//        dd($val);
-        return $val == null ? [] : $val;
+        if(false) {
+            $val = json_decode($value, true);
+            return $val == null ? [] : $val;
+        }else{
+            $decoded = json_decode($value, true);
+            return is_array($decoded) ? (object) $decoded : null;
+        }
     }
 
     /**
@@ -30,14 +32,23 @@ class JsonObject implements CastsAttributes
      */
     public function set(Model $model, string $key, mixed $value, array $attributes): string
     {
-        if($value === null) {
-            return '{}';
-        }
-        else if (is_array($value)) {
+        if(false) {
+            if($value === null) {
+                return '{}';
+            }
+            else if (is_array($value)) {
+                return json_encode($value, JSON_UNESCAPED_UNICODE);
+            } else {
+                return $value;
+            }
+        }else{
+            if (is_object($value)) {
+                $value = (array) $value;
+            }
+
             return json_encode($value, JSON_UNESCAPED_UNICODE);
-        } else {
-            return $value;
         }
+
 //        return json_encode($value);
     }
 }

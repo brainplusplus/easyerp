@@ -2,7 +2,7 @@
 
 namespace App\Traits\Helpers\Filament\Forms\Components;
 
-use Filament\Forms\Components\FileUpload;
+use App\Filament\Forms\Components\FileUpload;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 trait HasFormUploadFileGenerators
@@ -21,7 +21,8 @@ trait HasFormUploadFileGenerators
             'max_size' => 1024 * 10, // 10Mb
             'accepts' => ['image/*','application/pdf','video/*'],
         ]
-    ){
+    ): FileUpload
+    {
         $id = $options['id'] ?? '';
         $label = $options['label'] ?? '';
         $prefix = $options['prefix'] ?? $id;
@@ -43,6 +44,7 @@ trait HasFormUploadFileGenerators
         }
 
         $fileUpload = FileUpload::make($id)
+            ->disk('s3')
             ->acceptedFileTypes($accepts)
             ->label($label)
             ->placeholder($placeholder)
@@ -59,7 +61,8 @@ trait HasFormUploadFileGenerators
         return $fileUpload;
     }
 
-    private static function generatePlaceholderFileType($accepts){
+    private static function generatePlaceholderFileType($accepts): string
+    {
         $placeholder_type_file = "";
         foreach($accepts as $idx => $accept){
             if($idx == 0){
@@ -80,7 +83,8 @@ trait HasFormUploadFileGenerators
         return $placeholder_type_file;
     }
 
-    private static function generatePlaceholderFileSize($min_size, $max_size){
+    private static function generatePlaceholderFileSize($min_size, $max_size): string
+    {
         $placeholder_size = "";
         if($min_size > 0) {
             $placeholder_size .= " min ".($min_size < 1024 ? $min_size." Kb":($min_size/1024)." Mb");
@@ -105,7 +109,8 @@ trait HasFormUploadFileGenerators
             'max_size' => 1024 * 10, // 10Mb
             'accepts' => ['image/*'],
         ]
-    ){
+    ): FileUpload
+    {
         $options['id'] = $options['id'] ?? '';
         $options['label'] = $options['label'] ?? '';
         $options['min_size'] = $options['min_size'] ?? 0;
@@ -133,7 +138,8 @@ trait HasFormUploadFileGenerators
             'min_size' => 0,
             'max_size' => 1024 * 10, // 10Mb
         ]
-    ){
+    ): FileUpload
+    {
         $options['id'] = $options['id'] ?? '';
         $options['label'] = $options['label'] ?? '';
         $options['min_size'] = $options['min_size'] ?? 0;
@@ -161,7 +167,8 @@ trait HasFormUploadFileGenerators
             'max_size' => 1024 * 10, // 10Mb
             'accepts' => ['application/pdf'],
         ]
-    ){
+    ): FileUpload
+    {
         $options['id'] = $options['id'] ?? '';
         $options['label'] = $options['label'] ?? '';
         $options['min_size'] = $options['min_size'] ?? 0;

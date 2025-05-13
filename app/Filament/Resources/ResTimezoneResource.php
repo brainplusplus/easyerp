@@ -22,6 +22,8 @@ class ResTimezoneResource extends Resource
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
+    protected static ?string $navigationGroup = 'Configuration - Location';
+
     public static function form(Form $form): Form
     {
         return $form

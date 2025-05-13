@@ -17,7 +17,44 @@ class FileHelper
             return 'Image';
         }
 
+        if (in_array($fileExtension, ['doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx'])) {
+            return 'Document';
+        }
+
         // Jika ekstensi file tidak cocok dengan PDF atau gambar
         return 'Unknown';
+    }
+
+    public static function getFileExtension($filePath): string {
+        return strtolower(pathinfo($filePath, PATHINFO_EXTENSION));
+    }
+
+    public static function getAllAcceptedFileTypes(): array {
+        return [
+            'text/plain',
+            // Images
+            'image/jpeg',
+            'image/png',
+            'image/gif',
+            'image/webp',
+            'image/svg+xml',
+            'image/bmp',
+            'image/tiff',
+
+            // PDF
+            'application/pdf',
+
+            // Word
+            'application/msword', // .doc
+            'application/vnd.openxmlformats-officedocument.wordprocessingml.document', // .docx
+
+            // Excel
+            'application/vnd.ms-excel', // .xls
+            'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', // .xlsx
+
+            // PowerPoint
+            'application/vnd.ms-powerpoint', // .ppt
+            'application/vnd.openxmlformats-officedocument.presentationml.presentation', // .pptx
+        ];
     }
 }

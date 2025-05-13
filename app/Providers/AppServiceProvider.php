@@ -6,6 +6,10 @@ use App\Helpers\IrModuleHelper;
 use App\Helpers\StringHelper;
 use App\Models\EzTypes\EzTypeModule;
 use BezhanSalleh\PanelSwitch\PanelSwitch;
+use Filament\Support\Assets\Js;
+use Filament\Support\Facades\FilamentAsset;
+use Illuminate\Database\Schema\Grammars\PostgresGrammar;
+use Illuminate\Support\Fluent;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -35,6 +39,13 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        PostgresGrammar::macro('typeNumeric', function (Fluent $column) {
+            if($column->precision && $column->scale){
+                return "numeric({$column->precision}, {$column->scale})";
+            }
+            return "numeric";
+        });
+
         app('translator')->addNamespace('filament-ir-modules', lang_path() . '/filament-ir-modules/');
         //
         $allModule = IrModuleHelper::getModuleMetaList();
@@ -57,5 +68,10 @@ class AppServiceProvider extends ServiceProvider
                 $panelSwitch->simple();
 
         });
+
+        FilamentAsset::register([
+            // Or via CDN
+            Js::make('sweetalert2', 'https://cdn.jsdelivr.net/npm/sweetalert2@11'),
+        ]);
     }
 }

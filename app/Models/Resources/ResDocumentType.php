@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models\Resources;
+
+use App\Traits\FromCodeUuid;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ResDocumentType extends Model
+{
+    use HasFactory, FromCodeUuid;
+
+    protected $table = 'res_document_types';
+    //
+
+    protected $guarded = []; // Semua atribut boleh diisi massal
+
+
+    protected $casts = [
+//        'grouping' => JsonArray::class,
+    ];
+
+    protected function casts(): array
+    {
+        return $this->casts;
+    }
+}

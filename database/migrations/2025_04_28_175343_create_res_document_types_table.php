@@ -21,9 +21,9 @@ return new class extends Migration
 
         $schema->create('res_document_types', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->string('module_name',50);
-            $table->string('model_name',50);
-            $table->string('table_name',50);
+            $table->string('module_name',50)->nullable();
+            $table->string('model_name',50)->nullable();
+            $table->string('table_name',50)->nullable();
             $table->string('name',100);
             $table->text('description')->nullable();
             $table->userByAndTimestampsAndSoftDelete();
@@ -35,6 +35,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('res_banks');
+        Schema::dropIfExists('res_document_types');
     }
 };

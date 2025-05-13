@@ -5,6 +5,7 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\IrTriggerJsonColumnResource\Pages;
 use App\Models\InternalResources\Modules\IrTriggerJsonColumn;
 use App\Filament\Forms;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use App\Filament\Tables;
@@ -12,10 +13,13 @@ use Filament\Tables\Table;
 
 class IrTriggerJsonColumnResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = IrTriggerJsonColumn::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
 
+    protected static ?string $navigationGroup = 'Configuration - Others';
     public static function form(Form $form): Form
     {
         return $form

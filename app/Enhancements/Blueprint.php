@@ -6,6 +6,7 @@ use App\Helpers\StringHelper;
 use App\Models\InternalResources\Modules\IrTriggerJsonColumn;
 use Illuminate\Database\Query\Expression;
 use Illuminate\Database\Schema\Blueprint as BaseBlueprint;
+use Illuminate\Support\Fluent;
 
 class Blueprint extends BaseBlueprint
 {
@@ -302,12 +303,12 @@ class Blueprint extends BaseBlueprint
 
     public function imagePhoto($name='photo')
     {
-        $this->string('img_'.$name,255)->nullable();
+        $this->string($name.'_url',255)->nullable();
     }
 
     public function imageLogo($name='logo')
     {
-        $this->string('img_'.$name,255)->nullable();
+        $this->string($name.'_url',255)->nullable();
     }
 
     public function emailAndPhone($prefix="")
@@ -329,11 +330,11 @@ class Blueprint extends BaseBlueprint
 
     public function addressAndAdministrativeDivision($driver, $prefix="")
     {
+
+        $this->country_id($driver, $prefix);
         if(!empty($prefix)){
             $prefix = $prefix."_";
         }
-
-        $this->country_id($driver, $prefix);
         $this->uuid($prefix.'state_id')->nullable()->index();
         $this->jsonObject($driver, $prefix.'state_row');
         $this->uuid($prefix.'city_id')->nullable()->index();
@@ -359,17 +360,19 @@ class Blueprint extends BaseBlueprint
     }
 
     public function money($driver, $name){
-        $this->decimal($name, 18, 4)->default(0)->nullable();
+//        $this->decimal($name, 18, 4)->default(0)->nullable();
 
-//        if ($driver === 'pgsql') {
-//            $this->numeric($name)->default(0)->nullable();
-//        } else {
-//            $this->decimal($name, 18, 4)->default(0)->nullable();
-//        }
+        if ($driver === 'pgsql') {
+            $this->numeric($name)->default(0)->nullable();
+        } else {
+            $this->decimal($name, 18, 4)->default(0)->nullable();
+        }
     }
 
-    public function numeric($name){
-        return $this->addColumn('numeric', $name);
+    public function numeric(string $column, ?int $precision = null, ?int $scale = null): Fluent
+    {
+        return $this->addColumn('numeric', $column, compact('precision', 'scale'));
     }
+
 
 }

@@ -7,6 +7,7 @@ use App\Traits\OrderedUuid;
 //use Filament\Models\Contracts\FilamentUser;
 //use Filament\Models\Contracts\HasAvatar;
 //use Filament\Panel;
+use Filament\Models\Contracts\HasAvatar;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
@@ -17,8 +18,7 @@ use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 //use Laravel\Sanctum\HasApiTokens;
 //use Spatie\Permission\Traits\HasRoles;
 
-class ResUser extends Authenticatable
-//    implements FilamentUser, HasAvatar
+class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
 {
 //    use HasApiTokens, HasFactory, Notifiable, TwoFactorAuthenticatable, HasRoles, OrderedUuid;
     use HasFactory, Notifiable, OrderedUuid, TwoFactorAuthenticatable;
@@ -62,7 +62,10 @@ class ResUser extends Authenticatable
 
     public function getFilamentAvatarUrl(): ?string
     {
-        return $this->avatar_url ? Storage::url($this->avatar_url) : 'https://ui-avatars.com/api/?name='.urlencode($this->name) ;
+        $avatar_url = $this->avatar_url ? Storage::disk(env('FILESYSTEM_DISK', 's3'))
+            ->url($this->avatar_url) : 'https://ui-avatars.com/api/?name='.urlencode($this->name);
+//        dd($avatar_url);
+        return $avatar_url;
     }
 //    public function canAccessPanel(Panel $panel): bool
 //    {

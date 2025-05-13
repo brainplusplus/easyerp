@@ -66,6 +66,7 @@ class ScaffoldResource extends Resource
 
                                 Forms\Components\Select::make('Choose Table')
                                     ->options(self::getAllTableNames())
+                                    ->searchable()
                                     ->reactive()
                                     ->afterStateUpdated(function (Set $set, $state) {
                                         $allTables = self::getAllTableNames();

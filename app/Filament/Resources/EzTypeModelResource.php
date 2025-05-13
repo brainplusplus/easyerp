@@ -8,6 +8,7 @@ use App\Helpers\IrModuleHelper;
 use App\Helpers\UrlHelper;
 use App\Models\Resources\ResAdministrativeDivision;
 use App\Models\EzTypes\EzTypeModel;
+use App\Traits\Resources\GeneratesCleanModelLabel;
 use Awcodes\TableRepeater\Components\TableRepeater;
 use Awcodes\TableRepeater\Header;
 use App\Filament\Forms;
@@ -32,6 +33,8 @@ use RalphJSmit\Livewire\Urls\Facades\Url;
 //https://github.com/filamentphp/filament/discussions/13155
 class EzTypeModelResource extends Resource
 {
+    use GeneratesCleanModelLabel;
+
     protected static ?string $model = EzTypeModel::class;
 
     protected static ?string $navigationGroup = 'System';

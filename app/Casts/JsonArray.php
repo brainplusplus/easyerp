@@ -15,12 +15,23 @@ class JsonArray implements CastsAttributes
      */
     public function get(Model $model, string $key, mixed $value, array $attributes): array
     {
-        if($value == null) return [];
-        $val = json_decode($value, true);
+        if(false){
+            if($value == null) return [];
+            $val = json_decode($value, true);
+//        $val = json_decode($value);
 //        var_dump($value);
 //        var_dump($val);
 //        dd($val);
-        return $val;
+            return $val;
+        }else{
+            $array = json_decode($value, true) ?? [];
+
+            // Konversi ke array of object (stdClass)
+            return array_map(function ($item) {
+                return (object) $item;
+            }, $array);
+        }
+
     }
 
     /**
@@ -33,7 +44,7 @@ class JsonArray implements CastsAttributes
         if($value === null) {
             return json_encode([], JSON_UNESCAPED_UNICODE);
         }
-        else if (is_array($value)) {
+        else if (is_array($value) || is_object($value)) {
             return json_encode($value, JSON_UNESCAPED_UNICODE);
         } else {
             return $value;

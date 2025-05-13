@@ -2,9 +2,113 @@
 
 namespace App\Filament\Forms\Components;
 
+use App\Helpers\FileHelper;
 use App\Traits\Filament\OverrideFormComponentLabel;
+use Filament\Forms\Components\Actions\Action;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\URL;
+use Illuminate\Support\HtmlString;
+use Illuminate\Support\Str;
+use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 class FileUpload extends \Filament\Forms\Components\FileUpload
 {
     use OverrideFormComponentLabel;
+
+    protected string $view = 'filament.forms.components.file-upload-extended.file-upload-extended';
+    protected string $defaultPrevView = "filament.forms.components.file-upload-extended.preview-file";
+
+    protected $previewViewHtml = "";
+    protected $prevView = "";
+    protected $prevData = [];
+
+    protected $hasPreviewHtml = false;
+
+    protected $prevUsingNative = false;
+
+    protected $showPreviewHtml = false;
+
+    protected $previewUrl = null;
+
+    public function previewView(
+        ?string $view = null,
+        array|callable $data = [],
+        $usingNativePreview = false,
+    ): static
+    {
+        $this->prevView = $view;
+        $this->prevData = $data;
+        $this->prevUsingNative = $usingNativePreview;
+//        $this->previewable($usingNativePreview);
+        $this->previewable(false);
+        return $this;
+    }
+
+    public function previewViewHtml() {
+        $allRenderedView = "";
+        if(!$this->prevUsingNative) {
+            foreach ($this->getState() as $file) {
+                if (!$file instanceof TemporaryUploadedFile) {
+                    $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
+                } else {
+//                    $url = $file->temporaryUrl();
+                    $url = URL::temporarySignedRoute(
+                        'custom.preview',
+                        now()->addMinutes(30),
+                        ['filename' => $file->getFilename()]
+                    );
+                }
+                $type = FileHelper::getFileType($url);
+                if (!empty($this->prevView)) {
+                    $allRenderedView .= view($this->prevView, $this->prevData)->render();
+                } else {
+                    $allRenderedView .= view($this->defaultPrevView,
+                        [
+                            "url" => $url,
+                            "type" => $type,
+                            "name" => $this->getLabel()
+                        ]
+                    )->render();
+                }
+                $this->hasPreviewHtml = true;
+                $this->previewUrl = $url;
+            }
+            $this->previewViewHtml = $allRenderedView;
+        }
+        return $this->evaluate($this->previewViewHtml);
+    }
+
+    public function hasPreviewHtml(): bool
+    {
+        $this->previewViewHtml();
+        return $this->hasPreviewHtml;
+    }
+
+    public bool $showModal = false;
+
+    public function preview()
+    {
+        $this->previewViewHtml();
+        $this->showModal = true;
+    }
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        $this->registerActions([
+            Action::make('preview')
+                ->label('Preview')
+                ->action(fn (self $component) => $component->preview())
+                ->modalContent(fn (self $component) => new HtmlString($component->getPreviewHtml()))
+                ->modalSubmitAction(false)
+                ->modalCancelActionLabel('Close'),
+        ]);
+    }
+
+    public function getPreviewHtml(): HtmlString
+    {
+        return new HtmlString($this->previewViewHtml);
+    }
+
 }

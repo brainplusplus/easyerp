@@ -27,11 +27,11 @@ class ResLocationResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('longitude')->required(),
-                Forms\Components\TextInput::make('created_by')->required(),
+
                 Forms\Components\TextInput::make('city_row')->required(),
-                Forms\Components\TextInput::make('updated_by')->required(),
+
                 Forms\Components\TextInput::make('sub_district_id')->required(),
-                Forms\Components\TextInput::make('deleted_by')->required(),
+
                 Forms\Components\TextInput::make('sub_district_row')->required(),
                 Forms\Components\TextInput::make('village_id')->required(),
                 Forms\Components\TextInput::make('village_row')->required(),
@@ -42,15 +42,15 @@ class ResLocationResource extends Resource
                 Forms\Components\TextInput::make('state_row')->required(),
                 Forms\Components\TextInput::make('city_id')->required(),
                 Forms\Components\TextInput::make('latitude')->required(),
-                Forms\Components\TextInput::make('deleted_name')->required(),
+
                 Forms\Components\TextInput::make('name')->required(),
-                Forms\Components\TextInput::make('img_photo')->required(),
+                Forms\Components\TextInput::make('photo_url')->required(),
                 Forms\Components\TextInput::make('address')->required(),
                 Forms\Components\TextInput::make('address_line_2')->required(),
                 Forms\Components\TextInput::make('postal_code')->required(),
                 Forms\Components\TextInput::make('neighborhood_code')->required(),
                 Forms\Components\TextInput::make('type')->required(),
-                Forms\Components\TextInput::make('created_name')->required(),
+
                 Forms\Components\TextInput::make('updated_name')->required()
             ]);
     }
@@ -60,11 +60,11 @@ class ResLocationResource extends Resource
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('longitude')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('created_by')->sortable()->searchable(),
+
 Tables\Columns\TextColumn::make('city_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('updated_by')->sortable()->searchable(),
+
 Tables\Columns\TextColumn::make('sub_district_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('deleted_by')->sortable()->searchable(),
+
 Tables\Columns\TextColumn::make('sub_district_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('village_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('village_row')->sortable()->searchable(),
@@ -75,15 +75,15 @@ Tables\Columns\TextColumn::make('state_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('state_row')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('city_id')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('latitude')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('deleted_name')->sortable()->searchable(),
+
 Tables\Columns\TextColumn::make('name')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('img_photo')->sortable()->searchable(),
+Tables\Columns\TextColumn::make('photo_url')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('address')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('address_line_2')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('postal_code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('neighborhood_code')->sortable()->searchable(),
 Tables\Columns\TextColumn::make('type')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('created_name')->sortable()->searchable(),
+
 Tables\Columns\TextColumn::make('updated_name')->sortable()->searchable()
             ])
             ->filters([
