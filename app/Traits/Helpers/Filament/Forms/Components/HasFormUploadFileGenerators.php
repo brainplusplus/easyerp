@@ -57,6 +57,8 @@ trait HasFormUploadFileGenerators
             ->preserveFilenames()
             ->minSize($min_size)
             ->maxSize($max_size)
+            ->disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))
+//            ->previewView()
             ->fetchFileInformation(false);
         return $fileUpload;
     }

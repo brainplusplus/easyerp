@@ -76,10 +76,11 @@ class Blueprint extends BaseBlueprint
 
         $this->uuid($column_id)->nullable()->index();
         $this->jsonObject($driver, $column_json);
-        if($is_insert_trigger){
+//        if($is_insert_trigger)
+        {
             $this->insertToIrTriggerJsonColumns(
                 $table_source, 'id',
-                $column_id, $column_json,'object'
+                $column_id, $column_json,'object', $is_insert_trigger
             );
         }
     }
@@ -94,17 +95,18 @@ class Blueprint extends BaseBlueprint
 
         $this->jsonArray($driver, $column_id);
         $this->jsonArray($driver, $column_json);
-        if($is_insert_trigger) {
+//        if($is_insert_trigger)
+        {
             $this->insertToIrTriggerJsonColumns(
                 $table_source, 'id',
-                $column_id, $column_json, 'array'
+                $column_id, $column_json, 'array', $is_insert_trigger
             );
         }
     }
 
     public function insertToIrTriggerJsonColumns(
         $sourceTable, $sourceFieldId, $destinationFieldId,
-        $destinationFieldTarget, $destinationFieldType)
+        $destinationFieldTarget, $destinationFieldType, $isActive=true)
     {
 //        DB::table('ir_trigger_json_columns')->insert([
 //            'id' => Str::orderedUuid(),
@@ -125,6 +127,7 @@ class Blueprint extends BaseBlueprint
             'destination_field_id' => $destinationFieldId,
             'destination_field_target' => $destinationFieldTarget,
             'destination_field_type' => $destinationFieldType,
+            'is_active' => $isActive
         ];
         $list = [];
         $list[] = $data;
@@ -149,13 +152,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function document_type_id($driver, $prefix="")
+    public function document_type_id($driver, $prefix="", $isInsertTrigger = true)
     {
         $column_id = "document_type_id";
         $column_json = "document_type_row";
         $table_source = "res_document_types";
 
-        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix, $isInsertTrigger);
 
     }
 

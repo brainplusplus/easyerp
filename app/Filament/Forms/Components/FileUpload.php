@@ -73,7 +73,7 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
 //                        now()->addMinutes(30),
 //                        ['filename' => $file->getFilename()]
 //                    );
-                    $env = env('LIVEWIRE_TEMPORARY_FILESYSTEM', 's3');
+                    $env = env('LIVEWIRE_TEMPORARY_FILESYSTEM', 'local');
                     if($env == 's3') {
                         Storage::disk('s3')->put($prefixPath.$file->getFilename(), file_get_contents($file->getPathname()));
                         $url = Storage::disk('s3')->temporaryUrl($prefixPath.$file->getFilename(), now()->addMinutes(30));

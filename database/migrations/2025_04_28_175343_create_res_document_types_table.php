@@ -24,6 +24,7 @@ return new class extends Migration
             $table->string('module_name',50)->nullable();
             $table->string('model_name',50)->nullable();
             $table->string('table_name',50)->nullable();
+            $table->string('code',100);
             $table->string('name',100);
             $table->text('description')->nullable();
             $table->userByAndTimestampsAndSoftDelete();
