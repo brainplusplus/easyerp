@@ -48,11 +48,12 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
     public function previewViewHtml() {
         $allRenderedView = "";
         if(!$this->prevUsingNative) {
-            foreach ($this->getState() as $file) {
-                if (!$file instanceof TemporaryUploadedFile) {
-                    $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
-                } else {
-                    $prefixPath = 'livewire-tmp/' ;
+            if($this->getState()) {
+                foreach ($this->getState() as $file) {
+                    if (!$file instanceof TemporaryUploadedFile) {
+                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
+                    } else {
+                        $prefixPath = 'livewire-tmp/';
 //                    $url = $file->temporaryUrl();
 //                    $disk = FileUploadConfiguration::disk();
 //                    if($disk == 's3'){
@@ -73,34 +74,35 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
 //                        now()->addMinutes(30),
 //                        ['filename' => $file->getFilename()]
 //                    );
-                    $env = env('LIVEWIRE_TEMPORARY_FILESYSTEM', 'local');
-                    if($env == 's3') {
-                        Storage::disk('s3')->put($prefixPath.$file->getFilename(), file_get_contents($file->getPathname()));
-                        $url = Storage::disk('s3')->temporaryUrl($prefixPath.$file->getFilename(), now()->addMinutes(30));
-                        $url = urldecode($url);
-                    }else{
-                        $url = URL::temporarySignedRoute(
-                            'custom.preview',
-                            now()->addMinutes(30),
-                            ['filename' => $file->getFilename()]
-                        );
+                        $env = env('LIVEWIRE_TEMPORARY_FILESYSTEM', 'local');
+                        if ($env == 's3') {
+                            Storage::disk('s3')->put($prefixPath . $file->getFilename(), file_get_contents($file->getPathname()));
+                            $url = Storage::disk('s3')->temporaryUrl($prefixPath . $file->getFilename(), now()->addMinutes(30));
+                            $url = urldecode($url);
+                        } else {
+                            $url = URL::temporarySignedRoute(
+                                'custom.preview',
+                                now()->addMinutes(30),
+                                ['filename' => $file->getFilename()]
+                            );
+                        }
                     }
-                }
-                $type = FileHelper::getFileType($url);
-                if (!empty($this->prevView)) {
-                    $allRenderedView .= view($this->prevView, $this->prevData)->render();
-                } else {
-                    $allRenderedView .= view($this->defaultPrevView,
-                        [
-                            "url" => $url,
-                            "type" => $type,
-                            "name" => $this->getLabel()
-                        ]
-                    )->render();
-                }
-                $this->hasPreviewHtml = true;
-                $this->previewUrl = $url;
+                    $type = FileHelper::getFileType($url);
+                    if (!empty($this->prevView)) {
+                        $allRenderedView .= view($this->prevView, $this->prevData)->render();
+                    } else {
+                        $allRenderedView .= view($this->defaultPrevView,
+                            [
+                                "url" => $url,
+                                "type" => $type,
+                                "name" => $this->getLabel()
+                            ]
+                        )->render();
+                    }
+                    $this->hasPreviewHtml = true;
+                    $this->previewUrl = $url;
 //                $this->state([$file]);
+                }
             }
             $this->previewViewHtml = $allRenderedView;
         }

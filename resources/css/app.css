@@ -1,3 +1,37 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+/* OdooSelect component styles */
+.filament-odoo-select-search-more {
+    font-style: italic;
+    color: var(--primary-600);
+    margin-top: 0.5rem;
+}
+
+/* Modal table styles */
+.filament-modal-content table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.filament-modal-content table th {
+    font-weight: 600;
+    text-align: left;
+    padding: 0.75rem 1rem;
+    background-color: theme('colors.gray.50');
+    border-bottom: 1px solid theme('colors.gray.200');
+}
+
+.filament-modal-content table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid theme('colors.gray.200');
+}
+
+.dark .filament-modal-content table th {
+    background-color: theme('colors.gray.800');
+    border-bottom: 1px solid theme('colors.gray.700');
+}
+
+.dark .filament-modal-content table td {
+    border-bottom: 1px solid theme('colors.gray.700');
+}

@@ -2,6 +2,7 @@
 
 namespace App\Models\InternalResources\Modules;
 
+use App\Traits\HasJsonColumns;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -10,7 +11,7 @@ use Spatie\LaravelSettings\Models\SettingsProperty;
 
 class IrSetting extends SettingsProperty
 {
-    use HasFactory, HasUuids;
+    use HasFactory, HasUuids, HasJsonColumns;
 
     protected $table = 'ir_settings';
 }

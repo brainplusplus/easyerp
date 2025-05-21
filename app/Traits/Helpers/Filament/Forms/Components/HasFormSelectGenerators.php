@@ -38,9 +38,9 @@ trait HasFormSelectGenerators
                 ->afterStateUpdated(function ($state, callable $set) use ($field,$field_id, $field_json, $label, $model) {
                     $data = $model::find($state);
                     if ($data) {
-                        $set($field_json, json_encode($data->toArray()));
+                        $set($field_json, $data->toArray());
                     } else {
-                        $set($field_json, '{}');
+                        $set($field_json, null);
                     }
                 }),
             Hidden::make($field_json)

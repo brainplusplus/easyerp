@@ -3,6 +3,7 @@
 namespace App\Models\Resources;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
+use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
 //use Filament\Models\Contracts\FilamentUser;
 //use Filament\Models\Contracts\HasAvatar;
@@ -21,7 +22,7 @@ use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
 {
 //    use HasApiTokens, HasFactory, Notifiable, TwoFactorAuthenticatable, HasRoles, OrderedUuid;
-    use HasFactory, Notifiable, OrderedUuid, TwoFactorAuthenticatable;
+    use HasFactory, Notifiable, OrderedUuid, TwoFactorAuthenticatable, HasJsonColumns;
 
     protected $table = 'res_users';
 

@@ -5,13 +5,14 @@ namespace App\Models\Resources;
 use App\Casts\JsonArray;
 use App\Casts\JsonObject;
 use App\Traits\FromCodeUuid;
+use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResModule extends Model
 {
-    use HasFactory, FromCodeUuid;
+    use HasFactory, FromCodeUuid, HasJsonColumns;
 
     protected $table = 'res_modules';
 

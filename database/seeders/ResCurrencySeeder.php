@@ -1,6 +1,7 @@
 <?php
 
 namespace Database\Seeders;
+use App\Helpers\ArrayHelper;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\DB;
@@ -49,14 +50,14 @@ class ResCurrencySeeder extends Seeder
 
             // When the batch size is reached, perform the upsert and reset the array
             if (count($upsertData) >= $batchSize) {
-                DB::table(self::TABLE)->upsert($upsertData, ['code'], ['name', 'updated_at']);
+                DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['code'], ['name', 'updated_at']);
                 $upsertData = []; // Reset the array for the next batch
             }
         }
 
         // Perform upsert for any remaining data
         if (!empty($upsertData)) {
-            DB::table(self::TABLE)->upsert($upsertData, ['code'], ['name', 'updated_at']);
+            DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['code'], ['name', 'updated_at']);
         }
     }
 }

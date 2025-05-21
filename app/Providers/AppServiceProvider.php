@@ -6,6 +6,7 @@ use App\Helpers\IrModuleHelper;
 use App\Helpers\StringHelper;
 use App\Models\EzTypes\EzTypeModule;
 use BezhanSalleh\PanelSwitch\PanelSwitch;
+use Filament\Support\Assets\Css;
 use Filament\Support\Assets\Js;
 use Filament\Support\Facades\FilamentAsset;
 use Illuminate\Database\Schema\Grammars\PostgresGrammar;
@@ -71,7 +72,10 @@ class AppServiceProvider extends ServiceProvider
 
         FilamentAsset::register([
             // Or via CDN
+            Css::make('tabulator-css', 'https://unpkg.com/tabulator-tables@5.4.3/dist/css/tabulator.min.css'),
+            Js::make('tabulator-js', 'https://unpkg.com/tabulator-tables@5.4.3/dist/js/tabulator.min.js'),
             Js::make('sweetalert2', 'https://cdn.jsdelivr.net/npm/sweetalert2@11'),
+
         ]);
     }
 }

@@ -1,6 +1,7 @@
 <?php
 
 namespace Database\Seeders;
+use App\Helpers\ArrayHelper;
 use App\Helpers\StringHelper;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
@@ -52,14 +53,14 @@ class ResIndustrySeeder extends Seeder
 
             // When the batch size is reached, perform the upsert and reset the array
             if (count($upsertData) >= $batchSize) {
-                DB::table(self::TABLE)->upsert($upsertData, ['code'], ['name', 'full_name', 'updated_at']);
+                DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['code'], ['name', 'full_name', 'updated_at']);
                 $upsertData = []; // Reset the array for the next batch
             }
         }
 
         // Perform upsert for any remaining data
         if (!empty($upsertData)) {
-            DB::table(self::TABLE)->upsert($upsertData, ['code'], ['name', 'full_name', 'updated_at']);
+            DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['code'], ['name', 'full_name', 'updated_at']);
         }
     }
 }

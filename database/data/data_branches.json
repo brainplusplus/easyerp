@@ -1,0 +1,22 @@
+[
+  {
+      "code": "HO",
+      "name":"HO (Kantor Pusat)"
+  },
+    {
+        "code": "Melak",
+        "name":"Melak"
+    },
+    {
+        "code": "Jembayan",
+        "name":"Jembayan"
+    },
+    {
+        "code": "Sanggata",
+        "name":"Sanggata"
+    },
+    {
+        "code": "Kideco",
+        "name":"Kideco"
+    }
+]

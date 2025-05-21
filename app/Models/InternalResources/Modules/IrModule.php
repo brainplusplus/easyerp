@@ -4,13 +4,14 @@ namespace App\Models\InternalResources\Modules;
 
 use App\Casts\JsonArray;
 use App\Traits\FromFieldsForUuid;
+use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class IrModule extends Model
 {
-    use HasFactory, FromFieldsForUuid;
+    use HasFactory, FromFieldsForUuid, HasJsonColumns;
 
     protected $table = 'ir_modules';
 

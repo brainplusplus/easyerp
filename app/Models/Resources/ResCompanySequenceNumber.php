@@ -5,13 +5,14 @@ namespace App\Models\Resources;
 use App\Casts\JsonObject;
 use App\Traits\FromCodeUuid;
 use App\Traits\FromCompanyIdCodeUuid;
+use App\Traits\HasJsonColumns;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 
 class ResCompanySequenceNumber extends Model
 {
-    use HasFactory, FromCompanyIdCodeUuid;
+    use HasFactory, FromCompanyIdCodeUuid, HasJsonColumns;
 
     protected $table = 'res_company_sequence_numbers';
 

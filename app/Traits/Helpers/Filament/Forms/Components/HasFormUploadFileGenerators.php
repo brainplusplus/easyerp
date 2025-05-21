@@ -3,6 +3,7 @@
 namespace App\Traits\Helpers\Filament\Forms\Components;
 
 use App\Filament\Forms\Components\FileUpload;
+use App\Filament\Forms\Components\Hidden;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 trait HasFormUploadFileGenerators
@@ -43,10 +44,12 @@ trait HasFormUploadFileGenerators
             $placeholder .= " ".$placeholder_size;
         }
 
+//        dd($id);
         $fileUpload = FileUpload::make($id)
             ->disk('s3')
             ->acceptedFileTypes($accepts)
             ->label($label)
+//                ->label($id)
             ->placeholder($placeholder)
             ->required($required)
             ->getUploadedFileNameForStorageUsing(
@@ -59,6 +62,7 @@ trait HasFormUploadFileGenerators
             ->maxSize($max_size)
             ->disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))
 //            ->previewView()
+//            ->statePath($id)
             ->fetchFileInformation(false);
         return $fileUpload;
     }
@@ -211,4 +215,162 @@ trait HasFormUploadFileGenerators
 
         return self::generateFileUpload($options);
     }
+
+    public static function generateFileUploadImageWithTargetArray(
+        $options = [
+            'id' =>'',
+            'label' => '',
+            'placeholder' => '',
+            'show_placeholder_file_type' => true,
+            'show_placeholder_file_size' => true,
+            'prefix' => 'other',
+            'folder' => 'others',
+            'required' => false,
+            'min_size' => 0,
+            'max_size' => 1024 * 10, // 10Mb
+            'accepts' => ['image/*'],
+            'target_array' => '',
+        ]
+    )
+    {
+        $options['id'] = $options['id'] ?? '';
+        $options['label'] = $options['label'] ?? '';
+        $options['min_size'] = $options['min_size'] ?? 0;
+        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
+        $options['accepts']  = ['image/*'];
+        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
+        $options['prefix'] = $options['prefix'] ?? $options['id'];
+        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
+        $options['required'] = $options['required'] ?? false;
+        $options['accepts'] = $options['accepts'] ?? ['image/*'];
+
+        return self::generateFileUploadWithTargetArray($options);
+    }
+    public static function generateFileUploadImageAndPdfWithTargetArray(
+        $options = [
+            'id' =>'',
+            'label' => '',
+            'placeholder' => '',
+            'show_placeholder_file_type' => true,
+            'show_placeholder_file_size' => true,
+            'prefix' => 'other',
+            'folder' => 'others',
+            'required' => false,
+            'min_size' => 0,
+            'max_size' => 1024 * 10, // 10Mb
+            'target_array' => '',
+        ]
+    ){
+        $options['id'] = $options['id'] ?? '';
+        $options['label'] = $options['label'] ?? '';
+        $options['min_size'] = $options['min_size'] ?? 0;
+        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
+        $options['accepts']  = ['image/*','application/pdf'];
+        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
+        $options['prefix'] = $options['prefix'] ?? $options['id'];
+        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
+        $options['required'] = $options['required'] ?? false;
+        return self::generateFileUploadWithTargetArray($options);
+    }
+    public static function generateFileUploadPdfWithTargetArray(
+        $options = [
+            'id' =>'',
+            'label' => '',
+            'placeholder' => '',
+            'show_placeholder_file_type' => true,
+            'show_placeholder_file_size' => true,
+            'prefix' => 'other',
+            'folder' => 'others',
+            'required' => false,
+            'min_size' => 0,
+            'max_size' => 1024 * 10, // 10Mb
+            'accepts' => ['application/pdf'],
+            'target_array' => '',
+        ]
+    )
+    {
+        $options['id'] = $options['id'] ?? '';
+        $options['label'] = $options['label'] ?? '';
+        $options['min_size'] = $options['min_size'] ?? 0;
+        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
+        $options['accepts']  = ['application/pdf'];
+        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
+        $options['prefix'] = $options['prefix'] ?? $options['id'];
+        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
+        $options['required'] = $options['required'] ?? false;
+
+        return self::generateFileUploadWithTargetArray($options);
+    }
+
+    public static function generateFileUploadVideoWithTargetArray(
+        $options = [
+            'id' =>'',
+            'label' => '',
+            'placeholder' => '',
+            'show_placeholder_file_type' => true,
+            'show_placeholder_file_size' => true,
+            'prefix' => 'other',
+            'folder' => 'others',
+            'required' => false,
+            'min_size' => 0,
+            'max_size' => 1024 * 10, // 10Mb
+            'accepts' => ['video/*'],
+            'target_array' => '',
+        ]
+    ){
+        $options['id'] = $options['id'] ?? '';
+        $options['label'] = $options['label'] ?? '';
+        $options['min_size'] = $options['min_size'] ?? 0;
+        $options['max_size'] = $options['max_size'] ?? 10 * 1024;
+        $options['accepts']  = ['video/*'];
+        $options['placeholder'] = $options['placeholder'] ?? "Upload ".$options['label'];
+        $options['prefix'] = $options['prefix'] ?? $options['id'];
+        $options['folder'] = $options['folder'] ?? 'document/'.$options['id'];
+        $options['required'] = $options['required'] ?? false;
+
+        return self::generateFileUploadWithTargetArray($options);
+    }
+    public static function generateFileUploadWithTargetArray( $options = [])
+    {
+        $id = $options['id'] ?? '';
+        $targetArray = $options['target_array'] ?? "";
+//        $options['id'] = $targetArray.".". ($options['id'] ?? '');
+        $options['id'] = $targetArray.".file_url";
+//        dd($options['id']);
+        $fileUploadLabel = $options['label']; // You can change this label if needed
+        // Return the array of components
+//        return             self::generateFileUpload($options);
+        return [
+            self::generateFileUpload($options)
+                ->afterStateUpdated(function ($state, $get, $set) use ($id, $options, $targetArray, $fileUploadLabel) {
+                // After file is uploaded, populate the hidden fields
+
+                $file = $state;//$get("{$targetArray}.".$id);
+
+                if ($file) {
+                    // Extract the file details
+                    $fileType = $file->getClientOriginalExtension();  // Get file extension
+                    $mimeType = $file->getMimeType();  // Get mime type
+                    $fileSize = $file->getSize();  // Get file size in bytes
+
+                    // Update the values of the hidden fields based on the uploaded file
+////                    $get("{$targetArray}.file_url", $file->getFilename());
+                    $set("{$targetArray}.name", $fileUploadLabel);  // Use the label as the name
+                    $set("{$targetArray}.type", $id);  // Set file type to 'cv' or other
+                    $set("{$targetArray}.file_type", $fileType);  // Set file type from extension
+                    $set("{$targetArray}.mime_type", $mimeType);  // Set mime type
+                    $set("{$targetArray}.file_size", $fileSize);  // Set file size (in bytes)
+                }
+            })
+            ,
+            Hidden::make("{$targetArray}.name")
+                ->default($fileUploadLabel),
+            Hidden::make("{$targetArray}.type"),
+            Hidden::make("{$targetArray}.file_type"),
+            Hidden::make("{$targetArray}.mime_type"),
+            Hidden::make("{$targetArray}.file_size")
+        ];
+    }
+
+
 }

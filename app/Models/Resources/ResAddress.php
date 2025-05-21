@@ -4,13 +4,14 @@ namespace App\Models\Resources;
 
 use App\Casts\JsonArray;
 use App\Casts\JsonObject;
+use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResAddress extends Model
 {
-    use HasFactory, OrderedUuid;
+    use HasFactory, OrderedUuid, HasJsonColumns;
 
     protected $table = 'res_addresses';
 
