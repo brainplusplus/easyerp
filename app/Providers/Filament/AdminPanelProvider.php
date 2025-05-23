@@ -20,6 +20,7 @@ use Illuminate\Session\Middleware\AuthenticateSession;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use App\Filament\Plugins\BreezyCore;
+use Nuxtifyts\DashStackTheme\DashStackThemePlugin;
 
 class AdminPanelProvider extends PanelProvider
 {
@@ -35,6 +36,7 @@ class AdminPanelProvider extends PanelProvider
                 'primary' => Color::Amber,
             ])
             ->plugins([
+                DashStackThemePlugin::make(),
                 BreezyCore::make()
                     ->myProfile(
                         shouldRegisterUserMenu: true, // Sets the 'account' link in the panel User Menu (default = true)
@@ -53,7 +55,7 @@ class AdminPanelProvider extends PanelProvider
                     ->emptyPanelBackgroundImageUrl('https://img.freepik.com/free-photo/group-excavator-working-construction-site_587448-4947.jpg?t=st=1747284512~exp=1747288112~hmac=84089c3f901d5fb7eeef8953d0bd23db1c55ff3b75464ad8f52068b561b3cbf7&w=1480')
 
             ])
-            ->viteTheme(base_path('resources/css/filament/admin/theme.css'))
+//            ->viteTheme(base_path('resources/css/filament/admin/theme.css'))
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
             ->pages([
