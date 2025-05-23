@@ -16,9 +16,10 @@ class JsonObject implements CastsAttributes
     public function get(Model $model, string $key, mixed $value, array $attributes): null|\stdClass|array
     {
 
-        if(false) {
+        if(true) {
             $val = json_decode($value, true);
-            return $val == null ? [] : $val;
+//            dd($val);
+            return $val == null ? [] : (array) $val;
         }else{
             $decoded = json_decode($value, true);
             return is_array($decoded) ? (object) $decoded : null;

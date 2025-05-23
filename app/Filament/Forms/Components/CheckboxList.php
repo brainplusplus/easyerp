@@ -6,5 +6,5 @@ use App\Traits\Filament\OverrideFormComponentLabel;
 
 class CheckboxList extends \Filament\Forms\Components\CheckboxList
 {
-    use OverrideFormComponentLabel;
+//    use OverrideFormComponentLabel;
 }

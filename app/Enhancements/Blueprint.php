@@ -13,6 +13,7 @@ class Blueprint extends BaseBlueprint
 
     public function userByAndTimestamps($precision = 0)
     {
+        $this->string('external_id', 64)->nullable()->unique();
         $this->timestamp('created_at', $precision)->nullable();
         $this->uuid('created_by')->nullable();
         $this->string('created_name', 100)->nullable();

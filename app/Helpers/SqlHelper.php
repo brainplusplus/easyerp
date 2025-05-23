@@ -11,19 +11,35 @@ class SqlHelper
      * example input : {{s.nama}} ({{s.code}}s)
      * example output : CONCAT(s.nama, ' (', s.code, 's)')
      */
-    public static function formatToConcatSql(string $template): string
+    /*
+    * Convert a template like: "{{s.nama}} ({{s.code}}s)"
+    * into a SQL CONCAT expression:
+    *   - MySQL: CONCAT(IFNULL(s.nama, ''), ' (', IFNULL(s.code, ''), 's)')
+    *   - PostgreSQL: CONCAT(COALESCE(s.nama, ''), ' (', COALESCE(s.code, ''), 's'))
+    */
+    public static function formatToConcatSql(string $template, string $driver = ''): string
     {
+        if($driver === '') {
+            $driver = self::getDriverName();
+        }
         preg_match_all('/{{(.*?)}}|([^{}]+)/', $template, $matches, PREG_SET_ORDER);
 
         $parts = [];
 
         foreach ($matches as $match) {
             if (!empty($match[1])) {
-                // Bagian {{field}}, ambil field-nya langsung
-                $parts[] = trim($match[1]);
+                // Field bagian: {{s.nama}}
+                $field = trim($match[1]);
+
+                if ($driver === 'pgsql' || $driver === 'postgres' || $driver === 'postgresql') {
+                    $parts[] = "COALESCE({$field}, '')";
+                } else {
+                    // Default MySQL
+                    $parts[] = "IFNULL({$field}, '')";
+                }
             } elseif (!empty($match[2])) {
-                // Bagian literal, bungkus dengan kutip
-                $literal = str_replace("'", "\\'", $match[2]);
+                // Literal bagian
+                $literal = str_replace("'", "\\'", $match[2]); // escape '
                 $parts[] = "'{$literal}'";
             }
         }

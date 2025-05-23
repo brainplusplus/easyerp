@@ -15,7 +15,7 @@ class JsonArray implements CastsAttributes
      */
     public function get(Model $model, string $key, mixed $value, array $attributes): array
     {
-        if(false){
+        if(true){
             if($value == null) return [];
             $val = json_decode($value, true);
 //        $val = json_decode($value);

@@ -48,7 +48,7 @@ class ResBranchSeeder extends Seeder
             $upsertData[] = [...$data,
                 'id' => $id,
                 'company_id' => $company->id,
-                'company_row' => $company->toJson(),
+                'company_row' => json_encode($company->toArray()),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];

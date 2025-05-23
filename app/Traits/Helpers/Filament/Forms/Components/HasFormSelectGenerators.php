@@ -13,66 +13,376 @@ trait HasFormSelectGenerators
     public static function generateSelectJsonForms(
         $field = "", $label = "",
         $model = Model::class, $model_label = "",
-        $model_label_formula = "", $is_required = false
-    ){
-        $field_id = $field.'_id';
-        $field_json = $field.'_row';
+        $model_label_formula = "", $is_required = false,
+        $defaultValue = null,
+        \Closure $addWhere = null,
+        \Closure $callbackAfterStateUpdated = null,
+        \Closure $callbackAfterStateHydrated = null,
+        $driver = "",
+        $pkField = "id", $limit = 20
+    )
+    {
+        $type = "row";
+        return self::generateSelectDataForms(
+            $field, $label,
+            $model, $model_label,
+            $model_label_formula, $is_required,
+            $defaultValue,
+            $addWhere,
+            $callbackAfterStateUpdated,
+            $callbackAfterStateHydrated,
+            $driver,
+            $pkField, $limit,
+            $type
+        );
 
-        if(!empty($model_label_formula)){
-            $model_label_formula = SqlHelper::formatToConcatSql($model_label_formula)." as ".$model_label;
-        }else{
-            $model_label_formula = $model_label;
-        }
-
-        $selectRaw = "id, ".$model_label_formula;
-
-        return [
-            Select::make($field_id)
-                ->label($label)
-                ->getSearchResultsUsing(fn (string $search): array => $model::where($model_label, 'like', "%{$search}%")->select('id',$model_label)->limit(20)->pluck($model_label, 'id')->toArray())
-                ->getOptionLabelUsing(fn ($value): ?string => $model::find($value)?->{$model_label})
-                ->options($model::query()->selectRaw($selectRaw)->limit(20)->pluck($model_label, 'id'))
-                ->reactive()
-                ->required($is_required)
-                ->searchable()
-                ->afterStateUpdated(function ($state, callable $set) use ($field,$field_id, $field_json, $label, $model) {
-                    $data = $model::find($state);
-                    if ($data) {
-                        $set($field_json, $data->toArray());
-                    } else {
-                        $set($field_json, null);
-                    }
-                }),
-            Hidden::make($field_json)
-        ];
     }
 
     public static function generateSelectJsonArrayForms(
         $field = "", $label = "",
-        $model = Model::class, $model_label = "", $is_required = false
+        $model = Model::class, $model_label = "",
+        $model_label_formula = "", $is_required = false,
+        $defaultValue = null,
+        \Closure $addWhere = null,
+        \Closure $callbackAfterStateUpdated = null,
+        \Closure $callbackAfterStateHydrated = null,
+        $driver = "",
+        $pkField = "id", $limit = 20
+    )
+    {
+        $type = "rows";
+        return self::generateSelectDataForms(
+            $field, $label,
+            $model, $model_label,
+            $model_label_formula, $is_required,
+            $defaultValue,
+            $addWhere,
+            $callbackAfterStateUpdated,
+            $callbackAfterStateHydrated,
+            $driver,
+            $pkField, $limit,
+            $type
+        );
+
+    }
+
+    public static function generateSelectTextForms(
+        $field = "", $label = "",
+        $model = Model::class, $model_label = "",
+        $model_label_formula = "", $is_required = false,
+        $defaultValue = null,
+        \Closure $addWhere = null,
+        \Closure $callbackAfterStateUpdated = null,
+        \Closure $callbackAfterStateHydrated = null,
+        $driver = "",
+        $pkField = "id", $limit = 20
+    )
+    {
+        $type = "text";
+        return self::generateSelectDataForms(
+            $field, $label,
+            $model, $model_label,
+            $model_label_formula, $is_required,
+            $defaultValue,
+            $addWhere,
+            $callbackAfterStateUpdated,
+            $callbackAfterStateHydrated,
+            $driver,
+            $pkField, $limit,
+            $type
+        );
+
+    }
+    protected static function generateSelectDataForms(
+        $field = "", $label = "",
+        $model = Model::class, $model_label = "",
+        $model_label_formula = "", $is_required = false,
+        $defaultValue = null,
+        \Closure $addWhere = null,
+        \Closure $callbackAfterStateUpdated = null,
+        \Closure $callbackAfterStateHydrated = null,
+        $driver = "",
+        $pkField = "id", $limit = 20,
+        $type = "row",
     ){
-        $field_id = $field.'_ids';
-        $field_json = $field.'_rows';
+        $field_id = $field.'_id';
+        if($type == "rows"){
+            $field_id = $field.'_ids';
+        }
+
+        if($type == "row"){
+            $field_data = $field.'_row';
+        } elseif ($type == "rows") {
+            $field_data = $field.'_rows';
+        } elseif ($type == "text") {
+            $field_data = $field.'_text';
+        }else{
+            $field_data = $field.'_row';
+        }
+
+        if(empty($driver)){
+            $driver = SqlHelper::getDriverName();
+        }
+        $like = "ilike";
+        if($driver == "mysql"){
+            $like = "like";
+        }
+
+        if(!empty($model_label_formula)){
+            $model_label_formula = SqlHelper::formatToConcatSql($model_label_formula);
+            $selectRaw = "{$pkField}, {$model_label_formula} as {$model_label}";
+        }else{
+            $model_label_formula = $model_label;
+            $selectRaw = "{$pkField}, {$model_label}";
+        }
+
+        $selectField = Select::make($field_id)
+            ->label($label)
+            ->getSearchResultsUsing(function (string $search, callable $get)
+            use ($addWhere, $type, $like, $selectRaw, $defaultValue, $limit,
+                $pkField, $field, $field_id, $field_data, $label,
+                $model, $model_label, $model_label_formula) {
+
+                $query = $model::query();
+                if($addWhere instanceof \Closure){
+                    $availableParams = [
+                        'query' => $query,
+                        'search' => $search,
+                        'get' => $get,
+                        'type' => $type,
+                        'like' => $like,
+                        'selectRaw' => $selectRaw,
+                        'defaultValue' => $defaultValue,
+                        'limit' => $limit,
+                        'pkField' => $pkField,
+                        'field' => $field,
+                        'field_id' => $field_id,
+                        'field_data' => $field_data,
+                        'label' => $label,
+                        'model' => $model,
+                        'model_label' => $model_label,
+                        'model_label_formula' => $model_label_formula,
+                    ];
+
+                    // Deteksi nama-nama parameter yang diminta oleh callback
+                    $reflection = new \ReflectionFunction($addWhere);
+                    $args = [];
+
+                    foreach ($reflection->getParameters() as $param) {
+                        $name = $param->getName();
+                        $args[] = $availableParams[$name] ?? null;
+                    }
+
+                    // Jalankan callback dengan parameter sesuai nama
+                    // like $query = $addWhere($query) but with optional additional parameters
+                    $query = $addWhere(...$args);
+                }
+                return $query->selectRaw($selectRaw)
+                    ->whereRaw("{$model_label_formula} {$like} '%{$search}%'")
+                    ->limit($limit)
+                    ->pluck($model_label, $pkField)->toArray();
+            })
+            ->getOptionLabelUsing(function ($value)
+            use($selectRaw, $model_label, $model, $pkField) {
+                return $model::query()->selectRaw($selectRaw)
+                    ->where($pkField, $value)->first()?->{$model_label};
+            })
+            ->options(function (callable $get)
+            use ($addWhere, $type, $like, $selectRaw, $defaultValue, $limit,
+                $pkField, $field, $field_id, $field_data, $label,
+                $model, $model_label, $model_label_formula) {
+
+                $query = $model::query();
+                if($addWhere instanceof \Closure){
+                    $availableParams = [
+                        'query' => $query,
+                        'get' => $get,
+                        'type' => $type,
+                        'like' => $like,
+                        'selectRaw' => $selectRaw,
+                        'defaultValue' => $defaultValue,
+                        'limit' => $limit,
+                        'pkField' => $pkField,
+                        'field' => $field,
+                        'field_id' => $field_id,
+                        'field_data' => $field_data,
+                        'label' => $label,
+                        'model' => $model,
+                        'model_label' => $model_label,
+                        'model_label_formula' => $model_label_formula,
+                    ];
+
+                    // Deteksi nama-nama parameter yang diminta oleh callback
+                    $reflection = new \ReflectionFunction($addWhere);
+                    $args = [];
+
+                    foreach ($reflection->getParameters() as $param) {
+                        $name = $param->getName();
+                        $args[] = $availableParams[$name] ?? null;
+                    }
+
+                    // Jalankan callback dengan parameter sesuai nama
+                    // like $query = $addWhere($query) but with optional additional parameters
+                    $query = $addWhere(...$args);
+                }
+                return $query->selectRaw($selectRaw)
+                    ->limit($limit)
+                    ->pluck($model_label, $pkField)
+                    ->toArray();
+            })
+            ->reactive()
+            ->required($is_required)
+            ->searchable()
+            ->afterStateHydrated(function ($state, callable $set, $get, $component)
+            use ($callbackAfterStateHydrated, $type, $like, $selectRaw, $defaultValue, $limit,
+                $pkField, $field, $field_id, $field_data, $label,
+                $model, $model_label, $model_label_formula) {
+
+                if($defaultValue){
+                    $query = $model::query();
+                    if($type == "text"){
+                        $query = $query->selectRaw($selectRaw);
+                    }
+
+                    if($type == "rows"){
+                        $data  = $query->whereIn($pkField, $defaultValue)->get();
+                    }else{
+                        $data  = $query->where($pkField, $defaultValue)->first();
+                    }
+
+                    if ($data) {
+                        if($type == "row"){
+                            $set($field_data, $data->toArray());
+                        }elseif($type == "rows"){
+                            $set($field_data, json_encode($data->toArray()));
+                        }elseif($type == "text"){
+                            $set($field_data, $data->{$model_label});
+                        }else{
+                            $set($field_data, $data->toArray());
+                        }
+                    } else {
+                        if($type == "text"){
+                            $set($field_data, "");
+                        }else{
+                            $set($field_id, null);
+                        }
+                    }
+                }
+
+                if ($callbackAfterStateHydrated !== null) {
+                    // Semua argumen yang tersedia
+                    $availableParams = [
+                        'state' => $state,
+                        'set' => $set,
+                        'get' => $get,
+                        'component' => $component,
+                        'type' => $type,
+                        'like' => $like,
+                        'selectRaw' => $selectRaw,
+                        'defaultValue' => $defaultValue,
+                        'limit' => $limit,
+                        'pkField' => $pkField,
+                        'field' => $field,
+                        'field_id' => $field_id,
+                        'field_data' => $field_data,
+                        'label' => $label,
+                        'model' => $model,
+                        'model_label' => $model_label,
+                        'model_label_formula' => $model_label_formula,
+                    ];
+
+                    // Deteksi nama-nama parameter yang diminta oleh callback
+                    $reflection = new \ReflectionFunction($callbackAfterStateHydrated);
+                    $args = [];
+
+                    foreach ($reflection->getParameters() as $param) {
+                        $name = $param->getName();
+                        $args[] = $availableParams[$name] ?? null;
+                    }
+
+                    // Jalankan callback dengan parameter sesuai nama
+                    $callbackAfterStateHydrated(...$args);
+                }
+            })
+            ->afterStateUpdated(function ($state, callable $set, $get, $old, $component)
+            use (
+                $callbackAfterStateUpdated, $type, $like, $selectRaw, $defaultValue, $limit,
+                $pkField, $field, $field_id, $field_data, $label,
+                $model, $model_label, $model_label_formula) {
+
+                if($state){
+                    $query = $model::query();
+                    if($type == "text"){
+                        $query = $query->selectRaw($selectRaw);
+                    }
+
+                    if($type == "rows"){
+                        $data  = $query->whereIn($pkField, $state)->get();
+                    }else{
+                        $data  = $query->where($pkField, $state)->first();
+                    }
+
+                    if ($data) {
+                        if($type == "row"){
+                            $set($field_data, $data->toArray());
+                        }elseif($type == "rows"){
+                            $set($field_data, json_encode($data->toArray()));
+                        }elseif($type == "text"){
+                            $set($field_data, $data->{$model_label});
+                        }else{
+                            $set($field_data, $data->toArray());
+                        }
+                    } else {
+                        if($type == "text"){
+                            $set($field_data, "");
+                        }else{
+                            $set($field_id, null);
+                        }
+                    }
+                }
+                if ($callbackAfterStateUpdated !== null) {
+                    // Semua argumen yang tersedia
+                    $availableParams = [
+                        'state' => $state,
+                        'old' => $old,
+                        'set' => $set,
+                        'get' => $get,
+                        'component' => $component,
+                        'type' => $type,
+                        'like' => $like,
+                        'selectRaw' => $selectRaw,
+                        'defaultValue' => $defaultValue,
+                        'limit' => $limit,
+                        'pkField' => $pkField,
+                        'field' => $field,
+                        'field_id' => $field_id,
+                        'field_data' => $field_data,
+                        'label' => $label,
+                        'model' => $model,
+                        'model_label' => $model_label,
+                        'model_label_formula' => $model_label_formula,
+                    ];
+
+                    // Deteksi nama-nama parameter yang diminta oleh callback
+                    $reflection = new \ReflectionFunction($callbackAfterStateUpdated);
+                    $args = [];
+
+                    foreach ($reflection->getParameters() as $param) {
+                        $name = $param->getName();
+                        $args[] = $availableParams[$name] ?? null;
+                    }
+
+                    // Jalankan callback dengan parameter sesuai nama
+                    $callbackAfterStateUpdated(...$args);
+                }
+            });
+        if($type == "rows"){
+            $selectField = $selectField->multiple();
+        }
 
         return [
-            Select::make($field_id)
-                ->label($label)
-                ->multiple()
-                ->getSearchResultsUsing(fn (string $search): array => $model::where($model_label, 'like', "%{$search}%")->select('id',$model_label)->limit(20)->pluck($model_label, 'id')->toArray())
-                ->getOptionLabelUsing(fn ($value): ?string => $model::find($value)?->{$model_label})
-                ->options($model::query()->select('id',$model_label)->limit(20)->pluck($model_label, 'id'))
-                ->reactive()
-                ->required($is_required)
-                ->searchable()
-                ->afterStateUpdated(function ($state, callable $set) use ($field, $field_id, $field_json, $label, $model) {
-                    $data = $model::find($state);
-                    if ($data) {
-                        $set($field_json, json_encode($data->toArray()));
-                    } else {
-                        $set($field_json, '{}');
-                    }
-                }),
-            Hidden::make($field_json)
+            $selectField,
+            Hidden::make($field_data)
         ];
     }
 

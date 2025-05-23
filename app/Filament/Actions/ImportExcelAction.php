@@ -4,6 +4,7 @@ namespace App\Filament\Actions;
 
 use App\Filament\Forms\Components\Tabs;
 use App\Filament\Tables\Actions\Action;
+use App\Models\Resources\ResCompany;
 use Awcodes\TableRepeater\Header;
 use Closure;
 use Carbon\Carbon;
@@ -286,7 +287,7 @@ abstract class ImportExcelAction extends Action
         $headers = array_shift($rows);
 
 //        dd($mappings, $rows, $headers);
-
+        $company = ResCompany::query()->first();
         foreach ($rows as $idx =>$row) {
             $modelData = [];
             $errors = [];
@@ -320,6 +321,8 @@ abstract class ImportExcelAction extends Action
                 }
             }
 //            dd($idx, $errors, $modelData);
+            $modelData['company_id'] = $company->id;
+            $modelData['company_row'] = $company->toArray();
             $this->model::create($modelData);
         }
 //
