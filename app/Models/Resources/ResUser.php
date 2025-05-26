@@ -12,6 +12,7 @@ use Filament\Models\Contracts\HasAvatar;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Storage;
 use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 
@@ -63,7 +64,16 @@ class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
 
     public function getFilamentAvatarUrl(): ?string
     {
-        $avatar_url = $this->avatar_url ? Storage::disk(env('FILESYSTEM_DISK', 's3'))
+        $has_avatar_url = Cache::remember('has_avatar_url:'.$this->avatar_url,   now()->addMinutes(30), function () {
+            try{
+                return Storage::disk(env('FILESYSTEM_DISK', 's3'))
+                    ->exists($this->avatar_url);
+            }catch (\Exception $e) {
+                return false;
+            }
+        });
+        $avatar_url = $this->avatar_url && $has_avatar_url
+            ? Storage::disk(env('FILESYSTEM_DISK', 's3'))
             ->url($this->avatar_url) : 'https://ui-avatars.com/api/?name='.urlencode($this->name);
 //        dd($avatar_url);
         return $avatar_url;

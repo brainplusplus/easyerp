@@ -29,7 +29,7 @@ return new class extends Migration
             $table->string('type',50)->nullable(); //email,
             $table->string('action')->nullable();
             $table->text('data')->nullable();
-            $table->userByAndTimestampsAndSoftDelete();
+            $table->userByAndTimestamps();
         });
     }
 

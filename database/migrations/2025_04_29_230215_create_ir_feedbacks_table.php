@@ -30,7 +30,7 @@ return new class extends Migration
             $table->string('action')->nullable();
             $table->text('data')->nullable();
             $table->money($driver, 'score');
-            $table->userByAndTimestampsAndSoftDelete();
+            $table->userByAndTimestamps();
         });
     }
 
