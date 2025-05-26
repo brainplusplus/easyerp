@@ -51,7 +51,9 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
             if($this->getState()) {
                 foreach ($this->getState() as $file) {
                     if (!$file instanceof TemporaryUploadedFile) {
-                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
+//                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
+                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->temporaryUrl($file, now()->addMinutes(30));
+
                     } else {
                         $prefixPath = 'livewire-tmp/';
 //                    $url = $file->temporaryUrl();
