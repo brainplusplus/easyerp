@@ -87,10 +87,13 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
                             );
                         }
                     }
+//                    dd($url);
                     $type = FileHelper::getFileType($url);
                     if (!empty($this->prevView)) {
+//                        dd('test');
                         $allRenderedView .= view($this->prevView, $this->prevData)->render();
                     } else {
+//                        dd('test2');
                         $allRenderedView .= view($this->defaultPrevView,
                             [
                                 "url" => $url,
@@ -104,6 +107,7 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
 //                $this->state([$file]);
                 }
             }
+//            dd($allRenderedView);
             $this->previewViewHtml = $allRenderedView;
         }
         return $this->evaluate($this->previewViewHtml);
@@ -130,7 +134,7 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
         $this->registerActions([
             Action::make('preview')
                 ->label('Preview')
-                ->action(fn (self $component) => $component->preview())
+//                ->action(fn (self $component) => $component->preview())
                 ->modalContent(fn (self $component) => new HtmlString($component->getPreviewHtml()))
                 ->modalSubmitAction(false)
                 ->modalCancelActionLabel('Close'),
@@ -139,6 +143,7 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
 
     public function getPreviewHtml(): HtmlString
     {
+        $this->previewViewHtml();
         return new HtmlString($this->previewViewHtml);
     }
 

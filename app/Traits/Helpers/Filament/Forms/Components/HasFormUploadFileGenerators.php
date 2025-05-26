@@ -53,7 +53,7 @@ trait HasFormUploadFileGenerators
             ->placeholder($placeholder)
             ->required($required)
             ->getUploadedFileNameForStorageUsing(
-                fn (TemporaryUploadedFile $file): string => (string) str($file->getClientOriginalName())
+                fn (TemporaryUploadedFile $file): string => (string) str(str_replace(" ","-",$file->getClientOriginalName()))
                     ->prepend($prefix.'-'.time().'-'),
             )
             ->directory($folder)
