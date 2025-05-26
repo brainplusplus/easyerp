@@ -103,7 +103,7 @@ class SqlHelper
                         ]
                     ];
                 })->toArray();
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             dd($e);
             return [];
         }

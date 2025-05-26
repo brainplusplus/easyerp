@@ -68,7 +68,7 @@ class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
             try{
                 return Storage::disk(env('FILESYSTEM_DISK', 's3'))
                     ->exists($this->avatar_url);
-            }catch (\Exception $e) {
+            }catch (\Throwable $e) {
                 return false;
             }
         });

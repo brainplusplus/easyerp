@@ -315,7 +315,7 @@ abstract class ImportExcelAction extends Action
                     } else {
                         $modelData[$column] = $dataRow;
                     }
-                } catch (\Exception $e) {
+                } catch (\Throwable $e) {
                     $errors[] = $e->getMessage();
                     $modelData[$column] = null;
                 }
@@ -359,7 +359,7 @@ abstract class ImportExcelAction extends Action
 //                            } else {
 //                                $modelData[$column] = $dataRow;
 //                            }
-//                        } catch (\Exception $e) {
+//                        } catch (\Throwable $e) {
 //                            $modelData[$column] = null;
 //                        }
 //                    }
