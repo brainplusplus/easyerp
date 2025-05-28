@@ -69,12 +69,13 @@ class AppServiceProvider extends ServiceProvider
                 $panelSwitch->simple();
 
         });
-
+//        dd(asset('css/custom.css'));
         FilamentAsset::register([
             // Or via CDN
             Css::make('tabulator-css', 'https://unpkg.com/tabulator-tables@5.4.3/dist/css/tabulator.min.css'),
             Js::make('tabulator-js', 'https://unpkg.com/tabulator-tables@5.4.3/dist/js/tabulator.min.js'),
             Js::make('sweetalert2', 'https://cdn.jsdelivr.net/npm/sweetalert2@11'),
+            Css::make('custom-css', __DIR__ . '/../../resources/css/custom.css'),
 
         ]);
     }
