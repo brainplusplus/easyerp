@@ -597,7 +597,6 @@
     @apply dark:bg-[var(--ds-dark-bg-secondary-color)];
 }
 /* Tabs Component End resources/css */
-input[type="text"] {
-    border: 1px solid #4F46E5; /* Indigo-600 */
-    border-radius: 0.5rem;
+input {
+    @apply border border-indigo-600 rounded-lg;
 }

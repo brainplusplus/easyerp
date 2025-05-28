@@ -35,3 +35,7 @@
 .dark .filament-modal-content table td {
     border-bottom: 1px solid theme('colors.gray.700');
 }
+
+input {
+    @apply border border-indigo-600 rounded-lg;
+}

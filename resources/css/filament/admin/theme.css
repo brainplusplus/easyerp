@@ -2,3 +2,6 @@
 
 @config 'tailwind.config.js';
 
+input {
+    @apply border border-indigo-600 rounded-lg;
+}
