@@ -1,12 +1,10 @@
-.fi-checkbox-input, .fi-input {
-    border-width: 1px !important;
+input, textarea, select {
     border-color: #4f46e5 !important; /* Tailwind's indigo-600 */
     border-style: solid !important;
     border-radius: 0.5rem !important; /* rounded-lg */
 }
 
-.xfi-checkbox-input, .xfi-input {
-    border-width: 1px !important;
+.fi-checkbox-input, .fi-input {
     border-color: #4f46e5 !important; /* Tailwind's indigo-600 */
     border-style: solid !important;
     border-radius: 0.5rem !important; /* rounded-lg */
