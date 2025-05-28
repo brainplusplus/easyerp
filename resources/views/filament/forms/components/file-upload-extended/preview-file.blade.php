@@ -1,4 +1,5 @@
 @if ($url)
+    {{$type}}
     @if ($type == "Image")
         <img src="{{ $url }}" width="100%" height="600px" alt='preview' class='w-48 rounded border'></img>
     @else
