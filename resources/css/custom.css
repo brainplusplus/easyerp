@@ -1,4 +1,4 @@
-.fi-input-wrp, .fi-checkbox-input, .fi-input {
+.fi-input-wrp, .fi-checkbox-input, .fi-input-wrp-input {
     border-color: #4f46e5 !important; /* Tailwind's indigo-600 */
     border-style: solid !important;
     border-radius: 0.5rem !important; /* rounded-lg */
