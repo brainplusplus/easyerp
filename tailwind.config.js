@@ -14,4 +14,8 @@ export default {
         './vendor/diogogpinto/filament-auth-ui-enhancer/resources/**/*.blade.php',
         './vendor/awcodes/filament-tiptap-editor/resources/**/*.blade.php',
     ],
+    plugins: [
+        require('@tailwindcss/forms'),
+        require('@tailwindcss/typography'),
+    ],
 }
