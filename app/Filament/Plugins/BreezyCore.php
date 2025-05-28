@@ -2,7 +2,7 @@
 
 namespace App\Filament\Plugins;
 
-use Filament\Forms;
+use App\Filament\Forms;
 //https://dev.to/syahzul/filament-breezy-set-storage-disk-for-avatar-3ee7
 class BreezyCore extends \Jeffgreco13\FilamentBreezy\BreezyCore
 {
