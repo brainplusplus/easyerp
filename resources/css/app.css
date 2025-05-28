@@ -37,5 +37,5 @@
 }
 
 input {
-    @apply border border-indigo-600 rounded-lg;
+    @apply border border-indigo-600 rounded-lg !important;
 }
