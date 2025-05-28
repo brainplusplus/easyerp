@@ -12,5 +12,6 @@ export default {
         "./app/Livewire/**/**/*.php",
         "./vendor/awcodes/filament-table-repeater/resources/**/*.blade.php",
         './vendor/diogogpinto/filament-auth-ui-enhancer/resources/**/*.blade.php',
+        './vendor/awcodes/filament-tiptap-editor/resources/**/*.blade.php',
     ],
 }

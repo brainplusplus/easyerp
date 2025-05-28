@@ -29,6 +29,7 @@ return new class extends Migration
             $table->string('type',50)->nullable(); //email,
             $table->string('action')->nullable();
             $table->jsonArray($driver, 'data');
+            $table->text('comment')->nullable();
             $table->userByAndTimestamps();
         });
     }
