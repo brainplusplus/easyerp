@@ -7,7 +7,7 @@ use Filament\Tables\Table;
 
 class DateTimeHelper
 {
-    public static function formatDate($date, $timezone = null, $format = null): string{
+    public static function formatDate($date,  $format = null, $timezone = null,): string{
         $timezone = $timezone ?? config('app.timezone');
         $format ??= Table::$defaultDateDisplayFormat;
         return Carbon::parse($date, 'UTC')
@@ -15,7 +15,7 @@ class DateTimeHelper
             ->translatedFormat($format);
     }
 
-    public static function formatDateTime($dateTime, $timezone = null, $format = null): string{
+    public static function formatDateTime($dateTime, $format = null, $timezone = null,): string{
         $timezone = $timezone ?? config('app.timezone');
         $format ??= Table::$defaultDateTimeDisplayFormat;
         return Carbon::parse($dateTime, 'UTC')
