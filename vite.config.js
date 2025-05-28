@@ -11,6 +11,7 @@ export default defineConfig({
                 // 'resources/css/filament/admin/theme.css',
                 'vendor/nuxtifyts/dash-stack-theme/resources/css/theme.css',
                 // 'resources/js/filament-chart-js-plugins.js',
+                'resources/css/custom.css',
             ],
             refresh: [
                 ...refreshPaths,
