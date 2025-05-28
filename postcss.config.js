@@ -4,5 +4,6 @@ export default {
         'tailwindcss/nesting': {},
         tailwindcss: {},
         autoprefixer: {},
+        'postcss-important': {},
     },
 }

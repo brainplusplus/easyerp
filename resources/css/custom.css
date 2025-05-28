@@ -1,3 +1,7 @@
-input, textarea{
-    @apply border border-indigo-600 rounded-lg !important;
+.fi-checkbox-input, .fi-input {
+    @apply border border-indigo-600 rounded-lg;
+}
+
+.xfi-checkbox-input, .xfi-input {
+    @apply border border-indigo-600 rounded-lg;
 }
