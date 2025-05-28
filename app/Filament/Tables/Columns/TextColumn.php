@@ -16,7 +16,7 @@ class TextColumn extends \Filament\Tables\Columns\TextColumn
 
         $format ??= Table::$defaultDateTimeDisplayFormat;
 
-        $timezone = $timezone ?? config('app.timezone');
+        $timezone = $timezone ?? env('DEFAULT_TIMEZONE','Asia/Jakarta');
 
 //        dd($format);
 //        $format = "LLLL";
