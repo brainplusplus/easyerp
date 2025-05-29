@@ -34,8 +34,7 @@ class AdminPanelProvider extends PanelProvider
             ->brandName('General Settings')
             ->login()
             ->colors([
-//                'primary' => Color::Amber,
-                'primary' => \Nuxtifyts\DashStackTheme\Support\Colors\Color::Blue,
+                'primary' => Color::Amber,
             ])
             ->plugins([
                 DashStackThemePlugin::make(),

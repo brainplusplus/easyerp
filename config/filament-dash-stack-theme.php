@@ -1,10 +1,8 @@
 <?php
 
-use Nuxtifyts\DashStackTheme\Support\Colors\Color;
-
 return [
     'default-colors' => [
-        'primary' => Color::Blue,
+        'primary' => \App\Filament\Plugins\DashStackThemePlugin::Blue,
     ],
 
     'side-bar-collapsable-on-desktop' => true,
