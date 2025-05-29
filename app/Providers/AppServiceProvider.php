@@ -34,7 +34,6 @@ class AppServiceProvider extends ServiceProvider
             }
         }
         $this->app->register(\App\Providers\Filament\AdminPanelProvider::class);
-        $this->app->register(DashStackThemeServiceProvider::class);
 
     }
 
