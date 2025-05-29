@@ -42,6 +42,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+//        $this->bootDefaultFont();
         PostgresGrammar::macro('typeNumeric', function (Fluent $column) {
             if($column->precision && $column->scale){
                 return "numeric({$column->precision}, {$column->scale})";
@@ -78,13 +79,27 @@ class AppServiceProvider extends ServiceProvider
             Js::make('tabulator-js', 'https://unpkg.com/tabulator-tables@5.4.3/dist/js/tabulator.min.js'),
             Js::make('sweetalert2', 'https://cdn.jsdelivr.net/npm/sweetalert2@11'),
             Css::make('custom-css', __DIR__ . '/../../resources/css/custom.css'),
+//            Css::make('filament-dash-stack-font-css', __DIR__ . '/../../resources/vendor/nuxtifyts/dash-stack-theme/resources/css/font.css'),
+//            Css::make('filament-dash-stack-login-css', __DIR__ . '/../../resources/vendor/nuxtifyts/dash-stack-theme/resources/css/login.css'),
+//            Css::make('filament-dash-stack-theme-css', __DIR__ . '/../../resources/vendor/nuxtifyts/dash-stack-theme/resources/css/theme-custom.css'),
 
         ]);
 
-        Filament::serving(function () {
-            Filament::registerTheme(
-                public_path('vendor/filament-dash-stack-theme/resources/css/theme.css'),
-            );
-        });
+//        $this->bootDefaultFont();
+
+    }
+
+    protected function bootDefaultFont(): static
+    {
+        if (config('filament-dash-stack-theme.use-default-font')) {
+            FilamentAsset::register([
+                Css::make(
+                    id: 'dash-stack-theme-font',
+                    path: 'https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap'
+                ),
+            ]);
+        }
+
+        return $this;
     }
 }

@@ -3,7 +3,9 @@
 namespace App\Providers\Filament;
 
 use App\Filament\Plugins\BreezyCore;
-use Nuxtifyts\DashStackTheme\DashStackThemePlugin;
+use App\Filament\Plugins\DashStackThemePlugin;
+use Filament\Support\Assets\Css;
+use Filament\Support\Facades\FilamentAsset;
 use App\Filament\Widgets\AccountWidget;
 use DiogoGPinto\AuthUIEnhancer\AuthUIEnhancerPlugin;
 use Filament\Http\Middleware\Authenticate;
@@ -32,7 +34,8 @@ class AdminPanelProvider extends PanelProvider
             ->brandName('General Settings')
             ->login()
             ->colors([
-                'primary' => Color::Amber,
+//                'primary' => Color::Amber,
+                'primary' => \Nuxtifyts\DashStackTheme\Support\Colors\Color::Blue,
             ])
             ->plugins([
                 DashStackThemePlugin::make(),
@@ -55,7 +58,8 @@ class AdminPanelProvider extends PanelProvider
 
             ])
 //            ->theme(public_path('vendor/filament-dash-stack-theme/resources/css/theme.css'))
-//            ->viteTheme('vendor/nuxtifyts/dash-stack-theme/resources/css/theme.css')
+//            ->viteTheme('public/vendor/nuxtifyts/dash-stack-theme/resources/css/theme.css')
+//            ->font('Nunito Sans')
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
             ->pages([
@@ -80,4 +84,5 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ]);
     }
+
 }

@@ -2,7 +2,7 @@ import preset from '../../../../../../vendor/filament/filament/tailwind.config.p
 
 export default {
     presets: [preset],
-    important: true,
+    // important: true,
     content: [
         './app/Filament/**/*.php',
         './resources/views/filament/**/*.blade.php',

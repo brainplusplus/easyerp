@@ -1,4 +1,4 @@
-@import '/vendor/filament/filament/resources/css/theme.css';
+@import '../../../../../../vendor/filament/filament/resources/css/theme.css';
 @import 'login.css';
 
 @config 'tailwind.config.js';
@@ -50,6 +50,7 @@
 }
 
 /* Topbar Start */
+
 .fi-topbar {
     > nav {
         @apply ring-offset-0 ring-0 shadow-none;
@@ -111,7 +112,9 @@
                 }
             }
             /* Global Search Component End */
-
+            .fi-dropdown:not(.fi-user-menu) {
+                @apply flex items-center gap-x-4 ml-auto;
+            }
             /* Dropdown Panel Component Start */
             .fi-dropdown-panel {
                 @apply rounded-2xl ring-0 ring-offset-0;
@@ -457,7 +460,7 @@
 
                         .fi-ta-record {
                             @apply rounded-3xl ring-0 shadow-sm bg-gray-50 dark:bg-[var(--ds-dark-bg-tertiary-color)];
-                            @apply bg-[url(/public/vendor/nuxtifyts/dash-stack-theme/card-bg-pattern.svg)];
+                            @apply bg-[url(/vendor/nuxtifyts/dash-stack-theme/card-bg-pattern.svg)];
                         }
                     }
                     /* Table Component 2.1.2 End */
@@ -596,7 +599,4 @@
     @apply ring-offset-0 ring-0 dark:ring-1 dark:ring-offset-0 dark:ring-white/10;
     @apply dark:bg-[var(--ds-dark-bg-secondary-color)];
 }
-/* Tabs Component End public/resources */
-input {
-    @apply border border-indigo-600 rounded-lg !important;
-}
+/* Tabs Component End */
