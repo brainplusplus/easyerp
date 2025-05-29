@@ -596,7 +596,4 @@
     @apply ring-offset-0 ring-0 dark:ring-1 dark:ring-offset-0 dark:ring-white/10;
     @apply dark:bg-[var(--ds-dark-bg-secondary-color)];
 }
-/* Tabs Component End public/resources */
-input {
-    @apply border border-indigo-600 rounded-lg !important;
-}
+/* Tabs Component End */

@@ -2,12 +2,15 @@
 
 namespace App\Providers;
 
+use App\Filament\Plugins\DashStackTheme\DashStackThemeServiceProvider;
 use App\Helpers\IrModuleHelper;
 use App\Helpers\StringHelper;
 use App\Models\EzTypes\EzTypeModule;
 use BezhanSalleh\PanelSwitch\PanelSwitch;
+use Filament\Facades\Filament;
 use Filament\Support\Assets\Css;
 use Filament\Support\Assets\Js;
+use Filament\Support\Colors\Color;
 use Filament\Support\Facades\FilamentAsset;
 use Illuminate\Database\Schema\Grammars\PostgresGrammar;
 use Illuminate\Support\Fluent;
@@ -31,7 +34,7 @@ class AppServiceProvider extends ServiceProvider
             }
         }
         $this->app->register(\App\Providers\Filament\AdminPanelProvider::class);
-//        $this->app->register(\Modules\MyModule\Providers\MyModulePanelProvider::class);
+        $this->app->register(DashStackThemeServiceProvider::class);
 
     }
 
@@ -78,5 +81,11 @@ class AppServiceProvider extends ServiceProvider
             Css::make('custom-css', __DIR__ . '/../../resources/css/custom.css'),
 
         ]);
+
+        Filament::serving(function () {
+            Filament::registerTheme(
+                public_path('vendor/filament-dash-stack-theme/resources/css/theme.css'),
+            );
+        });
     }
 }
