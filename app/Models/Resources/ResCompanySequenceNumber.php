@@ -14,6 +14,8 @@ class ResCompanySequenceNumber extends Model
 {
     use HasFactory, FromCompanyIdCodeUuid, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $table = 'res_company_sequence_numbers';
 
     /**

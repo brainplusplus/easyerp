@@ -26,6 +26,8 @@ class IrMigration extends Model
 //        'parent_row',
 //    ];
 
+    protected $guarded = [];
+
     protected $casts = [
         'parent_row' => JsonObject::class,
     ];

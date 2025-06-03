@@ -14,6 +14,8 @@ class ResModule extends Model
 {
     use HasFactory, FromCodeUuid, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $table = 'res_modules';
 
     /**
@@ -27,6 +29,8 @@ class ResModule extends Model
 //        'parent_id',
 //        'parent',
 //    ];
+
+    protected $guarded = [];
 
     protected $casts = [
         'parent_row' => JsonObject::class,

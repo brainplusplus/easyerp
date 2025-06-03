@@ -9,4 +9,5 @@ class ResPersonalAccessToken extends SanctumPersonalAccessToken
 {
     protected $table = 'res_personal_access_tokens';
 
+    protected $guarded = [];
 }

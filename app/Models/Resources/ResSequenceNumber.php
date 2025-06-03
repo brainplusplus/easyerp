@@ -12,6 +12,8 @@ class ResSequenceNumber extends Model
 {
     use HasFactory, FromCodeUuid, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $table = 'res_sequence_numbers';
 
     /**
@@ -31,6 +33,8 @@ class ResSequenceNumber extends Model
 //        'next_sequence',
 //        'digit_size',
 //    ];
+
+    protected $guarded = [];
 
     protected $casts = [
         'module_row' => JsonObject::class,

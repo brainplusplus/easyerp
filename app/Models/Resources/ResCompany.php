@@ -6,13 +6,14 @@ use App\Casts\JsonArray;
 use App\Casts\JsonObject;
 use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
+use App\Traits\TimestampsAndSoftDeletesAndUser;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResCompany extends Model
 {
-    use HasFactory, OrderedUuid, HasJsonColumns;
+    use HasFactory, OrderedUuid, HasJsonColumns, TimestampsAndSoftDeletesAndUser;
 
     protected $table = 'res_companies';
 

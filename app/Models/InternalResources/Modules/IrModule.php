@@ -13,6 +13,8 @@ class IrModule extends Model
 {
     use HasFactory, FromFieldsForUuid, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $table = 'ir_modules';
 
     protected $fields_for_uuid = ['name'];
@@ -31,6 +33,8 @@ class IrModule extends Model
 //        'providers',
 //        'type',
 //    ];
+
+    protected $guarded = [];
 
     protected $casts = [
         'providers' => JsonArray::class,

@@ -13,5 +13,9 @@ class IrSetting extends SettingsProperty
 {
     use HasFactory, HasUuids, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $table = 'ir_settings';
+
+    protected $guarded = [];
 }

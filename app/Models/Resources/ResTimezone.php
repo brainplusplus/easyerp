@@ -6,10 +6,13 @@ use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
 
 class ResTimezone extends Model
 {
-    use HasFactory, FromCodeUuid, HasJsonColumns;
+    use HasFactory, FromCodeUuid, HasJsonColumns, SoftDeletes;
+
+    public $timestamps = true;
 
     protected $table = 'res_timezones';
 

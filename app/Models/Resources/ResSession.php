@@ -22,5 +22,5 @@ class ResSession extends Model
     /**
      * @var array
      */
-    protected $fillable = ['user_id', 'ip_address', 'user_agent', 'payload'];
+    protected $guarded = [];
 }

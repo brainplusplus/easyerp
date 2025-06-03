@@ -10,4 +10,8 @@ use OwenIt\Auditing\Models\Audit;
 class IrAudit extends Audit
 {
     use HasFactory, HasUuids, HasJsonColumns;
+
+    public $timestamps = true;
+
+    protected $guarded = [];
 }

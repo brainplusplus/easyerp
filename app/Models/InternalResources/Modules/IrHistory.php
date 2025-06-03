@@ -4,6 +4,7 @@ namespace App\Models\InternalResources\Modules;
 
 use App\Casts\JsonArray;
 use App\Traits\HasJsonColumns;
+use App\Traits\TimestampsAndUser;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -11,7 +12,7 @@ use Illuminate\Database\Eloquent\Relations\MorphTo;
 
 class IrHistory extends Model
 {
-    use HasFactory, HasUuids, HasJsonColumns;
+    use HasFactory, HasUuids, HasJsonColumns, TimestampsAndUser;
 
     protected $guarded = []; // Semua atribut boleh diisi massal
 

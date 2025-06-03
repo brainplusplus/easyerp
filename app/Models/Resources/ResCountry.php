@@ -6,12 +6,13 @@ use App\Casts\JsonArray;
 use App\Casts\JsonObject;
 use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
+use App\Traits\TimestampsAndSoftDeletes;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResCountry extends Model
 {
-    use HasFactory, FromCodeUuid, HasJsonColumns;
+    use HasFactory, FromCodeUuid, HasJsonColumns, TimestampsAndSoftDeletes;
 
     protected $table = 'res_countries';
 

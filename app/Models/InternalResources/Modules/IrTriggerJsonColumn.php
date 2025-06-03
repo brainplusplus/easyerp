@@ -12,6 +12,8 @@ class IrTriggerJsonColumn extends Model
     //
     use HasFactory, HasUuids, HasJsonColumns;
 
+    public $timestamps = true;
+
     protected $guarded = []; // Semua atribut boleh diisi massal
 
 }

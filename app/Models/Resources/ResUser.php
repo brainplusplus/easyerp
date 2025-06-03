@@ -8,6 +8,7 @@ use App\Traits\OrderedUuid;
 //use Filament\Models\Contracts\FilamentUser;
 //use Filament\Models\Contracts\HasAvatar;
 //use Filament\Panel;
+use App\Traits\TimestampsAndSoftDeletesAndUser;
 use Filament\Models\Contracts\HasAvatar;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
@@ -23,7 +24,9 @@ use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
 {
 //    use HasApiTokens, HasFactory, Notifiable, TwoFactorAuthenticatable, HasRoles, OrderedUuid;
-    use HasFactory, Notifiable, OrderedUuid, TwoFactorAuthenticatable, HasJsonColumns;
+    use HasFactory, Notifiable,
+        OrderedUuid, TwoFactorAuthenticatable,
+        HasJsonColumns, TimestampsAndSoftDeletesAndUser;
 
     protected $table = 'res_users';
 
