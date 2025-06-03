@@ -13,7 +13,7 @@ trait FromFieldsForUuid {
                 $keyIds[] = $arr[$field];
             }
             $fields_for_uuid = implode(".",$keyIds);
-            $model->id = StringHelper::GenerateUUIDFromString($fields_for_uuid);
+            $model->id = StringHelper::GenerateUUIDFromNamespaceAndString($model->getTable(), $fields_for_uuid);
         });
     }
     public function getIncrementing(): bool {

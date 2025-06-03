@@ -3,6 +3,8 @@
 namespace Database\Seeders;
 use App\Helpers\ArrayHelper;
 use App\Helpers\StringHelper;
+use App\Helpers\TenancyHelper;
+use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\DB;
@@ -22,7 +24,7 @@ class ResLocationSeeder extends Seeder
         self::up();
     }
 
-    public static function up(): void
+    public static function seed($company)
     {
         $jsonPath = database_path(self::DATA_FILE_PATH);
 
@@ -43,9 +45,11 @@ class ResLocationSeeder extends Seeder
         $batchSize = 100;
 
         foreach ($rows as $data) {
-            $id = StringHelper::GenerateUUIDFromString($data['name']);
+            $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$company->id.$data['name']);
             $upsertData[] = [...$data,
                 'id' => $id,
+                'company_id' => $company->id,
+                'company_row' => json_encode($company->toArrayJson()),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
@@ -61,5 +65,10 @@ class ResLocationSeeder extends Seeder
         if (!empty($upsertData)) {
             DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['id'], ['name', 'address', 'postal_code', 'updated_at']);
         }
+    }
+    public static function up(): void
+    {
+        $company = TenancyHelper::getCurrentCompany();
+        self::seed($company);
     }
 }

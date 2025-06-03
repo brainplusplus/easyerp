@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('res_locations', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->string('name');
             $table->imagePhoto();
             $table->addressAndAdministrativeDivision($driver);

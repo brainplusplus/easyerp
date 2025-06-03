@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('ir_histories', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->uuidMorphs('historyable');
             $table->string('module_name',100)->nullable();
             $table->string('table_name',100)->nullable();

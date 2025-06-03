@@ -21,14 +21,14 @@ return new class extends Migration
 
         $schema->create('res_partners', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->parent_id($driver);
+            $table->company_row($driver);
+            $table->parent_row($driver);
             $table->string('name');
             $table->string('title',100);
             $table->boolean('is_company')->default(true);
             $table->boolean('is_vendor')->default(false);
             $table->boolean('is_supplier')->default(false);
-            $table->industry_id($driver);
-            $table->company_id($driver);
+            $table->industry_row($driver);
             $table->emailAndPhone();
             $table->string('website', 255)->nullable();
             $table->string('tax_id', 36)->nullable();

@@ -1,9 +1,10 @@
 <?php
 
 use Illuminate\Database\Migrations\Migration;
-use Illuminate\Database\Schema\Blueprint;
+use App\Enhancements\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
+use Illuminate\Support\Facades\DB;
 return new class extends Migration
 {
     /**
@@ -13,11 +14,16 @@ return new class extends Migration
     {
         $connection = config('audit.drivers.database.connection', config('database.default'));
         $table = config('audit.drivers.database.table', 'audits');
+        $schema = DB::connection()->getSchemaBuilder();
+        $driver = DB::getDriverName();
 
-        Schema::connection($connection)->create($table, function (Blueprint $table) {
+        $schema->blueprintResolver(function($table, $callback) {
+            return new Blueprint($table, $callback);
+        });
 
+        $schema->create($table, function (Blueprint $table) use ($driver) {
             $morphPrefix = config('audit.user.morph_prefix', 'user');
-
+            $table->company_row($driver);
             $table->uuid('id')->primary();
             $table->string($morphPrefix . '_type')->nullable();
             $table->uuid($morphPrefix . '_id')->nullable();

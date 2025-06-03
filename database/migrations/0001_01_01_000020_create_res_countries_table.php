@@ -31,7 +31,7 @@ return new class extends Migration
             $table->string('address_format')->nullable();
             $table->boolean('state_required')->default(false);
             $table->boolean('zip_required')->default(false);
-            $table->currency_id($driver);
+            $table->currency_row($driver);
             $table->string('numeric_code',5)->nullable();
             $table->string('capital',50)->nullable();
             $table->string('tld',5)->nullable();
@@ -42,7 +42,7 @@ return new class extends Migration
             $table->string('time_format', 30)->nullable();
             $table->string('date_format_excel', 30)->nullable();
             $table->string('time_format_excel', 30)->nullable();
-            $table->timezone_ids($driver);
+            $table->timezone_rows($driver);
             $table->timestampsAndSoftDelete();
         });
     }

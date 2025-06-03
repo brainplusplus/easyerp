@@ -2,9 +2,23 @@
 
 namespace App\Helpers;
 
+use Ramsey\Uuid\Uuid;
+
 class StringHelper
 {
+
+    public static function GenerateUUIDFromNamespaceAndString($namespace, $string) {
+        if(!Uuid::isValid($namespace)) {
+            $namespace = self::GenerateUUIDFromString($namespace);
+        }
+        return Uuid::uuid5($namespace, $string)->toString();
+    }
+
     public static function GenerateUUIDFromString($string) {
+        return Uuid::uuid5(Uuid::NAMESPACE_OID, $string)->toString();
+    }
+
+    public static function GenerateUUIDFromString2($string) {
         // Hash the string using SHA-1
         $hash = sha1($string);
 
@@ -25,7 +39,11 @@ class StringHelper
         return ($value === null || empty($value)) ? $default : $value;
     }
 
-    function IsValidUUID($uuid) {
+    public static function IsValidUUID($uuid)
+    {
+        return Uuid::isValid($uuid);
+    }
+    public static function IsValidUUID2($uuid) {
         // Ekspresi reguler untuk memeriksa format UUID
         $regex = '/^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/';
 

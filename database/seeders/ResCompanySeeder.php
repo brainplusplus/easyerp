@@ -43,7 +43,7 @@ class ResCompanySeeder extends Seeder
         $batchSize = 100;
 
         foreach ($rows as $data) {
-            $id = StringHelper::GenerateUUIDFromString($data['name']);
+            $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$data['name']);
             $upsertData[] = [...$data,
                 'id' => $id,
                 'created_at' => Carbon::now(),

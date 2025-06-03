@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 use App\Helpers\ArrayHelper;
+use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
@@ -24,6 +25,11 @@ class ResCompanySequenceNumberSeeder extends Seeder
 
     public static function up(): void
     {
+        $company = TenancyHelper::getCurrentCompany();
+        self::seed($company);
+    }
+
+    public static function seed($company){
         $jsonPath = database_path(self::DATA_FILE_PATH);
 
         if (!File::exists($jsonPath)) {
@@ -45,10 +51,6 @@ class ResCompanySequenceNumberSeeder extends Seeder
         $mapDuplicated = [];
         $listDuplicated = [];
 
-        $company = ResCompany::query()->first();
-        $company_id = $company->id;
-        $company_json = json_encode($company->toArray());
-
         foreach ($rows as $data) {
 
             if(!isset($mapDuplicated[$data['code']])) {
@@ -58,8 +60,8 @@ class ResCompanySequenceNumberSeeder extends Seeder
             }
 
             $rowData = [...$data,
-                'company_id' => $company_id,
-                'company_row' => $company_json,
+                'company_id' => $company->id,
+                'company_row' => json_encode($company->toArrayJson()),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];

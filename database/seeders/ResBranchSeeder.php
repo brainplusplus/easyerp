@@ -1,8 +1,10 @@
 <?php
 
 namespace Database\Seeders;
+
 use App\Helpers\ArrayHelper;
 use App\Helpers\StringHelper;
+use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
@@ -13,6 +15,7 @@ class ResBranchSeeder extends Seeder
 {
     const TABLE = 'res_branches';
     const DATA_FILE_PATH = 'data/data_branches.json';
+
     /**
      * Run the migrations.
      *
@@ -23,7 +26,7 @@ class ResBranchSeeder extends Seeder
         self::up();
     }
 
-    public static function up(): void
+    public static function seed($company)
     {
         $jsonPath = database_path(self::DATA_FILE_PATH);
 
@@ -42,13 +45,12 @@ class ResBranchSeeder extends Seeder
 
         $upsertData = [];
         $batchSize = 100;
-        $company = ResCompany::query()->first();
         foreach ($rows as $data) {
-            $id = StringHelper::GenerateUUIDFromString($data['name']);
+            $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$company->id.$data['name']);
             $upsertData[] = [...$data,
                 'id' => $id,
                 'company_id' => $company->id,
-                'company_row' => json_encode($company->toArray()),
+                'company_row' => json_encode($company->toArrayJson()),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
@@ -64,5 +66,11 @@ class ResBranchSeeder extends Seeder
         if (!empty($upsertData)) {
             DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['id'], ['name', 'address', 'postal_code', 'updated_at']);
         }
+    }
+
+    public static function up(): void
+    {
+        $company = TenancyHelper::getCurrentCompany();
+        self::seed($company);
     }
 }

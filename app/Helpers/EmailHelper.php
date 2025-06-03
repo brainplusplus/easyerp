@@ -95,7 +95,7 @@ class EmailHelper
 
             $dataEmail = [
                 'template_id' => $template ? $template->id : null,
-//            'template_row' => $template ? json_encode($template->toArray()) : null,
+//            'template_row' => $template ? json_encode($template->toArrayJson()) : null,
                 'subject' => $subject,
                 'email_from' => $fromAddress,
                 'email_to' => $to,
@@ -112,7 +112,7 @@ class EmailHelper
                 'message_id' => $messageId,
                 'headers' => json_encode($messageHeaders),
                 'outgoing_server_id' => $typeable ? $typeable->id : null,
-                'outgoing_server_row' => $isServerFromDb ? json_encode($server->toArray()) : null,
+                'outgoing_server_row' => $isServerFromDb ? json_encode($server->toArrayJson()) : null,
                 'message_attachments' => empty($attachments) ? null : json_encode($attachments),
                 'failure_reasons' => null,
                 'module_name' => $moduleName,

@@ -8,7 +8,7 @@ trait FromCodeUuid {
     protected static function boot() {
         parent::boot();
         static::creating(function ($model) {
-            $model->id = StringHelper::GenerateUUIDFromString($model->code);
+            $model->id = StringHelper::GenerateUUIDFromNamespaceAndString($model->getTable(), $model->code);
         });
     }
     public function getIncrementing(): bool {

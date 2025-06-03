@@ -2,7 +2,9 @@
 
 namespace App\Traits;
 
+use App\Helpers\TenancyHelper;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 
 trait HasJsonColumns
 {
@@ -57,6 +59,13 @@ trait HasJsonColumns
     {
         $metadataColumns = array_keys(static::getMetadataColumns());
 
+        //add company
+        if(!isset($this->attributes['company_id'])) {
+            $company = TenancyHelper::getCurrentCompany();
+            $this->attributes['company_id'] = $company->id;
+            $this->attributes['company_row'] = $company->toArrayJson();
+        }
+
         foreach (array_keys($this->attributes) as $key) {
             if (!in_array($key, $metadataColumns)) {
                 unset($this->attributes[$key]);
@@ -72,6 +81,19 @@ trait HasJsonColumns
     public function afterSavingHasJsonColumns()
     {
 
+    }
+
+    public function toArrayJson()
+    {
+        $data = $this->toArray();
+
+        foreach ($data as $key => $value) {
+            if (Str::endsWith($key, ['_row', '_rows','created_name','updated_name','deleted_name'])) {
+                unset($data[$key]);
+            }
+        }
+
+        return $data;
     }
 
     protected static function bootHasJsonColumns(): void

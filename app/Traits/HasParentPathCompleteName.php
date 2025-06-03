@@ -13,7 +13,7 @@ trait HasParentPathCompleteName
 
             // Set parent
             $model->parent = $parentModel
-                ? $parentModel->toArray()
+                ? $parentModel->toArrayJson()
                 : [];
             if(empty($model->id) || !Str::isUuid($model->id)) {
                 $model->id = (string)Str::uuid7();

@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('res_document_types', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->string('module_name',50)->nullable();
             $table->string('model_name',50)->nullable();
             $table->string('table_name',50)->nullable();

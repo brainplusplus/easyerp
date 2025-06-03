@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('ir_comments', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->uuidMorphs('commentable');
             $table->string('module_name',100)->nullable();
             $table->string('table_name',100)->nullable();

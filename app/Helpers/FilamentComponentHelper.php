@@ -49,7 +49,7 @@ class FilamentComponentHelper {
                     $parentId = $get('parent_id');
                     if ($parentId) {
                         $parent = $model::find($parentId);
-                        return $parent ? $parent->toArray() : (object)[];
+                        return $parent ? $parent->toArrayJson() : (object)[];
                     }
                     return (object)[];
                 }),

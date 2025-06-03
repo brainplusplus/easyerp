@@ -23,10 +23,10 @@ return new class extends Migration
             $table->uuid('id')->primary();
             $table->string('code',20)->unique();
             $table->string('name',100);
-            $table->currency_id($driver);
-            $table->industry_id($driver);
+            $table->currency_row($driver);
+            $table->industry_row($driver);
             $table->boolean('is_group')->default(false);
-            $table->parent_id($driver);
+            $table->parent_row($driver);
             $table->string('tax_id',50)->nullable();
             $table->string('company_reg_id',50)->nullable();
             $table->string('logo',255)->nullable();

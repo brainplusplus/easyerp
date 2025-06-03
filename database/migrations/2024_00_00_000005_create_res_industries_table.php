@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('res_industries', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->string('code', 50)->unique();
             $table->string('name');
             $table->text('full_name')->nullable();

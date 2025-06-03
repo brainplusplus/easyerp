@@ -67,13 +67,33 @@ class Blueprint extends BaseBlueprint
         }
     }
 
-    public function jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix="", $is_insert_trigger = true)
+    public function column_id($column_id, $prefix = "")
     {
-        if(!empty($prefix)){
-            $prefix = $prefix."_";
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
         }
-        $column_id  = $prefix.$column_id;
-        $column_json = $prefix.$column_json;
+        $column_id = $prefix . $column_id;
+
+        $this->uuid($column_id)->nullable()->index();
+    }
+
+    public function column_ids($driver, $column_id, $prefix = "")
+    {
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
+        }
+        $column_id = $prefix . $column_id;
+
+        $this->jsonArray($driver, $column_id);
+    }
+
+    public function jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true)
+    {
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
+        }
+        $column_id = $prefix . $column_id;
+        $column_json = $prefix . $column_json;
 
         $this->uuid($column_id)->nullable()->index();
         $this->jsonObject($driver, $column_json);
@@ -81,18 +101,18 @@ class Blueprint extends BaseBlueprint
         {
             $this->insertToIrTriggerJsonColumns(
                 $table_source, 'id',
-                $column_id, $column_json,'object', $is_insert_trigger
+                $column_id, $column_json, 'object', $is_insert_trigger
             );
         }
     }
 
-    public function jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix="", $is_insert_trigger = true)
+    public function jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true)
     {
-        if(!empty($prefix)){
-            $prefix = $prefix."_";
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
         }
-        $column_id  = $prefix.$column_id;
-        $column_json = $prefix.$column_json;
+        $column_id = $prefix . $column_id;
+        $column_json = $prefix . $column_json;
 
         $this->jsonArray($driver, $column_id);
         $this->jsonArray($driver, $column_json);
@@ -107,7 +127,7 @@ class Blueprint extends BaseBlueprint
 
     public function insertToIrTriggerJsonColumns(
         $sourceTable, $sourceFieldId, $destinationFieldId,
-        $destinationFieldTarget, $destinationFieldType, $isActive=true)
+        $destinationFieldTarget, $destinationFieldType, $isActive = true)
     {
 //        DB::table('ir_trigger_json_columns')->insert([
 //            'id' => Str::orderedUuid(),
@@ -118,10 +138,10 @@ class Blueprint extends BaseBlueprint
 //            'destination_field_target' => $destinationFieldTarget,
 //            'destination_field_type' => $destinationFieldType,
 //        ]);
-        $id = $sourceTable.$sourceFieldId.$this->getTable().$destinationFieldId.$destinationFieldTarget.$destinationFieldType;
-        $id = StringHelper::GenerateUUIDFromString($id);
+        $id = $sourceTable . $sourceFieldId . $this->getTable() . $destinationFieldId . $destinationFieldTarget . $destinationFieldType;
+        $id = StringHelper::GenerateUUIDFromNamespaceAndString((new IrTriggerJsonColumn())->getTable(),$id);
         $data = [
-            'id' =>$id,
+            'id' => $id,
             'source_table' => $sourceTable,
             'source_field_id' => $sourceFieldId,
             'destination_table' => $this->getTable(),
@@ -132,10 +152,16 @@ class Blueprint extends BaseBlueprint
         ];
         $list = [];
         $list[] = $data;
-        IrTriggerJsonColumn::upsert($list,['id'],['destination_field_type']);
+        IrTriggerJsonColumn::upsert($list, ['id'], ['destination_field_type']);
     }
 
-    public function user_id($driver, $prefix="")
+    public function user_id($prefix = "")
+    {
+        $column_id = "user_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function user_row($driver, $prefix = "")
     {
         $column_id = "user_id";
         $column_json = "user_row";
@@ -144,7 +170,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function group_id($driver, $prefix="")
+    public function group_id($prefix = "")
+    {
+        $column_id = "group_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function group_row($driver, $prefix = "")
     {
         $column_id = "group_id";
         $column_json = "group_row";
@@ -153,7 +185,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function document_type_id($driver, $prefix="", $isInsertTrigger = true)
+    public function document_type_id($prefix = "")
+    {
+        $column_id = "document_type_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function document_type_row($driver, $prefix = "", $isInsertTrigger = true)
     {
         $column_id = "document_type_id";
         $column_json = "document_type_row";
@@ -163,7 +201,13 @@ class Blueprint extends BaseBlueprint
 
     }
 
-    public function industry_id($driver, $prefix="")
+    public function industry_id($prefix = "")
+    {
+        $column_id = "industry_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function industry_row($driver, $prefix = "")
     {
         $column_id = "industry_id";
         $column_json = "industry_row";
@@ -173,7 +217,13 @@ class Blueprint extends BaseBlueprint
 
     }
 
-    public function currency_id($driver, $prefix="")
+    public function currency_id($prefix = "")
+    {
+        $column_id = "currency_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function currency_row($driver, $prefix = "")
     {
         $column_id = "currency_id";
         $column_json = "currency_row";
@@ -182,7 +232,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function uom_category_id($driver, $prefix="")
+    public function uom_category_id($prefix = "")
+    {
+        $column_id = "uom_category_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function uom_category_row($driver, $prefix = "")
     {
         $column_id = "uom_category_id";
         $column_json = "uom_category_row";
@@ -191,7 +247,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function uom_id($driver, $prefix="")
+    public function uom_id($prefix = "")
+    {
+        $column_id = "uom_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function uom_row($driver, $prefix = "")
     {
         $column_id = "uom_id";
         $column_json = "uom_row";
@@ -200,7 +262,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function company_id($driver, $prefix="")
+    public function company_id($prefix = "")
+    {
+        $column_id = "company_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function company_row($driver, $prefix = "")
     {
         $column_id = "company_id";
         $column_json = "company_row";
@@ -209,7 +277,27 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function branch_id($driver, $prefix="")
+    public function company_ids($driver, $prefix = "")
+    {
+        $column_id = "company_ids";
+        $this->column_ids($driver, $column_id, $prefix);
+    }
+    public function company_rows($driver, $prefix = "")
+    {
+        $column_id = "company_ids";
+        $column_json = "company_rows";
+        $table_source = "res_companies";
+
+        $this->jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function branch_id($prefix = "")
+    {
+        $column_id = "branch_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function branch_row($driver, $prefix = "")
     {
         $column_id = "branch_id";
         $column_json = "branch_row";
@@ -218,7 +306,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function bank_id($driver, $prefix="")
+    public function bank_id($prefix = "")
+    {
+        $column_id = "bank_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function bank_row($driver, $prefix = "")
     {
         $column_id = "bank_id";
         $column_json = "bank_row";
@@ -227,7 +321,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function location_id($driver, $prefix="")
+    public function location_id($prefix = "")
+    {
+        $column_id = "location_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function location_row($driver, $prefix = "")
     {
         $column_id = "location_id";
         $column_json = "location_row";
@@ -236,8 +336,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
+    public function timezone_id($prefix = "")
+    {
+        $column_id = "timezone_id";
+        $this->column_id($column_id, $prefix);
+    }
 
-    public function timezone_id($driver, $prefix="")
+    public function timezone_row($driver, $prefix = "")
     {
         $column_id = "timezone_id";
         $column_json = "timezone_row";
@@ -246,7 +351,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function timezone_ids($driver, $prefix="")
+    public function timezone_ids($driver, $prefix = "")
+    {
+        $column_id = "timezone_ids";
+        $this->column_ids($driver, $column_id, $prefix);
+    }
+
+    public function timezone_rows($driver, $prefix = "")
     {
         $column_id = "timezone_ids";
         $column_json = "timezone_rows";
@@ -255,7 +366,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function country_id($driver, $prefix="")
+    public function country_id($prefix = "")
+    {
+        $column_id = "country_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function country_row($driver, $prefix = "")
     {
         $column_id = "country_id";
         $column_json = "country_row";
@@ -264,7 +381,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix, false);
     }
 
-    public function module_id($driver, $prefix="")
+    public function module_id($prefix = "")
+    {
+        $column_id = "module_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function module_row($driver, $prefix = "")
     {
         $column_id = "module_id";
         $column_json = "module_row";
@@ -273,7 +396,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function language_id($driver, $prefix="")
+    public function language_id($prefix = "")
+    {
+        $column_id = "language_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function language_row($driver, $prefix = "")
     {
         $column_id = "language_id";
         $column_json = "language_row";
@@ -282,7 +411,13 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function item_category_id($driver, $prefix="")
+    public function item_category_id($prefix = "")
+    {
+        $column_id = "item_category_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function item_category_row($driver, $prefix = "")
     {
         $column_id = "item_category_id";
         $column_json = "item_category_row";
@@ -291,39 +426,45 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function parent_id($driver, $has_complete_name = false)
+    public function parent_id($prefix = "")
+    {
+        $column_id = "parent_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function parent_row($driver, $has_complete_name = false)
     {
         $this->uuid('parent_id')->nullable()->index();
         $this->jsonObject($driver, 'parent_row');
         $this->text('parent_path')->nullable();
-        if($has_complete_name){
+        if ($has_complete_name) {
             $this->text('complete_name')->nullable();
         }
         $this->insertToIrTriggerJsonColumns(
             $this->getTable(), 'id',
-            'parent_id', 'parent_row','object'
+            'parent_id', 'parent_row', 'object'
         );
     }
 
-    public function imagePhoto($name='photo')
+    public function imagePhoto($name = 'photo')
     {
-        $this->string($name.'_url',255)->nullable();
+        $this->string($name . '_url', 255)->nullable();
     }
 
-    public function imageLogo($name='logo')
+    public function imageLogo($name = 'logo')
     {
-        $this->string($name.'_url',255)->nullable();
+        $this->string($name . '_url', 255)->nullable();
     }
 
-    public function emailAndPhone($prefix="")
+    public function emailAndPhone($prefix = "")
     {
-        if(!empty($prefix)){
-            $prefix = $prefix."_";
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
         }
 
-        $this->string($prefix.'email',255)->nullable();
-        $this->string($prefix.'phone',25)->nullable();
-        $this->string($prefix.'mobile',25)->nullable();
+        $this->string($prefix . 'email', 255)->nullable();
+        $this->string($prefix . 'phone', 25)->nullable();
+        $this->string($prefix . 'mobile', 25)->nullable();
     }
 
     public function lat_lon()
@@ -332,29 +473,35 @@ class Blueprint extends BaseBlueprint
         $this->decimal('longitude', 11, 8)->nullable();
     }
 
-    public function addressAndAdministrativeDivision($driver, $prefix="")
+    public function addressAndAdministrativeDivision($driver, $prefix = "")
     {
 
-        $this->country_id($driver, $prefix);
-        if(!empty($prefix)){
-            $prefix = $prefix."_";
+        $this->country_row($driver, $prefix);
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
         }
-        $this->uuid($prefix.'state_id')->nullable()->index();
-        $this->jsonObject($driver, $prefix.'state_row');
-        $this->uuid($prefix.'city_id')->nullable()->index();
-        $this->jsonObject($driver, $prefix.'city_row');
-        $this->uuid($prefix.'sub_district_id')->nullable()->index();
-        $this->jsonObject($driver, $prefix.'sub_district_row');
-        $this->uuid($prefix.'village_id')->nullable()->index();
-        $this->jsonObject($driver, $prefix.'village_row');
+        $this->uuid($prefix . 'state_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix . 'state_row');
+        $this->uuid($prefix . 'city_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix . 'city_row');
+        $this->uuid($prefix . 'sub_district_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix . 'sub_district_row');
+        $this->uuid($prefix . 'village_id')->nullable()->index();
+        $this->jsonObject($driver, $prefix . 'village_row');
 //        $this->jsonArray($driver, 'administrative_divisions');
-        $this->text($prefix.'address')->nullable();
-        $this->text($prefix.'address_line_2')->nullable();
-        $this->string($prefix.'postal_code')->nullable();
-        $this->string($prefix.'neighborhood_code')->nullable();
+        $this->text($prefix . 'address')->nullable();
+        $this->text($prefix . 'address_line_2')->nullable();
+        $this->string($prefix . 'postal_code')->nullable();
+        $this->string($prefix . 'neighborhood_code')->nullable();
     }
 
-    public function cost_center_id($driver, $prefix="")
+    public function cost_center_id($prefix = "")
+    {
+        $column_id = "cost_center_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function cost_center_row($driver, $prefix = "")
     {
         $column_id = "cost_center_id";
         $column_json = "cost_center_row";
@@ -363,7 +510,8 @@ class Blueprint extends BaseBlueprint
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
-    public function money($driver, $name){
+    public function money($driver, $name)
+    {
 //        $this->decimal($name, 18, 4)->default(0)->nullable();
 
         if ($driver === 'pgsql') {

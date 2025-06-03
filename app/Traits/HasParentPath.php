@@ -13,7 +13,7 @@ trait HasParentPath
 
             // Set kolom parent (JSON)
             $model->parent = $parentModel
-                ? $parentModel->toArray()
+                ? $parentModel->toArrayJson()
                 : [];
 
             if(empty($model->id) || !Str::isUuid($model->id)) {

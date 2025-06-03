@@ -21,13 +21,14 @@ return new class extends Migration
 
         $schema->create('res_company_sequence_numbers', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->company_id($driver);
+            $table->company_row($driver);
+            $table->branch_row($driver);
             $table->string('model')->nullable();
             $table->string('table_name')->nullable();
             $table->string('code',20);
             $table->string('name',100);
             $table->string('numbering_default',100)->nullable();
-            $table->module_id($driver);
+            $table->module_row($driver);
             $table->string('prefix',50)->nullable();
             $table->string('suffix',50)->nullable();
             $table->integer('step_sequence')->default(1);

@@ -21,6 +21,7 @@ return new class extends Migration
 
         $schema->create('ir_documents', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->company_row($driver);
             $table->uuidMorphs('documentable');
             $table->string('module_name',100)->nullable();
             $table->string('table_name',100)->nullable();
@@ -30,7 +31,7 @@ return new class extends Migration
             $table->string('file_type',100)->nullable(); //image, pdf, etc
             $table->string('mime_type',150)->nullable();
             $table->string('type',50)->nullable(); //email,
-            $table->document_type_id($driver,"", false);
+            $table->document_type_row($driver,"", false);
             $table->text('data')->nullable();
             $table->userByAndTimestampsAndSoftDelete();
         });

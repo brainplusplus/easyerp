@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Helpers\EmailHelper;
+use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResCompany;
 use App\Models\Resources\ResUser;
 use Illuminate\Database\Seeder;
@@ -22,7 +23,7 @@ class EmailTestSeeder extends Seeder
         try {
             $recruitmentSetting = app(RecruitmentSetting::class);
             $record = RecApplication::query()->first();
-            $company = ResCompany::query()->first();
+            $company = TenancyHelper::getCurrentCompany();
             $outgoingServerId = $recruitmentSetting->default_outgoing_server_id;
             $outgoingServer = EmailOutgoingServer::find($outgoingServerId);
 //            dd($outgoingServer);
@@ -35,8 +36,8 @@ class EmailTestSeeder extends Seeder
                 to: 'akhmad.mib@gmail.com',
                 data: [
                     'object' => [
-                        'company' => $company->toArray(),
-                        'application' => $record->toArray(),
+                        'company' => $company->toArrayJson(),
+                        'application' => $record->toArrayJson(),
                     ]
                 ],
                 subject: $emailTemplate->subject,

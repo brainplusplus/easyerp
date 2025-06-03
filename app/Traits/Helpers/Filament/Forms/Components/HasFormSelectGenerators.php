@@ -6,13 +6,41 @@ use App\Helpers\SqlHelper;
 use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Select;
 use Filament\Tables\Columns\TextColumn;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 trait HasFormSelectGenerators
 {
+    public static function generateSelectForms(
+        $field = "", $label = "",
+        $model = Model::class|Builder::class, $model_label = "",
+        $model_label_formula = "", $is_required = false,
+        $defaultValue = null,
+        \Closure $addWhere = null,
+        \Closure $callbackAfterStateUpdated = null,
+        \Closure $callbackAfterStateHydrated = null,
+        $driver = "",
+        $pkField = "id", $limit = 20
+    )
+    {
+        $type = "single";
+        return self::generateSelectDataForms(
+            $field, $label,
+            $model, $model_label,
+            $model_label_formula, $is_required,
+            $defaultValue,
+            $addWhere,
+            $callbackAfterStateUpdated,
+            $callbackAfterStateHydrated,
+            $driver,
+            $pkField, $limit,
+            $type
+        );
+
+    }
     public static function generateSelectJsonForms(
         $field = "", $label = "",
-        $model = Model::class, $model_label = "",
+        $model = Model::class|Builder::class, $model_label = "",
         $model_label_formula = "", $is_required = false,
         $defaultValue = null,
         \Closure $addWhere = null,
@@ -40,7 +68,7 @@ trait HasFormSelectGenerators
 
     public static function generateSelectJsonArrayForms(
         $field = "", $label = "",
-        $model = Model::class, $model_label = "",
+        $model = Model::class|Builder::class, $model_label = "",
         $model_label_formula = "", $is_required = false,
         $defaultValue = null,
         \Closure $addWhere = null,
@@ -68,7 +96,7 @@ trait HasFormSelectGenerators
 
     public static function generateSelectTextForms(
         $field = "", $label = "",
-        $model = Model::class, $model_label = "",
+        $model = Model::class|Builder::class, $model_label = "",
         $model_label_formula = "", $is_required = false,
         $defaultValue = null,
         \Closure $addWhere = null,
@@ -95,7 +123,7 @@ trait HasFormSelectGenerators
     }
     protected static function generateSelectDataForms(
         $field = "", $label = "",
-        $model = Model::class, $model_label = "",
+        $model = Model::class|Builder::class, $model_label = "",
         $model_label_formula = "", $is_required = false,
         $defaultValue = null,
         \Closure $addWhere = null,
@@ -105,19 +133,24 @@ trait HasFormSelectGenerators
         $pkField = "id", $limit = 20,
         $type = "row",
     ){
-        $field_id = $field.'_id';
-        if($type == "rows"){
-            $field_id = $field.'_ids';
-        }
-
-        if($type == "row"){
-            $field_data = $field.'_row';
-        } elseif ($type == "rows") {
-            $field_data = $field.'_rows';
-        } elseif ($type == "text") {
-            $field_data = $field.'_text';
+        if($type == "single"){
+            $field_id = $field;
+            $field_data = $field;
         }else{
-            $field_data = $field.'_row';
+            $field_id = $field.'_id';
+            if($type == "rows"){
+                $field_id = $field.'_ids';
+            }
+
+            if($type == "row"){
+                $field_data = $field.'_row';
+            } elseif ($type == "rows") {
+                $field_data = $field.'_rows';
+            } elseif ($type == "text") {
+                $field_data = $field.'_text';
+            }else{
+                $field_data = $field.'_row';
+            }
         }
 
         if(empty($driver)){
@@ -138,17 +171,19 @@ trait HasFormSelectGenerators
 
         $selectField = Select::make($field_id)
             ->label($label)
-            ->getSearchResultsUsing(function (string $search, callable $get)
+            ->reactive()
+            ->getSearchResultsUsing(function (string $search, callable $get,  callable $set)
             use ($addWhere, $type, $like, $selectRaw, $defaultValue, $limit,
                 $pkField, $field, $field_id, $field_data, $label,
                 $model, $model_label, $model_label_formula) {
 
-                $query = $model::query();
+                $query = $model instanceof Builder ? $model : $model::query();
                 if($addWhere instanceof \Closure){
                     $availableParams = [
                         'query' => $query,
                         'search' => $search,
                         'get' => $get,
+                        'set' => $set,
                         'type' => $type,
                         'like' => $like,
                         'selectRaw' => $selectRaw,
@@ -187,16 +222,17 @@ trait HasFormSelectGenerators
                 return $model::query()->selectRaw($selectRaw)
                     ->where($pkField, $value)->first()?->{$model_label};
             })
-            ->options(function (callable $get)
+            ->options(function (callable $get, callable $set)
             use ($addWhere, $type, $like, $selectRaw, $defaultValue, $limit,
                 $pkField, $field, $field_id, $field_data, $label,
                 $model, $model_label, $model_label_formula) {
 
-                $query = $model::query();
+                $query = $model instanceof Builder ? $model : $model::query();
                 if($addWhere instanceof \Closure){
                     $availableParams = [
                         'query' => $query,
                         'get' => $get,
+                        'set' => $set,
                         'type' => $type,
                         'like' => $like,
                         'selectRaw' => $selectRaw,
@@ -239,7 +275,7 @@ trait HasFormSelectGenerators
                 $model, $model_label, $model_label_formula) {
 
                 if($defaultValue){
-                    $query = $model::query();
+                    $query = $model instanceof Builder ? $model : $model::query();
                     if($type == "text"){
                         $query = $query->selectRaw($selectRaw);
                     }
@@ -251,20 +287,24 @@ trait HasFormSelectGenerators
                     }
 
                     if ($data) {
-                        if($type == "row"){
-                            $set($field_data, $data->toArray());
+                        $set($field_id, $data->{$pkField});
+                        if($type == "single"){
+
+                        }
+                        else if($type == "row"){
+                            $set($field_data, $data->toArrayJson());
                         }elseif($type == "rows"){
-                            $set($field_data, json_encode($data->toArray()));
+                            $set($field_data, json_encode($data->toArrayJson()));
                         }elseif($type == "text"){
                             $set($field_data, $data->{$model_label});
                         }else{
-                            $set($field_data, $data->toArray());
+                            $set($field_data, $data->toArrayJson());
                         }
                     } else {
                         if($type == "text"){
                             $set($field_data, "");
                         }else{
-                            $set($field_id, null);
+                            $set($field_data, null);
                         }
                     }
                 }
@@ -311,7 +351,7 @@ trait HasFormSelectGenerators
                 $model, $model_label, $model_label_formula) {
 
                 if($state){
-                    $query = $model::query();
+                    $query = $model instanceof Builder ? $model : $model::query();
                     if($type == "text"){
                         $query = $query->selectRaw($selectRaw);
                     }
@@ -323,20 +363,24 @@ trait HasFormSelectGenerators
                     }
 
                     if ($data) {
-                        if($type == "row"){
-                            $set($field_data, $data->toArray());
+
+                        if($type == "single"){
+
+                        }
+                        else if($type == "row"){
+                            $set($field_data, $data->toArrayJson());
                         }elseif($type == "rows"){
-                            $set($field_data, json_encode($data->toArray()));
+                            $set($field_data, json_encode($data->toArrayJson()));
                         }elseif($type == "text"){
                             $set($field_data, $data->{$model_label});
                         }else{
-                            $set($field_data, $data->toArray());
+                            $set($field_data, $data->toArrayJson());
                         }
                     } else {
                         if($type == "text"){
                             $set($field_data, "");
                         }else{
-                            $set($field_id, null);
+                            $set($field_data, null);
                         }
                     }
                 }
@@ -380,10 +424,14 @@ trait HasFormSelectGenerators
             $selectField = $selectField->multiple();
         }
 
-        return [
-            $selectField,
-            Hidden::make($field_data)
-        ];
+        if($type == "single"){
+            return $selectField;
+        }else{
+            return [
+                $selectField,
+                Hidden::make($field_data)
+            ];
+        }
     }
 
     public static function generateJsonColumnObject(

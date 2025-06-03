@@ -24,8 +24,9 @@ return new class extends Migration
             $table->string('code',20);
             $table->string('swift_code',20);
             $table->string('name',100);
-            $table->currency_id($driver);
-            $table->country_id($driver);
+            $table->currency_row($driver);
+            $table->country_row($driver);
+            $table->company_row($driver);
             $table->imageLogo();
             $table->string('website',255)->nullable();
             $table->userByAndTimestampsAndSoftDelete();

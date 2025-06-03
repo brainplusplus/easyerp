@@ -28,14 +28,18 @@ return new class extends Migration
                 $table->string('password');
                 $table->string('avatar_url')->nullable();
                 $table->boolean('is_administrator')->default(true);
-                $table->group_id($driver);
+                $table->boolean('is_superadmin')->default(false);
+                $table->group_row($driver);
+                $table->company_row($driver);
+                $table->company_rows($driver, "allowed");
                 $table->rememberToken();
+                $table->boolean('is_active')->default(true);
                 $table->userByAndTimestampsAndSoftDelete();
             });
         }
         else {
             $schema->table('res_users', function (Blueprint $table) use ($driver) {
-                $table->group_id($driver);
+                $table->group_row($driver);
             });
         }
 

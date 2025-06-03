@@ -4,6 +4,7 @@ namespace App\Filament\Actions;
 
 use App\Filament\Forms\Components\Tabs;
 use App\Filament\Tables\Actions\Action;
+use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResCompany;
 use Awcodes\TableRepeater\Header;
 use Closure;
@@ -287,7 +288,7 @@ abstract class ImportExcelAction extends Action
         $headers = array_shift($rows);
 
 //        dd($mappings, $rows, $headers);
-        $company = ResCompany::query()->first();
+        $company = TenancyHelper::getCurrentCompany();
         foreach ($rows as $idx =>$row) {
             $modelData = [];
             $errors = [];
@@ -307,7 +308,7 @@ abstract class ImportExcelAction extends Action
                         $modelData[$column . "_id"] = $dataRow;
                         $selectData = $this->mappings[$column]['options']::find($dataRow);
                         if ($selectData) {
-                            $modelData[$column . "_row"] = $selectData->toArray();
+                            $modelData[$column . "_row"] = $selectData->toArrayJson();
                         } else {
                             $modelData[$column . "_row"] = null;
                         }
@@ -322,7 +323,7 @@ abstract class ImportExcelAction extends Action
             }
 //            dd($idx, $errors, $modelData);
             $modelData['company_id'] = $company->id;
-            $modelData['company_row'] = $company->toArray();
+            $modelData['company_row'] = $company->toArrayJson();
             $this->model::create($modelData);
         }
 //
@@ -351,7 +352,7 @@ abstract class ImportExcelAction extends Action
 //                                $modelData[$column . "_id"] = $dataRow;
 //                                $selectData = $this->config[$column]['options']::find($dataRow);
 //                                if ($selectData) {
-//                                    $modelData[$column . "_row"] = $selectData->toArray();
+//                                    $modelData[$column . "_row"] = $selectData->toArrayJson();
 //                                } else {
 //                                    $modelData[$column . "_row"] = null;
 //                                }

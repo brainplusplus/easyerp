@@ -21,7 +21,7 @@ return new class extends Migration
 
         $schema->create('res_branches', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->company_id($driver);
+            $table->company_row($driver);
             $table->string('code',20)->unique();
             $table->string('name',100);
             $table->addressAndAdministrativeDivision($driver);

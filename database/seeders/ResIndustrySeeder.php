@@ -3,6 +3,8 @@
 namespace Database\Seeders;
 use App\Helpers\ArrayHelper;
 use App\Helpers\StringHelper;
+use App\Helpers\TenancyHelper;
+use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\DB;
@@ -22,7 +24,7 @@ class ResIndustrySeeder extends Seeder
         self::up();
     }
 
-    public static function up(): void
+    public static function seed($company): void
     {
         $jsonPath = database_path(self::DATA_FILE_PATH);
 
@@ -45,8 +47,10 @@ class ResIndustrySeeder extends Seeder
         foreach ($rows as $data) {
 
             $upsertData[] = [...$data,
-                'id' => StringHelper::GenerateUUIDFromString($data['name']),
+                'id' => StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$company->id.$data['name']),
                 'code' => $data['name'],
+                'company_id' => $company->id,
+                'company_row' => json_encode($company->toArrayJson()),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
@@ -62,5 +66,10 @@ class ResIndustrySeeder extends Seeder
         if (!empty($upsertData)) {
             DB::table(self::TABLE)->upsert(ArrayHelper::cleanUnknownAttributesFromTable($upsertData, self::TABLE), ['code'], ['name', 'full_name', 'updated_at']);
         }
+    }
+    public static function up(): void
+    {
+        $company = TenancyHelper::getCurrentCompany();
+        self::seed($company);
     }
 }

@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Enhancements\Macro;
 use App\Filament\Plugins\DashStackTheme\DashStackThemeServiceProvider;
 use App\Helpers\IrModuleHelper;
 use App\Helpers\StringHelper;
@@ -44,6 +45,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        Macro::boot();
+
         PostgresGrammar::macro('typeNumeric', function (Fluent $column) {
             if ($column->precision && $column->scale) {
                 return "numeric({$column->precision}, {$column->scale})";

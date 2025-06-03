@@ -118,7 +118,7 @@ trait HasFormSelectAddressGenerators
                     $country = ResCountry::where('code', $defaultCountryCode)->first();
                     if($country){
                         $set($prefix.'country_id', $country->id);
-                        $set($prefix.'country_row', $country->toArray());
+                        $set($prefix.'country_row', $country->toArrayJson());
                     }else{
                         $set($prefix.'country_id', null);
                         $set($prefix.'country_row', '{}');
@@ -128,7 +128,7 @@ trait HasFormSelectAddressGenerators
             ->afterStateUpdated(function ($state, callable $set) use($prefix) {
                 $country = ResCountry::find($state);
                 if ($country) {
-                    $set($prefix.'country_row', $country->toArray());
+                    $set($prefix.'country_row', $country->toArrayJson());
                 } else {
                     $set($prefix.'country_row', '{}');
                 }
@@ -176,7 +176,7 @@ trait HasFormSelectAddressGenerators
                 ->afterStateUpdated(function ($state, callable $set) use($prefix) {
                     $administrative_level = ResAdministrativeDivision::find($state);
                     if ($administrative_level) {
-                        $set($prefix.'state_row', $administrative_level->toArray());
+                        $set($prefix.'state_row', $administrative_level->toArrayJson());
                     } else {
                         $set($prefix.'state_row', '{}');
                     }
@@ -212,7 +212,7 @@ trait HasFormSelectAddressGenerators
                 ->afterStateUpdated(function ($state, callable $set)  use($prefix) {
                     $administrative_level = ResAdministrativeDivision::find($state);
                     if ($administrative_level) {
-                        $set($prefix.'city_row', $administrative_level->toArray());
+                        $set($prefix.'city_row', $administrative_level->toArrayJson());
                     } else {
                         $set($prefix.'city_row', '{}');
                     }
@@ -248,7 +248,7 @@ trait HasFormSelectAddressGenerators
                 ->afterStateUpdated(function ($state, callable $set) use($prefix) {
                     $administrative_level = ResAdministrativeDivision::find($state);
                     if ($administrative_level) {
-                        $set($prefix.'sub_district_row', $administrative_level->toArray());
+                        $set($prefix.'sub_district_row', $administrative_level->toArrayJson());
                     } else {
                         $set($prefix.'sub_district_row', '{}');
                     }
@@ -284,7 +284,7 @@ trait HasFormSelectAddressGenerators
                 ->afterStateUpdated(function ($state, callable $set) use($prefix) {
                     $administrative_level = ResAdministrativeDivision::find($state);
                     if ($administrative_level) {
-                        $set($prefix.'village_row', $administrative_level->toArray());
+                        $set($prefix.'village_row', $administrative_level->toArrayJson());
                     } else {
                         $set($prefix.'village_row', '{}');
                     }
