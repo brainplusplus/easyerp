@@ -12,6 +12,15 @@ trait HasJsonColumns
 
     protected static array $jsonColumns = [];
 
+    protected  array $excludeJsonSuffixs = ['_row', '_rows','created_name','updated_name','deleted_name'];
+
+    protected  array $_includeJsonSuffixs = []; // add suffixs
+
+    public function getIncludeJsonSuffixs(): array
+    {
+        return $this->_includeJsonSuffixs;
+    }
+
     public static function getJsonColumns(): array
     {
         if (!empty(self::$jsonColumns)) {
@@ -87,8 +96,10 @@ trait HasJsonColumns
     {
         $data = $this->toArray();
 
+        $jsonSuffixs = array_diff($this->excludeJsonSuffixs, $this->getIncludeJsonSuffixs());
+
         foreach ($data as $key => $value) {
-            if (Str::endsWith($key, ['_row', '_rows','created_name','updated_name','deleted_name'])) {
+            if (Str::endsWith($key, $jsonSuffixs)) {
                 unset($data[$key]);
             }
         }

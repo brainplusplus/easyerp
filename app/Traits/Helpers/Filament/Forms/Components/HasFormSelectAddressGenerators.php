@@ -112,7 +112,7 @@ trait HasFormSelectAddressGenerators
             ->afterStateHydrated(function($component, $state, $set) use($defaultCountryCode, $prefix) {
                 if(empty($state)){
                     $set($prefix.'country_id', null);
-                    $set($prefix.'country_row', '{}');
+                    $set($prefix.'country_row', null);
                 }
                 if(!empty($defaultCountryCode) && empty($state)){
                     $country = ResCountry::where('code', $defaultCountryCode)->first();
@@ -121,7 +121,7 @@ trait HasFormSelectAddressGenerators
                         $set($prefix.'country_row', $country->toArrayJson());
                     }else{
                         $set($prefix.'country_id', null);
-                        $set($prefix.'country_row', '{}');
+                        $set($prefix.'country_row', null);
                     }
                 }
             })
@@ -130,7 +130,7 @@ trait HasFormSelectAddressGenerators
                 if ($country) {
                     $set($prefix.'country_row', $country->toArrayJson());
                 } else {
-                    $set($prefix.'country_row', '{}');
+                    $set($prefix.'country_row', null);
                 }
             })
 //            ->default(function ($record) use ($defaultCountryCode) {
@@ -178,7 +178,7 @@ trait HasFormSelectAddressGenerators
                     if ($administrative_level) {
                         $set($prefix.'state_row', $administrative_level->toArrayJson());
                     } else {
-                        $set($prefix.'state_row', '{}');
+                        $set($prefix.'state_row', null);
                     }
                 }),
 
@@ -214,7 +214,7 @@ trait HasFormSelectAddressGenerators
                     if ($administrative_level) {
                         $set($prefix.'city_row', $administrative_level->toArrayJson());
                     } else {
-                        $set($prefix.'city_row', '{}');
+                        $set($prefix.'city_row', null);
                     }
                 }),
 
@@ -250,7 +250,7 @@ trait HasFormSelectAddressGenerators
                     if ($administrative_level) {
                         $set($prefix.'sub_district_row', $administrative_level->toArrayJson());
                     } else {
-                        $set($prefix.'sub_district_row', '{}');
+                        $set($prefix.'sub_district_row', null);
                     }
                 }),
 
@@ -286,7 +286,7 @@ trait HasFormSelectAddressGenerators
                     if ($administrative_level) {
                         $set($prefix.'village_row', $administrative_level->toArrayJson());
                     } else {
-                        $set($prefix.'village_row', '{}');
+                        $set($prefix.'village_row', null);
                     }
                 }),
             Textarea::make($prefix.'address')->label($formLabels['address'])
