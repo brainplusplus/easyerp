@@ -20,7 +20,7 @@ class ResUserSeeder extends Seeder
         self::up();
     }
 
-    public static function seed($company, $email = 'admin@admin.com'): void{
+    public static function seed($company, $email = 'admin@admin.com', $is_active = true, $is_admin = false, $is_superadmin = false): void{
         $upsertData = [];
         $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$company->id.$email);
         $upsertData[] = [
@@ -28,9 +28,11 @@ class ResUserSeeder extends Seeder
             'name' => 'Super Admin',
             'email' => $email,
             'password' => bcrypt('bismillah234'),
-            'is_administrator' => true,
+            'is_administrator' => $is_admin,
+            'is_superadmin' => $is_superadmin,
             'company_id' => $company->id,
             'company_row' => json_encode($company->toArrayJson()),
+            'is_active' => $is_active,
             'created_at' => now(),
             'updated_at' => now(),
         ];
@@ -40,6 +42,7 @@ class ResUserSeeder extends Seeder
     public static function up(): void
     {
         $company = TenancyHelper::getCurrentCompany();
-        self::seed($company);
+        self::seed(company: $company, is_admin: true, is_superadmin: false);
+        self::seed(company: $company, email:  'superadmin@superadmin.com', is_admin: true, is_superadmin: false);
     }
 }
