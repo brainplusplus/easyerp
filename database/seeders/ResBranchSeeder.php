@@ -51,6 +51,7 @@ class ResBranchSeeder extends Seeder
                 'id' => $id,
                 'company_id' => $company->id,
                 'company_row' => json_encode($company->toArrayJson()),
+                'add_fields' => json_encode($data['add_fields']),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];
