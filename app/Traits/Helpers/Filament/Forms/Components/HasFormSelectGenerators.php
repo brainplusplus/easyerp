@@ -436,13 +436,16 @@ trait HasFormSelectGenerators
 
     public static function generateJsonColumnObject(
         $field = "", $property = "",
-        $isSearchable = true
+        $isSearchable = true, $label = null
     ){
         $column = TextColumn::make($field.'.'.$property);
         if ($isSearchable) {
-            return $column->searchable(
+            $column = $column->searchable(
                 condition: [">'".$property."'"]
             );
+        }
+        if($label){
+            $column = $column->label($label);
         }
         return $column;
     }

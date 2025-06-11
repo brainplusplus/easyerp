@@ -2,6 +2,8 @@
 
 namespace App\Models\Resources;
 
+use App\Casts\JsonArray;
+use App\Casts\JsonObject;
 use App\Traits\HasJsonColumns;
 use App\Traits\TimestampsAndSoftDeletesAndUser;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
@@ -13,4 +15,13 @@ class ResBranch extends Model
     use HasFactory, HasUuids, HasJsonColumns, TimestampsAndSoftDeletesAndUser;
 
     protected $guarded = []; // Semua atribut boleh diisi massal
+    protected $casts = [
+        'company_row' => JsonObject::class,
+        'add_fields' => JsonArray::class,
+    ];
+
+    protected function casts(): array
+    {
+        return $this->casts;
+    }
 }

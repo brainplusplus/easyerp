@@ -21,7 +21,7 @@ return new class extends Migration
 
         $schema->create('res_companies', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
-            $table->string('code',20)->unique();
+            $table->string('code',255)->unique();
             $table->string('name',100);
             $table->currency_row($driver);
             $table->industry_row($driver);
@@ -32,6 +32,7 @@ return new class extends Migration
             $table->string('logo',255)->nullable();
             $table->string('website',255)->nullable();
             $table->addressAndAdministrativeDivision($driver);
+            $table->jsonArray($driver, "add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

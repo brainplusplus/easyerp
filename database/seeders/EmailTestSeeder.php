@@ -23,6 +23,7 @@ class EmailTestSeeder extends Seeder
         try {
             $recruitmentSetting = app(RecruitmentSetting::class);
             $record = RecApplication::query()->first();
+            if(!$record) $record = new RecApplication();
             $company = TenancyHelper::getCurrentCompany();
             $outgoingServerId = $recruitmentSetting->default_outgoing_server_id;
             $outgoingServer = EmailOutgoingServer::find($outgoingServerId);
@@ -33,6 +34,7 @@ class EmailTestSeeder extends Seeder
                 messageable: $record,
                 typeable: $outgoingServer,
                 template: $emailTemplate,
+                cc: 'teespring.mastery@gmail.com',
                 to: 'akhmad.mib@gmail.com',
                 data: [
                     'object' => [
@@ -43,9 +45,10 @@ class EmailTestSeeder extends Seeder
                 subject: $emailTemplate->subject,
                 content: $emailTemplate->content,
             );
+            echo 'success';
         } catch (\Throwable $e) {
             Log::error('Email sending failed apply jobs: ' . $e->getMessage());
-
+            echo $e->getMessage();
         }
     }
 }

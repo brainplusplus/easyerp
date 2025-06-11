@@ -71,7 +71,9 @@ class EmailHelper
 
             // Add CC if available
             if (!empty($cc)) {
-                $email->cc($cc);
+//                dd($cc);
+//                $email->cc($cc);
+                $email->addCc($cc);
             }
 
             // Add BCC if available

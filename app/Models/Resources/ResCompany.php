@@ -52,6 +52,7 @@ class ResCompany extends Model
         'country_row' => JsonObject::class,
         'currency_row' => JsonObject::class,
         'parent_row' => JsonObject::class,
+        'add_fields' => JsonArray::class,
     ];
 
     protected function casts(): array

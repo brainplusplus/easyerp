@@ -25,6 +25,7 @@ return new class extends Migration
             $table->string('code',20)->unique();
             $table->string('name',100);
             $table->addressAndAdministrativeDivision($driver);
+            $table->jsonArray($driver, "add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }
