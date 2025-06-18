@@ -4,9 +4,13 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\ResBranchResource\Pages;
 use App\Filament\Resources\ResBranchResource\RelationManagers;
+use App\Helpers\FilamentComponentHelper;
+use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResBranch;
+use App\Models\Resources\ResCompany;
 use App\Traits\Resources\GeneratesCleanModelLabel;
 use App\Filament\Forms;
+use Awcodes\TableRepeater\Components\TableRepeater;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use App\Filament\Tables;
@@ -26,31 +30,27 @@ class ResBranchResource extends Resource
     {
         return $form
             ->schema([
-                Forms\Components\TextInput::make('company_id')->required(),
-Forms\Components\TextInput::make('company_row')->required(),
-Forms\Components\TextInput::make('village_id')->required(),
-Forms\Components\TextInput::make('village_row')->required(),
-//Forms\Components\TextInput::make('administrative_divisions')->required(),
+                Forms\Components\TextInput::make('code')->required(),
+                Forms\Components\TextInput::make('name')->required(),
+                ...FilamentComponentHelper::generateSelectJsonForms(field: 'company', label: 'Company', model: TenancyHelper::addWhereCurrentCompany(ResCompany::class, 'id'), model_label: 'name', is_required: true),
+                ...FilamentComponentHelper::generateAdministrativeAddress(isRequired: false),
+                \Icetalker\FilamentTableRepeater\Forms\Components\TableRepeater::make('add_fields')
+                    ->label('Additional Fields')
+                    ->schema([
+                        Forms\Components\TextInput::make('key')
+                            ->label('Key')
+                            ->required(),
 
+                        Forms\Components\TextInput::make('label')
+                            ->label('Label')
+                            ->required(),
 
-
-Forms\Components\TextInput::make('country_id')->required(),
-Forms\Components\TextInput::make('country_row')->required(),
-Forms\Components\TextInput::make('state_id')->required(),
-Forms\Components\TextInput::make('state_row')->required(),
-Forms\Components\TextInput::make('city_id')->required(),
-Forms\Components\TextInput::make('city_row')->required(),
-Forms\Components\TextInput::make('sub_district_id')->required(),
-Forms\Components\TextInput::make('sub_district_row')->required(),
-Forms\Components\TextInput::make('code')->required(),
-Forms\Components\TextInput::make('name')->required(),
-Forms\Components\TextInput::make('neighborhood_code')->required(),
-
-
-
-Forms\Components\TextInput::make('address')->required(),
-Forms\Components\TextInput::make('address_line_2')->required(),
-Forms\Components\TextInput::make('postal_code')->required()
+                        Forms\Components\TextInput::make('value')
+                            ->label('Value')
+                            ->required(),
+                    ])
+                    ->columns(3)
+                    ->addActionLabel('Tambah Field')
             ]);
     }
 
@@ -58,31 +58,9 @@ Forms\Components\TextInput::make('postal_code')->required()
     {
         return $table
             ->columns([
-                Tables\Columns\TextColumn::make('company_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('company_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('village_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('village_row')->sortable()->searchable(),
-//Tables\Columns\TextColumn::make('administrative_divisions')->sortable()->searchable(),
-
-
-
-Tables\Columns\TextColumn::make('country_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('country_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('state_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('state_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('city_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('city_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('sub_district_id')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('sub_district_row')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('code')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('name')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('neighborhood_code')->sortable()->searchable(),
-
-
-
-Tables\Columns\TextColumn::make('address')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('address_line_2')->sortable()->searchable(),
-Tables\Columns\TextColumn::make('postal_code')->sortable()->searchable()
+                Tables\Columns\TextColumn::make('code')->sortable()->searchable(),
+                Tables\Columns\TextColumn::make('name')->sortable()->searchable(),
+                Tables\Columns\TextColumn::make('address')->sortable()->searchable(),
             ])
             ->filters([
                 //
