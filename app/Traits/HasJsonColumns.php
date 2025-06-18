@@ -149,11 +149,11 @@ trait HasJsonColumns
                 }
             }
         });
-
-        static::restoring(function ($model) {
-            $model->setAttribute('deleted_by', null);
-            $model->setAttribute('delete_name', null);
-        });
+//
+//        static::restoring(function ($model) {
+//            $model->setAttribute('deleted_by', null);
+//            $model->setAttribute('delete_name', null);
+//        });
     }
 
     protected static $companySequenceNumber = null;
