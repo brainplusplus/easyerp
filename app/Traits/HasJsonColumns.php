@@ -3,12 +3,14 @@
 namespace App\Traits;
 
 use App\Helpers\TenancyHelper;
+use App\Models\Resources\ResCompanySequenceNumber;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
 
 trait HasJsonColumns
 {
     use HasMetadataColumns;
+    use HasCompanyId;
 
     protected static array $jsonColumns = [];
 
@@ -72,7 +74,7 @@ trait HasJsonColumns
         if(!isset($this->attributes['company_id'])) {
             $company = TenancyHelper::getCurrentCompany();
             $this->attributes['company_id'] = $company->id;
-            $this->attributes['company_row'] = $company->toArrayJson();
+            $this->attributes['company_row'] = json_encode($company->toArrayJson());
         }
 
         foreach (array_keys($this->attributes) as $key) {
@@ -109,11 +111,37 @@ trait HasJsonColumns
 
     protected static function bootHasJsonColumns(): void
     {
+        static::creating(function (Model $model) {
+            $model->setSequenceNumber();
+        });
+
         static::saving(function (Model $model) {
             $model->beforeSavingHasJsonColumns();
             $model->cleanUnknownAttributes();
             $model->castJsonColumnsAsString();
             $model->afterSavingHasJsonColumns();
         });
+    }
+
+    protected static $companySequenceNumber = null;
+    public static function getCompanySequenceNumber(){
+        if(self::$companySequenceNumber) return self::$companySequenceNumber;
+        $company = TenancyHelper::getCurrentCompany();
+        $tableName = (new static)->getTable();
+        self::$companySequenceNumber = ResCompanySequenceNumber::where('company_id', $company->id)
+            ->where('table_name', $tableName)
+            ->where('is_default',true)
+            ->where('is_active',true)
+            ->first();
+        return self::$companySequenceNumber;
+    }
+
+    public function setSequenceNumber(){
+        $companySequenceNumber = static::getCompanySequenceNumber();
+        if($companySequenceNumber){
+            if(isset($this->attributes[$companySequenceNumber->field_name])) return;
+            $company = TenancyHelper::getCurrentCompany();
+            $this->attributes[$companySequenceNumber->field_name] = ResCompanySequenceNumber::getNextNumber($company->id, $companySequenceNumber->code, $this->toArray());
+        }
     }
 }

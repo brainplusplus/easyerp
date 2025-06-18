@@ -5,13 +5,13 @@ namespace App\Models\Resources;
 use App\Casts\JsonArray;
 use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
-use App\Traits\TimestampsAndSoftDeletes;
+use App\Traits\HasTimestampsAndSoftDeletes;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResCurrency extends Model
 {
-    use HasFactory, FromCodeUuid, HasJsonColumns, TimestampsAndSoftDeletes;
+    use HasFactory, FromCodeUuid, HasJsonColumns, HasTimestampsAndSoftDeletes;
 
     protected $table = 'res_currencies';
 

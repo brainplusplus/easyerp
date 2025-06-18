@@ -6,13 +6,13 @@ use App\Casts\JsonArray;
 use App\Casts\JsonObject;
 use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
-use App\Traits\TimestampsAndSoftDeletes;
+use App\Traits\HasTimestampsAndSoftDeletes;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResLanguage extends Model
 {
-    use HasFactory, FromCodeUuid, HasJsonColumns, TimestampsAndSoftDeletes;
+    use HasFactory, FromCodeUuid, HasJsonColumns, HasTimestampsAndSoftDeletes;
 
     protected $table = 'res_languages';
 

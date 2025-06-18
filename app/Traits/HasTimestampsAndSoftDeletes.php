@@ -4,7 +4,7 @@ namespace App\Traits;
 
 use Illuminate\Database\Eloquent\SoftDeletes;
 
-trait TimestampsAndSoftDeletes
+trait HasTimestampsAndSoftDeletes
 {
     use SoftDeletes;
     public $timestamps = true;

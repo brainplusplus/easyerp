@@ -59,8 +59,8 @@ class EmailHelper
             $mailer = new Mailer($transport);
 
             // Prepare the email content
-            $subject = self::renderStringTemplate($subject, $data);
-            $content = self::renderStringTemplate($content, $data);
+            $subject = StringHelper::renderStringTemplate($subject, $data);
+            $content = StringHelper::renderStringTemplate($content, $data);
 
             // Create the email message
             $email = (new Email())
@@ -140,12 +140,5 @@ class EmailHelper
             EmailMessage::create($dataEmail);
             return false;  // Return false if there was an error
         }
-    }
-
-    private static function renderStringTemplate($templateString, $data)
-    {
-        $template = new Template($templateString);
-        $template->withUndefined(new DebugUndefined());  // Default is StrictUndefined
-        return $template->render($data);
     }
 }

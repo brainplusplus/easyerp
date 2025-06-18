@@ -2,6 +2,7 @@
 
 namespace App\Models\Resources;
 
+use App\Casts\JsonArray;
 use App\Casts\JsonObject;
 use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
@@ -38,6 +39,7 @@ class ResSequenceNumber extends Model
 
     protected $casts = [
         'module_row' => JsonObject::class,
+        'group_rows' => JsonArray::class,
     ];
 
     protected function casts(): array

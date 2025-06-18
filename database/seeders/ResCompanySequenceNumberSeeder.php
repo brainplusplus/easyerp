@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 use App\Helpers\ArrayHelper;
+use App\Helpers\StringHelper;
 use App\Helpers\TenancyHelper;
 use App\Models\Resources\ResCompany;
 use Carbon\Carbon;
@@ -58,10 +59,13 @@ class ResCompanySequenceNumberSeeder extends Seeder
             }else{
                 $listDuplicated[$data['code']] = $data['code'];
             }
+            $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$company->id.$data['name']);
 
             $rowData = [...$data,
+                'id' => $id,
                 'company_id' => $company->id,
                 'company_row' => json_encode($company->toArrayJson()),
+                'group_rows' => json_encode($data['group_rows']),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];

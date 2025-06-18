@@ -21,15 +21,14 @@ return new class extends Migration
 
         $schema->create('res_sequence_numbers', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
+            $table->string('table_name',100)->nullable();
+            $table->string('field_name')->nullable();
             $table->string('code',20)->unique();
             $table->string('name',100);
-            $table->string('numbering_default',100)->nullable();
             $table->module_row($driver);
-            $table->string('prefix',50)->nullable();
-            $table->string('suffix',50)->nullable();
-            $table->integer('step_sequence')->default(1);
-            $table->integer('next_sequence')->default(1);
-            $table->integer('digit_size')->default(5);
+            $table->jsonArray($driver, 'group_rows');
+            $table->boolean('is_default')->default(false);
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
     }

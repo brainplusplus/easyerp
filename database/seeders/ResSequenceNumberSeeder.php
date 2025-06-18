@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 use App\Helpers\ArrayHelper;
+use App\Helpers\StringHelper;
 use Carbon\Carbon;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\DB;
@@ -51,8 +52,11 @@ class ResSequenceNumberSeeder extends Seeder
             }else{
                 $listDuplicated[$data['code']] = $data['code'];
             }
+            $id = StringHelper::GenerateUUIDFromNamespaceAndString(self::TABLE,$data['name']);
 
             $rowData = [...$data,
+                'id' => $id,
+                'group_rows' => json_encode($data['group_rows']),
                 'created_at' => Carbon::now(),
                 'updated_at' => Carbon::now(),
             ];

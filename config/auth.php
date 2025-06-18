@@ -61,7 +61,8 @@ return [
 
     'providers' => [
         'users' => [
-            'driver' => 'eloquent',
+//            'driver' => 'eloquent',
+            'driver' => 'cachedEloquent',
             'model' => env('AUTH_MODEL', \App\Models\Resources\ResUser::class),
         ],
 

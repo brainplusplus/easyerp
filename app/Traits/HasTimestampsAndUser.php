@@ -3,7 +3,7 @@ namespace App\Traits;
 
 use Illuminate\Support\Facades\Auth;
 
-trait TimestampsAndUser
+trait HasTimestampsAndUser
 {
     // Otomatis aktifkan timestamps
     public $timestamps = true;

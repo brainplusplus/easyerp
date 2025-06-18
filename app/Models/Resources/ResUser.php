@@ -3,13 +3,15 @@
 namespace App\Models\Resources;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
+use App\Observers\UserObserver;
 use App\Traits\HasJsonColumns;
 use App\Traits\OrderedUuid;
 //use Filament\Models\Contracts\FilamentUser;
 //use Filament\Models\Contracts\HasAvatar;
 //use Filament\Panel;
-use App\Traits\TimestampsAndSoftDeletesAndUser;
+use App\Traits\HasTimestampsAndSoftDeletesAndUser;
 use Filament\Models\Contracts\HasAvatar;
+use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
@@ -21,12 +23,13 @@ use Jeffgreco13\FilamentBreezy\Traits\TwoFactorAuthenticatable;
 //use Laravel\Sanctum\HasApiTokens;
 //use Spatie\Permission\Traits\HasRoles;
 
+#[ObservedBy(UserObserver::class)]
 class ResUser extends Authenticatable implements HasAvatar //, FilamentUser
 {
 //    use HasApiTokens, HasFactory, Notifiable, TwoFactorAuthenticatable, HasRoles, OrderedUuid;
     use HasFactory, Notifiable,
         OrderedUuid, TwoFactorAuthenticatable,
-        HasJsonColumns, TimestampsAndSoftDeletesAndUser;
+        HasJsonColumns, HasTimestampsAndSoftDeletesAndUser;
 
     protected $table = 'res_users';
 

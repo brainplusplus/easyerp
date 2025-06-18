@@ -1,580 +1,68 @@
 [
     {
-        "id": "eea0c00c-5051-b0cc-d46f-0e32837b9762",
-        "code": "PO",
-        "name": "Purchase Order",
-        "numbering_default": "PO/00001",
-        "module_id": "88e28370-8cee-a85b-8d57-b07fb27f37da",
-        "module_row": {
-            "id": "88e28370-8cee-a85b-8d57-b07fb27f37da",
-            "code": "PRC",
-            "name": "Purchasing"
-        },
-        "prefix": "PO/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "97619681-ade9-81f2-d9f3-3435b51ccaa9",
-        "code": "RFQ",
-        "name": "Request for Quotation",
-        "numbering_default": "RFQ/00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "RFQ/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "8d5cbc94-5e24-7361-89b8-24fd1a1ff20f",
-        "code": "QUO",
-        "name": "Quotation",
-        "numbering_default": "QUO/2024/00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "QUO/%(Year)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "2290cf6b-a4ac-5387-e520-088de760b71a",
-        "code": "SO",
-        "name": "Sales Order",
-        "numbering_default": "SO/2024/00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "SO/%(Year)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "48badcb0-b8a7-7c7e-6fe9-53f84f6e0c8a",
-        "code": "CUST",
-        "name": "Sales - Customer",
-        "numbering_default": "CUST-00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "CUST-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "fcebe90d-6385-55b2-2eb3-4e8946fc51ec",
-        "code": "CG",
-        "name": "Sales - Customer Group",
-        "numbering_default": "CG-00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "CG-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "6ee66d0d-14ae-9f91-ea74-94bf8feb2ae4",
-        "code": "BRCH",
-        "name": "Sales - Branch",
-        "numbering_default": "BRCH-00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "BRCH-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "3238a2c2-3ec5-2b54-d1a9-d62034bcdec3",
-        "code": "PL",
-        "name": "Sales - Pricelist",
-        "numbering_default": "PL-00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "PL-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "bd537f1a-0341-7343-7884-e54953e3d43a",
-        "code": "VEN",
-        "name": "Sales - Vendor",
-        "numbering_default": "VEN-00001",
-        "module_id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-        "module_row": {
-            "id": "de45cb5b-a2e4-adc4-a848-9f4f1802c03e",
-            "code": "SLS",
-            "name": "Sales"
-        },
-        "prefix": "VEN-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "code": "INV",
-        "name": "Invoice",
-        "numbering_default": "INV/2024/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "INV/%(Year)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "fd668984-90e2-9472-6735-d519b440becb",
-        "code": "BILL",
-        "name": "Bills",
-        "numbering_default": "BILL/2024/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "BILL/%(Year)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "2181dd0d-99af-8269-970c-1ec9c4395d57",
-        "code": "JPOS",
-        "name": "Journal Entry/POS",
-        "numbering_default": "POSS/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "POSS/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "b17976ab-67b8-f277-e58a-b248d995f306",
-        "code": "JBNK",
-        "name": "Journal Entry/Bank Payment",
-        "numbering_default": "BNK/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "BNK/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "27f8471e-99a9-a946-d2b7-64aab5a3af13",
-        "code": "JCSH",
-        "name": "Journal Entry/Cash Payment",
-        "numbering_default": "CASH/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "CASH/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "626fddd2-c5a9-e7c7-ae02-007ed6f73104",
-        "code": "JCSHO",
-        "name": "Journal Entry/Cash Outstanding",
-        "numbering_default": "PCASH/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "PCASH/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "809b2522-b470-36c4-14af-17d9d4810958",
-        "code": "JMSC",
-        "name": "Journal Entry/Bank Outstanding",
-        "numbering_default": "PBANK/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "PBANK/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "ae7539fb-69cf-bdea-3d24-94023a6fa9c8",
-        "code": "MSC",
-        "name": "Journal Entry/Misc",
-        "numbering_default": "MISC/2024/03/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "MISC/%(Year)s/%(Month)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "d31618d2-d66d-1115-14b9-37a9774402d4",
-        "code": "RP",
-        "name": "Register Payment",
-        "numbering_default": "RP/2024/00001",
-        "module_id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-        "module_row": {
-            "id": "7fd8c7d6-fae7-0703-5347-ded997e52837",
-            "code": "ACC",
-            "name": "Accounting"
-        },
-        "prefix": "RP/%(Year)s/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "4abd3985-ba80-4364-2727-67c04cdc2116",
-        "code": "POS",
-        "name": "POS Session",
-        "numbering_default": "POS/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "POS/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "8feb2907-7a1d-f95b-d8e2-61f267cf5511",
-        "code": "DO",
-        "name": "Deliveries",
-        "numbering_default": "WH/OUT/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "WH/OUT/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "7433e6c1-b098-b3bd-af60-11cdf61e3ae5",
-        "code": "GR",
-        "name": "Good Receipt",
-        "numbering_default": "WH/IN/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "WH/IN/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "5422031a-5235-3002-aae4-9d9ae744930b",
-        "code": "IT",
-        "name": "Internal Transfer",
-        "numbering_default": "WH/INT/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "WH/INT/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "16374ac2-b9a2-eb53-d18f-cede0cdf14c4",
-        "code": "BS",
-        "name": "Bad Stock",
-        "numbering_default": "BS/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "BS/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "7707f681-2879-867a-3c21-9186b9129575",
-        "code": "SP",
-        "name": "Scrap",
-        "numbering_default": "SP/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "SP/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "f7f45370-500e-75f1-e426-ec4b3eab74bc",
-        "code": "POSS",
-        "name": "POS Stock",
-        "numbering_default": "WH/POS/00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "WH/POSS/",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "9e357143-c1dc-023d-b110-2501aa244112",
-        "code": "MPD",
-        "name": "Inventory - Product",
-        "numbering_default": "MPD-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MPD-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "42e70d2f-2afd-f83b-9c27-e3e1f7dfb92d",
-        "code": "MPV",
-        "name": "Inventory - Product Variant",
-        "numbering_default": "MPV-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MPV-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "1c36aa2a-6614-b137-9863-184d7a931755",
-        "code": "MPC",
-        "name": "Inventory - Product Category",
-        "numbering_default": "MPC-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MPC-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "c1d30f5c-dee6-90ce-f765-8502a42493eb",
-        "code": "MPB",
-        "name": "Inventory - Product Brand",
-        "numbering_default": "MPB-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MPB-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "599263b1-e870-5dd6-561d-363c6a61910b",
-        "code": "PDG",
-        "name": "Inventory - Product Group",
-        "numbering_default": "PDG-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "PDG-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "f25b4a99-8c73-cf64-daf6-e9abbffc1fb8",
-        "code": "MUC",
-        "name": "Inventory - UoM Category",
-        "numbering_default": "MUC-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MUC-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "fc242aea-3553-843e-7a67-8b245beaac2a",
-        "code": "MU",
-        "name": "Inventory - UoM",
-        "numbering_default": "MU-00001",
-        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
-        "module_row": {
-            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
-            "code": "INV",
-            "name": "Inventory"
-        },
-        "prefix": "MU-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
-        "id": "316f7985-b219-6ffa-3985-a411b212a6da",
-        "code": "EMP",
-        "name": "Employee Number",
-        "numbering_default": "EMP-00001",
-        "module_id": "c445e56a-da34-2f95-bb9b-f267b4342100",
-        "module_row": {
-            "id": "c445e56a-da34-2f95-bb9b-f267b4342100",
-            "code": "HRM",
-            "name": "Human Resource"
-        },
-        "prefix": "EMP-",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
-    },
-    {
         "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b3",
         "code": "EMPID",
         "name": "Employee ID",
-        "numbering_default": "202400001",
+        "table_name": "hr_employees",
+        "field_name": "code",
         "module_id": "c445e56a-da34-2f95-bb9b-f267b4342100",
         "module_row": {
             "id": "c445e56a-da34-2f95-bb9b-f267b4342100",
             "code": "HRM",
             "name": "Human Resource"
         },
-        "prefix": "%(Year)s",
-        "suffix": "",
-        "step_sequence": 1,
-        "next_sequence": 1,
-        "digit_size": 5
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "00125001",
+                "prefix": "{{get_field(object.branch_row.add_fields,'nrp_code','value')}}{{now.format('y')}}",
+                "suffix": "",
+                "sequence_length": 3,
+                "sequence_key": "{{get_field(object.branch_row.add_fields,'nrp_code','value')}}{{now.format('y')}}",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "00125",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
+    },
+    {
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b3",
+        "code": "INVID",
+        "name": "Inventory ID",
+        "table_name": "inv_items",
+        "field_name": "code",
+        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
+        "module_row": {
+            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
+            "code": "INV",
+            "name": "Inventory"
+        },
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "00125001",
+                "prefix": "{{object.item_type_row.code}}{{object.item_alternative_row.code}}",
+                "suffix": "",
+                "sequence_length": 3,
+                "sequence_key": "{{object.item_type_row.code}}{{object.item_alternative_row.code}}",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "{{object.item_type_row.code}}{{object.item_alternative_row.code}}",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
     }
 ]

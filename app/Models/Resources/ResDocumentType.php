@@ -4,13 +4,13 @@ namespace App\Models\Resources;
 
 use App\Traits\FromCodeUuid;
 use App\Traits\HasJsonColumns;
-use App\Traits\TimestampsAndSoftDeletesAndUser;
+use App\Traits\HasTimestampsAndSoftDeletesAndUser;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ResDocumentType extends Model
 {
-    use HasFactory, FromCodeUuid, HasJsonColumns, TimestampsAndSoftDeletesAndUser;
+    use HasFactory, FromCodeUuid, HasJsonColumns, HasTimestampsAndSoftDeletesAndUser;
 
     protected $table = 'res_document_types';
     //

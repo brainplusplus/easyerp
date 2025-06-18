@@ -4,7 +4,7 @@ namespace App\Traits;
 use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Support\Facades\Auth;
 
-trait SoftDeletesAndUser
+trait HasSoftDeletesAndUser
 {
     use SoftDeletes;
 

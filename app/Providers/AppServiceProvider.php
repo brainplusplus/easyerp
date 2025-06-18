@@ -7,6 +7,7 @@ use App\Filament\Plugins\DashStackTheme\DashStackThemeServiceProvider;
 use App\Helpers\IrModuleHelper;
 use App\Helpers\StringHelper;
 use App\Models\EzTypes\EzTypeModule;
+use App\Providers\Auth\CachedEloquentUserProvider;
 use BezhanSalleh\PanelSwitch\PanelSwitch;
 use Filament\Facades\Filament;
 use Filament\Support\Assets\Css;
@@ -15,6 +16,8 @@ use Filament\Support\Colors\Color;
 use Filament\Support\Facades\FilamentAsset;
 use Filament\Support\Facades\FilamentView;
 use Illuminate\Database\Schema\Grammars\PostgresGrammar;
+use Illuminate\Foundation\Application;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Fluent;
 use Illuminate\Support\ServiceProvider;
@@ -46,6 +49,14 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Macro::boot();
+
+        //https://codecourse.com/articles/caching-authenticated-users-in-laravel
+        Auth::provider('cachedEloquent', function (Application $app, array $config) {
+            return new CachedEloquentUserProvider(
+                $app['hash'],
+                $config['model']
+            );
+        });
 
         PostgresGrammar::macro('typeNumeric', function (Fluent $column) {
             if ($column->precision && $column->scale) {

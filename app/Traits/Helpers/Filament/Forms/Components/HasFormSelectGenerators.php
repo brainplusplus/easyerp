@@ -219,7 +219,7 @@ trait HasFormSelectGenerators
             })
             ->getOptionLabelUsing(function ($value)
             use($selectRaw, $model_label, $model, $pkField) {
-                return $model::query()->selectRaw($selectRaw)
+                return ($model instanceof Builder ? $model : $model::query())->selectRaw($selectRaw)
                     ->where($pkField, $value)->first()?->{$model_label};
             })
             ->options(function (callable $get, callable $set)
