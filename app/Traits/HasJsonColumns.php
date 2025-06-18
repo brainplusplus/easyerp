@@ -118,7 +118,7 @@ trait HasJsonColumns
         static::saving(function (Model $model) {
             //add company
 
-            if (!isset($this->attributes['company_id'])) {
+            if ($model->getAttribute('company_id') == null) {
                 $company = TenancyHelper::getCurrentCompany();
                 $model->setAttribute('company_id', $company->id);
                 $model->setAttribute('company_row', json_encode($company->toArrayJson()));
