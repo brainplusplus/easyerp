@@ -108,16 +108,25 @@ trait HasJsonColumns
     {
         static::creating(function (Model $model) {
             $model->setSequenceNumber();
+            if ($model->getAttribute('company_id') == null) {
+                $company = TenancyHelper::getCurrentCompany();
+                $model->setAttribute('company_id', $company->id);
+                $model->setAttribute('company_row', json_encode($company->toArrayJson()));
+            }
+
             if (Auth::check()) {
                 $user = Auth::user();
                 $model->setAttribute('created_by', $user->id);
                 $model->setAttribute('created_name', "{$user->name} ({$user->email})");
             }
+            $model->beforeSavingHasJsonColumns();
+            $model->cleanUnknownAttributes();
+            $model->castJsonColumnsAsString();
+            $model->afterSavingHasJsonColumns();
         });
 
-        static::saving(function (Model $model) {
+        static::updating(function (Model $model) {
             //add company
-
             if ($model->getAttribute('company_id') == null) {
                 $company = TenancyHelper::getCurrentCompany();
                 $model->setAttribute('company_id', $company->id);
