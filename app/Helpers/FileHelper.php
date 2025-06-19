@@ -125,7 +125,9 @@ class FileHelper
             return strpos($mime, 'application/') === 0 || strpos($mime, 'text/') === 0;  // Menyaring mime types yang dimulai dengan 'application/' atau 'text/'
         }));
 
-        return array_unique(array_merge($imageMimeTypes, $documentMimeTypes));
+        $acceptedMimeTypes = array_unique(array_merge($imageMimeTypes, $documentMimeTypes));
+//        dd($acceptedMimeTypes);
+        return $acceptedMimeTypes;
 //        return [
 //            '.jpg', '.jpeg', '.png', '.gif', '.webp',
 //            '.pdf', '.doc', '.docx', '.xls', '.xlsx', '.ppt', '.pptx',

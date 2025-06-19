@@ -32,16 +32,16 @@ class ResLocationResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('name')->required(),
-                Forms\Components\FileUpload::make('photo_url')
-                    ->enableDownload()
-                    ->enableOpen()
-                    ->acceptedFileTypes(FileHelper::getAllAcceptedFileTypes())
-                    ->disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->directory('photos')
-//                ->visibility('publico')
-//                ->afterStateUpdated(function ($state){
-////                    dd($state);
-//                })
-                    ->previewView(),
+                FilamentComponentHelper::generateFileUploadImage([
+                    'id' => 'photo_url',
+                    'label' => 'Photo',
+                    'placeholder' => '',
+                    'prefix' => 'photo',
+                    'folder' => 'photo/res/location',
+                    'required' => false,
+                    'min_size' => 0,
+                    'max_size' => 1024 * 5, // 10Mb
+                ]),
                 ...FilamentComponentHelper::generateSelectJsonForms(field: 'country', label: 'Country', model: ResCountry::class, model_label: 'name', is_required: true),
                 ...FilamentComponentHelper::generateSelectJsonForms(field: 'company', label: 'Company', model: TenancyHelper::addWhereCurrentCompany(ResCompany::class, 'id'), model_label: 'name', is_required: true),
                 ...FilamentComponentHelper::generateAdministrativeAddress(isRequired: false),
