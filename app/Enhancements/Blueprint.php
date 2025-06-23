@@ -469,8 +469,8 @@ class Blueprint extends BaseBlueprint
 
     public function lat_lon()
     {
-        $this->decimal('latitude', 10, 8)->nullable();
-        $this->decimal('longitude', 11, 8)->nullable();
+        $this->numeric('latitude')->default(0)->nullable();
+        $this->numeric('longitude')->default(0)->nullable();
     }
 
     public function addressAndAdministrativeDivision($driver, $prefix = "")

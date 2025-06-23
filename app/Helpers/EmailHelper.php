@@ -141,4 +141,36 @@ class EmailHelper
             return false;  // Return false if there was an error
         }
     }
+    
+    public static function generateGmailDotTrickVariations(string $email, int $limit = 0): array
+    {
+        [$username, $domain] = explode('@', $email);
+
+        if (strtolower($domain) !== 'gmail.com') {
+            //throw new InvalidArgumentException("Hanya mendukung email dengan domain gmail.com");
+        }
+
+        $results = [];
+        $username = str_replace('.', '', $username); // Hapus titik asli dulu
+        $length = strlen($username);
+
+        $max = 1 << ($length - 1); // Total kombinasi = 2^(n-1)
+        for ($i = 0; $i < $max; $i++) {
+            $result = $username[0];
+            for ($j = 1; $j < $length; $j++) {
+                if ($i & (1 << ($j - 1))) {
+                    $result .= '.';
+                }
+                $result .= $username[$j];
+            }
+            $results[] = $result . '@gmail.com';
+
+            if ($limit > 0 && count($results) >= $limit) {
+                break;
+            }
+        }
+
+        return $results;
+    }
+
 }

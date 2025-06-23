@@ -46,8 +46,8 @@ class ResLocationResource extends Resource
                 ...FilamentComponentHelper::generateSelectJsonForms(field: 'company', label: 'Company', model: TenancyHelper::addWhereCurrentCompany(ResCompany::class, 'id'), model_label: 'name', is_required: true),
                 ...FilamentComponentHelper::generateAdministrativeAddress(isRequired: false),
 
-                Forms\Components\TextInput::make('longitude')->required(),
-                Forms\Components\TextInput::make('latitude')->required(),
+                Forms\Components\TextInput::make('longitude'),
+                Forms\Components\TextInput::make('latitude'),
             ]);
     }
 
