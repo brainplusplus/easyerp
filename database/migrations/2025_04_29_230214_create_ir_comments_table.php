@@ -30,6 +30,8 @@ return new class extends Migration
             $table->string('type',50)->nullable(); //email,
             $table->string('action')->nullable();
             $table->text('data')->nullable();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestamps();
         });
     }

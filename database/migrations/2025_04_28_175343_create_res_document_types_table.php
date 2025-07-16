@@ -28,6 +28,8 @@ return new class extends Migration
             $table->string('code',100);
             $table->string('name',100);
             $table->text('description')->nullable();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

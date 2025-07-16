@@ -31,6 +31,8 @@ return new class extends Migration
             $table->string('action')->nullable();
             $table->text('data')->nullable();
             $table->money($driver, 'score');
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestamps();
         });
     }

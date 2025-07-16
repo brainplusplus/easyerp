@@ -23,8 +23,10 @@ return new class extends Migration
             $table->uuid('id')->primary();
             $table->company_row($driver);
             $table->parent_row($driver);
-            $table->string('name');
-            $table->string('title',100);
+            $table->partner_category_row($driver);
+            $table->string('code')->nullable();
+            $table->string('name')->nullable();
+            $table->string('title',100)->nullable();
             $table->boolean('is_company')->default(true);
             $table->boolean('is_vendor')->default(false);
             $table->boolean('is_supplier')->default(false);
@@ -32,6 +34,7 @@ return new class extends Migration
             $table->emailAndPhone();
             $table->string('website', 255)->nullable();
             $table->string('tax_id', 36)->nullable();
+            $table->string('id_pkp', 36)->nullable();
             $table->addressAndAdministrativeDivision($driver);
             //            $table->enum('type', ['contact', 'invoice', 'delivery', 'other', 'private'])
 //                ->default('contact');
@@ -40,6 +43,8 @@ return new class extends Migration
             $table->text('notes')->nullable();
             $table->boolean('is_primary')->default(false);
             $table->boolean('is_active')->default(true);
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

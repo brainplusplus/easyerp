@@ -29,6 +29,8 @@ return new class extends Migration
             $table->company_row($driver);
             $table->imageLogo();
             $table->string('website',255)->nullable();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

@@ -87,7 +87,7 @@ class Blueprint extends BaseBlueprint
         $this->jsonArray($driver, $column_id);
     }
 
-    public function jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true)
+    public function jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true, $json_type = 'minimal')
     {
         if (!empty($prefix)) {
             $prefix = $prefix . "_";
@@ -101,7 +101,7 @@ class Blueprint extends BaseBlueprint
         {
             $this->insertToIrTriggerJsonColumns(
                 $table_source, 'id',
-                $column_id, $column_json, 'object', $is_insert_trigger
+                $column_id, $column_json, 'object', $is_insert_trigger, $json_type
             );
         }
     }
@@ -127,7 +127,7 @@ class Blueprint extends BaseBlueprint
 
     public function insertToIrTriggerJsonColumns(
         $sourceTable, $sourceFieldId, $destinationFieldId,
-        $destinationFieldTarget, $destinationFieldType, $isActive = true)
+        $destinationFieldTarget, $destinationFieldType, $isActive = true, $jsonType = 'minimal')
     {
 //        DB::table('ir_trigger_json_columns')->insert([
 //            'id' => Str::orderedUuid(),
@@ -148,6 +148,7 @@ class Blueprint extends BaseBlueprint
             'destination_field_id' => $destinationFieldId,
             'destination_field_target' => $destinationFieldTarget,
             'destination_field_type' => $destinationFieldType,
+            'json_type' => $jsonType,
             'is_active' => $isActive
         ];
         $list = [];
@@ -526,5 +527,18 @@ class Blueprint extends BaseBlueprint
         return $this->addColumn('numeric', $column, compact('precision', 'scale'));
     }
 
+    public function partner_category_id($prefix = "")
+    {
+        $column_id = "partner_category_id";
+        $this->column_id($column_id, $prefix);
+    }
 
+    public function partner_category_row($driver, $prefix = "")
+    {
+        $column_id = "partner_category_id";
+        $column_json = "partner_category_row";
+        $table_source = "res_partner_categories";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
 }

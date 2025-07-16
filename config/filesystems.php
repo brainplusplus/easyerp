@@ -30,18 +30,21 @@ return [
 
     'disks' => [
 
+
         'local' => [
             'driver' => 'local',
-            'root' => storage_path('app'),
+//            'root' => storage_path('app'),
+            'root' => storage_path('app/public'),
             'url' => (isset($_SERVER['HTTP_HOST']) ? (isset($_SERVER['HTTPS']) ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] : 'http://localhost').'/storage',
+            'visibility' => 'public', //additional
             'throw' => false,
         ],
 
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),
-            //'url' => (isset($_SERVER['HTTP_HOST']) ? (isset($_SERVER['HTTPS']) ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] : 'http://localhost').'/storage',
-            'url' => env('AWS_URL'),
+            'url' => (isset($_SERVER['HTTP_HOST']) ? (isset($_SERVER['HTTPS']) ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] : 'http://localhost').'/storage',
+//            'url' => env('AWS_URL'),
             'visibility' => 'public',
             'throw' => true,
         ],

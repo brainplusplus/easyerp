@@ -31,6 +31,8 @@ return new class extends Migration
             $table->string('action')->nullable();
             $table->jsonArray($driver, 'data');
             $table->text('comment')->nullable();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestamps();
         });
     }

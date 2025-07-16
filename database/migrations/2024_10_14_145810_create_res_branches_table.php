@@ -22,9 +22,10 @@ return new class extends Migration
         $schema->create('res_branches', function (Blueprint $table) use ($driver) {
             $table->uuid('id')->primary();
             $table->company_row($driver);
-            $table->string('code',20)->unique();
+            $table->string('code',20)->nullable();
             $table->string('name',100);
             $table->addressAndAdministrativeDivision($driver);
+            $table->boolean('is_using_seq_number')->default(false);
             $table->jsonArray($driver, "add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });

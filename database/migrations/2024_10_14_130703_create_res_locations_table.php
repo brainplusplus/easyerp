@@ -29,6 +29,8 @@ return new class extends Migration
 //                ->default('contact');
             $table->string('type', 50)->nullable();
             $table->lat_lon();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

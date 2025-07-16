@@ -33,6 +33,8 @@ return new class extends Migration
             $table->string('type',50)->nullable(); //email,
             $table->document_type_row($driver,"", false);
             $table->text('data')->nullable();
+            $table->boolean('is_using_seq_number')->default(false);
+            $table->jsonArray($driver,"add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });
     }

@@ -32,6 +32,7 @@ return new class extends Migration
             $table->string('logo',255)->nullable();
             $table->string('website',255)->nullable();
             $table->addressAndAdministrativeDivision($driver);
+            $table->boolean('is_using_seq_number')->default(false);
             $table->jsonArray($driver, "add_fields");
             $table->userByAndTimestampsAndSoftDelete();
         });

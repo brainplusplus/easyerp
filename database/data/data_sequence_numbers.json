@@ -50,7 +50,7 @@
                 "numbering_default": "00125001",
                 "prefix": "{{object.item_type_row.code}}{{object.item_alternative_row.code}}",
                 "suffix": "",
-                "sequence_length": 3,
+                "sequence_length": 4,
                 "sequence_key": "{{object.item_type_row.code}}{{object.item_alternative_row.code}}",
                 "is_default": true,
                 "sequences": [

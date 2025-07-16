@@ -47,13 +47,17 @@ class FileUpload extends \Filament\Forms\Components\FileUpload
 
     public function previewViewHtml() {
         $allRenderedView = "";
+        $disk = env('FILAMENT_FILESYSTEM_DISK', 's3');
         if(!$this->prevUsingNative) {
             if($this->getState()) {
                 foreach ($this->getState() as $file) {
                     if (!$file instanceof TemporaryUploadedFile) {
 //                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->url($file);
-                        $url = Storage::disk(env('FILAMENT_FILESYSTEM_DISK', 's3'))->temporaryUrl($file, now()->addMinutes(30));
-
+                        if($disk == 's3') {
+                            $url = Storage::disk($disk)->temporaryUrl($file, now()->addMinutes(30));
+                        }else{
+                            $url = Storage::disk($disk)->url($file);
+                        }
                     } else {
                         $prefixPath = 'livewire-tmp/';
 //                    $url = $file->temporaryUrl();
