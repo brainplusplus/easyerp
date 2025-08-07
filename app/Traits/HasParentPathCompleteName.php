@@ -6,15 +6,27 @@ use Illuminate\Support\Str;
 
 trait HasParentPathCompleteName
 {
+
+    protected function getNameForCompleteName(){
+        return $this->name;
+    }
+    protected function isUsingParentJson(){
+        return true;
+    }
+    protected function isUsingParentCompleteName(){
+        return true;
+    }
     public static function bootHasParentPathCompleteName()
     {
         static::saving(function ($model) {
             $parentModel = $model->getParentModel();
 
             // Set parent
-            $model->parent = $parentModel
-                ? $parentModel->toArrayJson()
-                : [];
+            if($model->isUsingParentJson()) {
+                $model->parent = $parentModel
+                    ? $parentModel->toArrayJson()
+                    : [];
+            }
             if(empty($model->id) || !Str::isUuid($model->id)) {
                 $model->id = (string)Str::uuid7();
             }
@@ -22,10 +34,12 @@ trait HasParentPathCompleteName
             $model->parent_path = $parentModel
                 ? $parentModel->parent_path . '/' . $model->id
                 : $model->id;
-            // Set complete_name
-            $model->complete_name = $parentModel
-                ? $parentModel->complete_name . ' / ' . $model->name
-                : $model->name;
+            if($model->isUsingParentCompleteName()) {
+                // Set complete_name
+                $model->complete_name = $parentModel
+                    ? $parentModel->complete_name . ' / ' . $model->getNameForCompleteName()
+                    : $model->name;
+            }
         });
     }
 

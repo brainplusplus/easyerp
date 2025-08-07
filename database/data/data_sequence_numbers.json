@@ -64,5 +64,38 @@
         ],
         "is_default": true,
         "is_active": true
+    },
+    {
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b4",
+        "code": "INV_STOCKPICK",
+        "name": "Inventory Stock Picking",
+        "table_name": "inv_item_stock_pickings",
+        "field_name": "code",
+        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
+        "module_row": {
+            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
+            "code": "INV",
+            "name": "Inventory"
+        },
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "00125001",
+                "prefix": "WH/{{get_json_array_value(\"{\\\"receive\\\":\\\"IN\\\",\\\"binning\\\":\\\"BIN\\\",\\\"issuing\\\":\\\"OUT\\\",\\\"warehouse_transfer\\\":\\\"WT\\\",\\\"warehouse_transfer_in\\\":\\\"WTI\\\",\\\"warehouse_request\\\":\\\"WR\\\"}\", object.sub_type)}}/",
+                "suffix": "",
+                "sequence_length": 4,
+                "sequence_key": "WH/{{get_json_array_value(\"{\\\"receive\\\":\\\"IN\\\",\\\"binning\\\":\\\"BIN\\\",\\\"issuing\\\":\\\"OUT\\\",\\\"warehouse_transfer\\\":\\\"WT\\\",\\\"warehouse_transfer_in\\\":\\\"WTI\\\",\\\"warehouse_request\\\":\\\"WR\\\"}\", object.sub_type)}}/",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "WH/{{get_json_array_value(\"{\\\"receive\\\":\\\"IN\\\",\\\"binning\\\":\\\"BIN\\\",\\\"issuing\\\":\\\"OUT\\\",\\\"warehouse_transfer\\\":\\\"WT\\\",\\\"warehouse_transfer_in\\\":\\\"WTI\\\",\\\"warehouse_request\\\":\\\"WR\\\"}\", object.sub_type)}}/",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
     }
 ]

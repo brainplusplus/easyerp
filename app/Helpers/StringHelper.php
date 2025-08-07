@@ -74,6 +74,11 @@ class StringHelper
             $filtered = array_values(array_filter($add_fields, fn($field) => ($field['key'] ?? null) === $key));
             return $filtered[0][$property] ?? null;
         });
+        $function = new \Twig\TwigFunction('get_json_array_value', function ($json_array_string, $key) {
+            if(!$json_array_string) return null;
+            $json_array = json_decode($json_array_string, true);
+            return $json_array[$key] ?? null;
+        });
         $twig->addFunction($function);
 
         return $twig->render('index', $data);

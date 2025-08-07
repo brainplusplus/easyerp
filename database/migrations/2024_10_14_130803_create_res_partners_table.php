@@ -30,6 +30,9 @@ return new class extends Migration
             $table->boolean('is_company')->default(true);
             $table->boolean('is_vendor')->default(false);
             $table->boolean('is_supplier')->default(false);
+            $table->boolean('is_courier')->default(false);
+            $table->boolean('is_user')->default(false);
+            $table->boolean('is_employee')->default(false);
             $table->industry_row($driver);
             $table->emailAndPhone();
             $table->string('website', 255)->nullable();

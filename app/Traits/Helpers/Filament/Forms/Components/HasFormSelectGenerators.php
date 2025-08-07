@@ -3,8 +3,8 @@
 namespace App\Traits\Helpers\Filament\Forms\Components;
 
 use App\Helpers\SqlHelper;
-use Filament\Forms\Components\Hidden;
-use Filament\Forms\Components\Select;
+use App\Filament\Forms\Components\Hidden;
+use App\Filament\Forms\Components\Select;
 use Filament\Tables\Columns\TextColumn;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
@@ -21,7 +21,8 @@ trait HasFormSelectGenerators
         \Closure $callbackAfterStateHydrated = null,
         $driver = "",
         $pkField = "id", $limit = 20,
-        $jsonType = 'minimal'
+        $jsonType = 'minimal',
+        \Closure $callbackSelect = null,
     )
     {
         $type = "single";
@@ -36,7 +37,8 @@ trait HasFormSelectGenerators
             $driver,
             $pkField, $limit,
             $type,
-            $jsonType
+            $jsonType,
+            $callbackSelect
         );
 
     }
@@ -51,7 +53,8 @@ trait HasFormSelectGenerators
         \Closure $callbackAfterStateHydrated = null,
         $driver = "",
         $pkField = "id", $limit = 20,
-        $jsonType = 'minimal'
+        $jsonType = 'minimal',
+        \Closure $callbackSelect = null,
     )
     {
         $type = "row";
@@ -66,7 +69,8 @@ trait HasFormSelectGenerators
             $driver,
             $pkField, $limit,
             $type,
-            $jsonType
+            $jsonType,
+            $callbackSelect,
         );
 
     }
@@ -81,7 +85,8 @@ trait HasFormSelectGenerators
         \Closure $callbackAfterStateHydrated = null,
         $driver = "",
         $pkField = "id", $limit = 20,
-         $jsonType = 'minimal'
+         $jsonType = 'minimal',
+        \Closure $callbackSelect = null,
     )
     {
         $type = "rows";
@@ -96,7 +101,8 @@ trait HasFormSelectGenerators
             $driver,
             $pkField, $limit,
             $type,
-            $jsonType
+            $jsonType,
+            $callbackSelect
         );
 
     }
@@ -111,7 +117,8 @@ trait HasFormSelectGenerators
         \Closure $callbackAfterStateHydrated = null,
         $driver = "",
         $pkField = "id", $limit = 20,
-        $jsonType = 'minimal'
+        $jsonType = 'minimal',
+        \Closure $callbackSelect = null,
     )
     {
         $type = "text";
@@ -126,7 +133,8 @@ trait HasFormSelectGenerators
             $driver,
             $pkField, $limit,
             $type,
-            $jsonType
+            $jsonType,
+            $callbackSelect,
         );
 
     }
@@ -147,7 +155,8 @@ trait HasFormSelectGenerators
         $driver = "",
         $pkField = "id", $limit = 20,
         $type = "row",
-        $jsonType = 'minimal'
+        $jsonType = 'minimal',
+        \Closure $callbackSelect = null,
     )
     {
         if ($type == "single") {
@@ -468,6 +477,32 @@ trait HasFormSelectGenerators
                     $callbackAfterStateUpdated(...$args);
                 }
             });
+        if($callbackSelect != null){
+            $availableParams = [
+                'select' => $selectField,
+                'type' => $type,
+                'like' => $like,
+                'selectRaw' => $selectRaw,
+                'defaultValue' => $defaultValue,
+                'limit' => $limit,
+                'pkField' => $pkField,
+                'field' => $field,
+                'field_id' => $field_id,
+                'field_data' => $field_data,
+                'label' => $label,
+                'model' => $model,
+                'model_label' => $model_label,
+                'model_label_formula' => $model_label_formula,
+            ];
+            $reflection = new \ReflectionFunction($callbackSelect);
+            $args = [];
+
+            foreach ($reflection->getParameters() as $param) {
+                $name = $param->getName();
+                $args[] = $availableParams[$name] ?? null;
+            }
+            $callbackSelect(...$args);
+        }
         if ($type == "rows") {
             $selectField = $selectField->multiple();
         }

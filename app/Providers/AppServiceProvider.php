@@ -21,6 +21,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Fluent;
 use Illuminate\Support\ServiceProvider;
+use Modules\Inventory\Providers\InventoryServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -49,7 +50,6 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Macro::boot();
-
         //https://codecourse.com/articles/caching-authenticated-users-in-laravel
         Auth::provider('cachedEloquent', function (Application $app, array $config) {
             return new CachedEloquentUserProvider(
@@ -105,5 +105,7 @@ class AppServiceProvider extends ServiceProvider
                         </script>'
             ),
         );
+        InventoryServiceProvider::bootObservers();
+
     }
 }

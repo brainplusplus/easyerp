@@ -433,18 +433,24 @@ class Blueprint extends BaseBlueprint
         $this->column_id($column_id, $prefix);
     }
 
-    public function parent_row($driver, $has_complete_name = false)
+    public function parent_row($driver, $has_complete_name = false, $has_parent_json = true, $has_parent_type_path = false, $parent_type_path_field_name = 'parent_type_path')
     {
         $this->uuid('parent_id')->nullable()->index();
-        $this->jsonObject($driver, 'parent_row');
+        if($has_parent_json) {
+            $this->jsonObject($driver, 'parent_row');
+        }
         $this->text('parent_path')->nullable();
+        if($has_parent_type_path){
+            $this->text($parent_type_path_field_name)->nullable();}
         if ($has_complete_name) {
             $this->text('complete_name')->nullable();
         }
-        $this->insertToIrTriggerJsonColumns(
-            $this->getTable(), 'id',
-            'parent_id', 'parent_row', 'object'
-        );
+        if($has_parent_json) {
+            $this->insertToIrTriggerJsonColumns(
+                $this->getTable(), 'id',
+                'parent_id', 'parent_row', 'object'
+            );
+        }
     }
 
     public function imagePhoto($name = 'photo')
@@ -538,6 +544,36 @@ class Blueprint extends BaseBlueprint
         $column_id = "partner_category_id";
         $column_json = "partner_category_row";
         $table_source = "res_partner_categories";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function vendor_id($prefix = "")
+    {
+        $column_id = "vendor_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function vendor_row($driver, $prefix = "")
+    {
+        $column_id = "vendor_id";
+        $column_json = "vendor_row";
+        $table_source = "res_partners";
+
+        $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function customer_id($prefix = "")
+    {
+        $column_id = "customer_id";
+        $this->column_id($column_id, $prefix);
+    }
+
+    public function customer_row($driver, $prefix = "")
+    {
+        $column_id = "customer_id";
+        $column_json = "customer_row";
+        $table_source = "res_partners";
 
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
     }
