@@ -106,6 +106,22 @@ class Blueprint extends BaseBlueprint
         }
     }
 
+    public function triggerJsonObject($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true, $json_type = 'minimal')
+    {
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
+        }
+        $column_id = $prefix . $column_id;
+        $column_json = $prefix . $column_json;
+//        if($is_insert_trigger)
+        {
+            $this->insertToIrTriggerJsonColumns(
+                $table_source, 'id',
+                $column_id, $column_json, 'object', $is_insert_trigger, $json_type
+            );
+        }
+    }
+
     public function jsonArrayWithTrigger($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true)
     {
         if (!empty($prefix)) {
@@ -116,6 +132,23 @@ class Blueprint extends BaseBlueprint
 
         $this->jsonArray($driver, $column_id);
         $this->jsonArray($driver, $column_json);
+//        if($is_insert_trigger)
+        {
+            $this->insertToIrTriggerJsonColumns(
+                $table_source, 'id',
+                $column_id, $column_json, 'array', $is_insert_trigger
+            );
+        }
+    }
+
+    public function triggerJsonArray($driver, $table_source, $column_id, $column_json, $prefix = "", $is_insert_trigger = true)
+    {
+        if (!empty($prefix)) {
+            $prefix = $prefix . "_";
+        }
+        $column_id = $prefix . $column_id;
+        $column_json = $prefix . $column_json;
+
 //        if($is_insert_trigger)
         {
             $this->insertToIrTriggerJsonColumns(
@@ -276,6 +309,15 @@ class Blueprint extends BaseBlueprint
         $table_source = "res_companies";
 
         $this->jsonObjectWithTrigger($driver, $table_source, $column_id, $column_json, $prefix);
+    }
+
+    public function company_trigger($driver, $prefix = "")
+    {
+        $column_id = "company_id";
+        $column_json = "company_row";
+        $table_source = "res_companies";
+
+        $this->triggerJsonObject($driver, $table_source, $column_id, $column_json, $prefix);
     }
 
     public function company_ids($driver, $prefix = "")

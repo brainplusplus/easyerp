@@ -23,7 +23,7 @@ return new class extends Migration
             $table->uuid('id')->primary();
             $table->string('table_name',100)->nullable();
             $table->string('field_name')->nullable();
-            $table->string('code',20)->unique();
+            $table->string('code',100)->unique();
             $table->string('name',100);
             $table->module_row($driver);
             $table->jsonArray($driver, 'group_rows');

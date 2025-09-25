@@ -26,7 +26,7 @@ return new class extends Migration
             $table->string('model')->nullable();
             $table->string('table_name')->nullable();
             $table->string('field_name')->nullable();
-            $table->string('code',20);
+            $table->string('code',100);
             $table->string('name',100);
             $table->module_row($driver);
             $table->jsonArray($driver, 'group_rows');

@@ -105,7 +105,6 @@ class AppServiceProvider extends ServiceProvider
                         </script>'
             ),
         );
-        InventoryServiceProvider::bootObservers();
 
     }
 }

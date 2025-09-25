@@ -33,7 +33,7 @@
         "is_active": true
     },
     {
-        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b3",
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b4",
         "code": "INVID",
         "name": "Inventory ID",
         "table_name": "inv_items",
@@ -66,7 +66,7 @@
         "is_active": true
     },
     {
-        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b4",
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b5",
         "code": "INV_STOCKPICK",
         "name": "Inventory Stock Picking",
         "table_name": "inv_item_stock_pickings",
@@ -89,6 +89,105 @@
                 "sequences": [
                     {
                         "key": "WH/{{get_json_array_value(\"{\\\"receive\\\":\\\"IN\\\",\\\"binning\\\":\\\"BIN\\\",\\\"issuing\\\":\\\"OUT\\\",\\\"warehouse_transfer\\\":\\\"WT\\\",\\\"warehouse_transfer_in\\\":\\\"WTI\\\",\\\"warehouse_request\\\":\\\"WR\\\"}\", object.sub_type)}}/",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
+    },
+    {
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b6",
+        "code": "INV_STOCK_ADJUSTMENT_ID",
+        "name": "Inventory Stock Adjusment ID",
+        "table_name": "inv_item_stock_adjustments",
+        "field_name": "code",
+        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
+        "module_row": {
+            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
+            "code": "INV",
+            "name": "Inventory"
+        },
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "ADJ/2025/00001",
+                "prefix": "ADJ/",
+                "suffix": "",
+                "sequence_length": 5,
+                "sequence_key": "ADJ/{{now.format('y')}}/",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "ADJ/{{now.format('y')}}/",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
+    },
+    {
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b7",
+        "code": "INV_STOCK_SCRAP_ID",
+        "name": "Inventory Stock Scrap ID",
+        "table_name": "inv_item_stock_scraps",
+        "field_name": "code",
+        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
+        "module_row": {
+            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
+            "code": "INV",
+            "name": "Inventory"
+        },
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "SCRAP/2025/00001",
+                "prefix": "SCRAP/{{now.format('y')}}/",
+                "suffix": "",
+                "sequence_length": 5,
+                "sequence_key": "SCRAP/{{now.format('y')}}/",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "SCRAP/{{now.format('y')}}/",
+                        "step_sequence": 1,
+                        "next_sequence": 1
+                    }
+                ]
+            }
+        ],
+        "is_default": true,
+        "is_active": true
+    },
+    {
+        "id": "4690281b-09bb-7f86-6a6a-b8f071aee7b8",
+        "code": "INV_STOCK_MOVE_HISTORY_ID",
+        "name": "Inventory Stock Move History ID",
+        "table_name": "inv_item_stock_move_histories",
+        "field_name": "code",
+        "module_id": "49384f29-6595-8bab-4ff1-689e71d23401",
+        "module_row": {
+            "id": "49384f29-6595-8bab-4ff1-689e71d23401",
+            "code": "INV",
+            "name": "Inventory"
+        },
+        "group_rows": [
+            {
+                "code": "default",
+                "numbering_default": "MH/2025/00001",
+                "prefix": "MH/{{now.format('y')}}/",
+                "suffix": "",
+                "sequence_length": 6,
+                "sequence_key": "MH/{{now.format('y')}}/",
+                "is_default": true,
+                "sequences": [
+                    {
+                        "key": "MH/{{now.format('y')}}/",
                         "step_sequence": 1,
                         "next_sequence": 1
                     }
