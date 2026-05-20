@@ -1,0 +1,92 @@
+[
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Application Received",
+            "id": "Aplikasi Diterima"
+        },
+        "subject": {
+            "en": "Application Received – {{ object.application.job_opening_row.title }}",
+            "id": "Aplikasi Diterima – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>Thank you for applying to {{ object.company.name }}. We have received your application for the position of {{ object.application.job_opening_row.title }}. Our team will review your qualifications and get back to you soon. We appreciate your interest in joining our team!</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Terima kasih telah melamar di {{ object.company.name }}. Kami telah menerima aplikasi Anda untuk posisi {{ object.application.job_opening_row.title }}. Tim kami akan meninjau kualifikasi Anda dan segera menghubungi Anda. Kami menghargai minat Anda untuk bergabung dengan tim kami!</p><p>Salam hormat,<br>Tim Rekrutmen {{ object.company.name }}</p></body></html>"
+        }
+    },
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Application Under Review",
+            "id": "Aplikasi Anda Sedang Ditinjau"
+        },
+        "subject": {
+            "en": "Your Application is Being Reviewed – {{ object.application.job_opening_row.title }}",
+            "id": "Aplikasi Anda Sedang Ditinjau – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>We are pleased to inform you that your application for the position of {{ object.application.job_opening_row.title }} at {{ object.company.name }} is currently under review. Our team will carefully consider your qualifications and experience.</p><p>We will contact you with further updates regarding your application status. Thank you for your patience.</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Kami dengan senang hati menginformasikan bahwa aplikasi Anda untuk posisi {{ object.application.job_opening_row.title }} di {{ object.company.name }} sedang dalam proses peninjauan. Tim kami akan mempertimbangkan kualifikasi dan pengalaman Anda dengan seksama.</p><p>Kami akan menghubungi Anda dengan pembaruan lebih lanjut mengenai status aplikasi Anda. Terima kasih atas kesabaran Anda.</p><p>Salam hormat,<br>Tim Rekrutmen {{ object.company.name }}</p></body></html>"
+        }
+    },
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Interview Invitation",
+            "id": "Undangan Wawancara"
+        },
+        "subject": {
+            "en": "Invitation for Interview – {{ object.application.job_opening_row.title }}",
+            "id": "Undangan Wawancara – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>We are excited to invite you for an interview for the position of {{ object.application.job_opening_row.title }} at {{ object.company.name }}. The interview details are as follows:</p><ul><li><strong>Date:</strong> [Interview Date]</li><li><strong>Time:</strong> [Interview Time]</li><li><strong>Location:</strong> [Interview Location]</li></ul><p>We look forward to meeting you and discussing your qualifications in detail.</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Kami sangat senang mengundang Anda untuk wawancara untuk posisi {{ object.application.job_opening_row.title }} di {{ object.company.name }}. Berikut adalah detail wawancara:</p><ul><li><strong>Tanggal:</strong> [Interview Date]</li><li><strong>Waktu:</strong> [Interview Time]</li><li><strong>Lokasi:</strong> [Interview Location]</li></ul><p>Kami berharap dapat bertemu dengan Anda dan membahas kualifikasi Anda secara lebih mendalam.</p><p>Salam hormat,<br>Tim Rekrutmen {{ object.company.name }}</p></body></html>"
+        }
+    },
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Rejection Notice",
+            "id": "Status Aplikasi Anda"
+        },
+        "subject": {
+            "en": "Your Application Status – {{ object.application.job_opening_row.title }}",
+            "id": "Status Aplikasi Anda – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>Thank you for your interest in the {{ object.application.job_opening_row.title }} position at {{ object.company.name }}. After careful consideration, we regret to inform you that we will not be proceeding with your application at this time.</p><p>We appreciate the time and effort you invested in applying and encourage you to apply for future openings that align with your experience.</p><p>We wish you the best of luck in your job search.</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Terima kasih atas minat Anda terhadap posisi {{ object.application.job_opening_row.title }} di {{ object.company.name }}. Setelah pertimbangan yang matang, kami menyesal menginformasikan bahwa kami tidak dapat melanjutkan aplikasi Anda saat ini.</p><p>Kami menghargai waktu dan usaha yang telah Anda investasikan dalam melamar dan mendorong Anda untuk melamar pada lowongan pekerjaan di masa depan yang sesuai dengan pengalaman Anda.</p><p>Semoga sukses dalam pencarian pekerjaan Anda.</p><p>Salam hormat,<br>{{ object.company.name }} Recruitment Team</p></body></html>"
+        }
+    },
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Offer Letter",
+            "id": "Tawaran Pekerjaan"
+        },
+        "subject": {
+            "en": "Job Offer – {{ object.application.job_opening_row.title }}",
+            "id": "Tawaran Pekerjaan – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>We are thrilled to extend an offer for the {{ object.application.job_opening_row.title }} position at {{ object.company.name }}. We were impressed with your skills and experience and are confident that you will be a valuable addition to our team.</p><p>Details of the offer are as follows:</p><ul><li><strong>Start Date:</strong> [Start Date]</li><li><strong>Salary:</strong> [Salary]</li><li><strong>Benefits:</strong> [List of Benefits]</li></ul><p>Please review the offer and let us know if you have any questions. We look forward to having you on board!</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Kami dengan senang hati memberikan tawaran untuk posisi {{ object.application.job_opening_row.title }} di {{ object.company.name }}. Kami terkesan dengan keterampilan dan pengalaman Anda dan yakin bahwa Anda akan menjadi tambahan yang berharga bagi tim kami.</p><p>Detail tawaran adalah sebagai berikut:</p><ul><li><strong>Tanggal Mulai:</strong> [Start Date]</li><li><strong>Gaji:</strong> [Salary]</li><li><strong>Manfaat:</strong> [List of Benefits]</li></ul><p>Silakan tinjau tawaran ini dan beri tahu kami jika ada pertanyaan. Kami sangat menantikan untuk memiliki Anda di tim kami!</p><p>Salam hormat,<br>{{ object.company.name }} Recruitment Team</p></body></html>"
+        }
+    },
+    {
+        "module_name": "Recruitment",
+        "name": {
+            "en": "Offer Accepted",
+            "id": "Konfirmasi Penerimaan Tawaran"
+        },
+        "subject": {
+            "en": "Offer Acceptance Confirmation – {{ object.application.job_opening_row.title }}",
+            "id": "Konfirmasi Penerimaan Tawaran – {{ object.application.job_opening_row.title }}"
+        },
+        "content": {
+            "en": "<html><body><h2>Dear {{ object.application.name }},</h2><p>We are excited to confirm that you have accepted the offer for the {{ object.application.job_opening_row.title }} position at {{ object.company.name }}. We are looking forward to welcoming you to our team!</p><p>Further instructions regarding your onboarding process will be sent to you shortly.</p><p>Best regards,<br>{{ object.company.name }} Recruitment Team</p></body></html>",
+            "id": "<html><body><h2>Yth. {{ object.application.name }},</h2><p>Kami dengan senang hati mengonfirmasi bahwa Anda telah menerima tawaran untuk posisi {{ object.application.job_opening_row.title }} di {{ object.company.name }}. Kami sangat menantikan untuk menyambut Anda di tim kami!</p><p>Instruksi lebih lanjut mengenai proses onboarding Anda akan segera dikirimkan.</p><p>Salam hormat,<br>{{ object.company.name }} Recruitment Team</p></body></html>"
+        }
+    }
+]

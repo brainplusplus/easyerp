@@ -1,0 +1,34 @@
+[
+    {
+        "code": "Permanent",
+        "name": "Permanent"
+    },
+    {
+        "code": "Temporary",
+        "name": "Temporary"
+    },
+    {
+        "code": "Seasonal",
+        "name": "Seasonal"
+    },
+    {
+        "code": "Interim",
+        "name": "Interim"
+    },
+    {
+        "code": "Full-Time",
+        "name": "Full-Time"
+    },
+    {
+        "code": "Part-Time",
+        "name": "Part-Time"
+    },
+    {
+        "code": "PKWTT",
+        "name": "PKWTT"
+    },
+    {
+        "code": "PKWT",
+        "name": "PKWT"
+    }
+]

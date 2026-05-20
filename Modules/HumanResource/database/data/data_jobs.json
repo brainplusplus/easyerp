@@ -1,0 +1,678 @@
+[
+    {
+        "department": "BSDV",
+        "name": "Business & Research Development Departement Head"
+    },
+    {
+        "department": "ENGD",
+        "name": "Engineering Departement Head"
+    },
+    {
+        "department": "FATD",
+        "name": "FAT Departement Head"
+    },
+    {
+        "department": "HRGA",
+        "name": "HRGA Departement Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operation Expert Coordinator"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant Departement Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Departement Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "SCM Departement Head"
+    },
+    {
+        "department": "SMGT",
+        "name": "Area Manager"
+    },
+    {
+        "department": "TCDD",
+        "name": "TCD Departement Head"
+    },
+    {
+        "department": "CSRD",
+        "name": "Area Manager"
+    },
+    {
+        "department": "MGMT",
+        "name": "GENERAL MANAGER"
+    },
+    {
+        "department": "BSDV",
+        "name": "Strategic Management Section Head"
+    },
+    {
+        "department": "ENGD",
+        "name": "Engineering Data Analyst & Evaluator Section Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Finance & Accounting Section Head"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Section Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operation Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE System & Training Section Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "Purchasing & Inventory Section Head"
+    },
+    {
+        "department": "SMGT",
+        "name": "Project Manager"
+    },
+    {
+        "department": "TCDD",
+        "name": "Trainer Section Head"
+    },
+    {
+        "department": "CSRD",
+        "name": "CSR Departement Head"
+    },
+    {
+        "department": "MGMT",
+        "name": "VICE GENERAL MANAGER"
+    },
+    {
+        "department": "BSDV",
+        "name": "IT & Software Development Expert"
+    },
+    {
+        "department": "ENGD",
+        "name": "Engineering Officer"
+    },
+    {
+        "department": "FATD",
+        "name": "Tax Section Head"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Section Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Production Departement Head"
+    },
+    {
+        "department": "PLTD",
+        "name": "Tyre Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Operation & Enviro Section Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "Warehouse & Fuel Oil Section Head"
+    },
+    {
+        "department": "SMGT",
+        "name": "Site Manager"
+    },
+    {
+        "department": "TCDD",
+        "name": "Instruktur"
+    },
+    {
+        "department": "CSRD",
+        "name": "CSR Assistant"
+    },
+    {
+        "department": "BSDV",
+        "name": "System & Innovation Sect Head"
+    },
+    {
+        "department": "ENGD",
+        "name": "Area Engineering"
+    },
+    {
+        "department": "FATD",
+        "name": "Finance Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Recruitment Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "Production Section Head"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant DMBD & Baclog Officer"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Officer"
+    },
+    {
+        "department": "SCMD",
+        "name": "SubContractor Officer"
+    },
+    {
+        "department": "TCDD",
+        "name": "TCD Officer"
+    },
+    {
+        "department": "BSDV",
+        "name": "Training & People Development Expert"
+    },
+    {
+        "department": "ENGD",
+        "name": "Engineering  Dept Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Accounting Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Payroll Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "Pit Service Section Head"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant Forecast  All Site Officer"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Departement Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "Inventory & Purchasing Backlog Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "Mine Plan Engineering\n Section Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Cost Evaluator Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Service Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "OCR Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant  Departement Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE System & Training Section Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "Purchasing Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "Mine Survey Section Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Account Receivable and Payable Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Maintenance Facility Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "OB Group Leader"
+    },
+    {
+        "department": "PLTD",
+        "name": "Wheel Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Operation & Enviro Section Head"
+    },
+    {
+        "department": "SCMD",
+        "name": "Warehouse & Fuel oil Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "CCR Section Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Tax Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA General & Transport Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "Coal Group Leader"
+    },
+    {
+        "department": "PLTD",
+        "name": "Track Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "Dokter Site"
+    },
+    {
+        "department": "SCMD",
+        "name": "SCM Departement Head"
+    },
+    {
+        "department": "ENGD",
+        "name": "Drill and Blast Engineering Sect. Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Site Finance Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Dormitory & Catering Officer"
+    },
+    {
+        "department": "OPRD",
+        "name": "Pit Service Group Leader"
+    },
+    {
+        "department": "PLTD",
+        "name": "Tyre  Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE  System Group Leader"
+    },
+    {
+        "department": "SCMD",
+        "name": "Warehouse & Inventory Section Head"
+    },
+    {
+        "department": "ENGD",
+        "name": "Drill and Blast Execution Sect. Head"
+    },
+    {
+        "department": "FATD",
+        "name": "Finance Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "HRGA  Departement Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator A2B"
+    },
+    {
+        "department": "PLTD",
+        "name": "SSE Section Head"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Training Group Leader"
+    },
+    {
+        "department": "SCMD",
+        "name": "Purchasing & Fuel Oil  Section Head"
+    },
+    {
+        "department": "ENGD",
+        "name": " Mine Plan Engineering Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "HRD Section Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator DT"
+    },
+    {
+        "department": "PLTD",
+        "name": "Wheel Planner"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Operation Group Leader"
+    },
+    {
+        "department": "SCMD",
+        "name": "Sub Contractor Group Leader"
+    },
+    {
+        "department": "ENGD",
+        "name": "Survey Data Processing Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Section Head"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator NPE"
+    },
+    {
+        "department": "PLTD",
+        "name": "Wheel Group Leader"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Enviro Group Leader"
+    },
+    {
+        "department": "SCMD",
+        "name": "Warehouse & Inventory Group Leader"
+    },
+    {
+        "department": "ENGD",
+        "name": "Survey Assistant Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "HRD Group Leader"
+    },
+    {
+        "department": "OPRD",
+        "name": "Dump Man"
+    },
+    {
+        "department": "PLTD",
+        "name": "Track Planner"
+    },
+    {
+        "department": "SHED",
+        "name": "Paramedis"
+    },
+    {
+        "department": "SCMD",
+        "name": "Purchasing Group Leader"
+    },
+    {
+        "department": "ENGD",
+        "name": "CCR Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Group Leader Facility Maintenance"
+    },
+    {
+        "department": "OPRD",
+        "name": " Dewatering Crew"
+    },
+    {
+        "department": "PLTD",
+        "name": "Track Group Leader"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE  Officer"
+    },
+    {
+        "department": "SCMD",
+        "name": "Fuel Oil Group Leader"
+    },
+    {
+        "department": "ENGD",
+        "name": "Drill and Blast Engineering Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Group Leader General & Transport"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operation Section Head"
+    },
+    {
+        "department": "PLTD",
+        "name": "Tyre Group Leader"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Patrol"
+    },
+    {
+        "department": "SCMD",
+        "name": "Warehouse & Inventory Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "Blaster Group Leader"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Group Leader Dormitory & Catering"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operation Group Leader"
+    },
+    {
+        "department": "PLTD",
+        "name": "SSE Group Leader"
+    },
+    {
+        "department": "SHED",
+        "name": "SHE Officer"
+    },
+    {
+        "department": "SCMD",
+        "name": "Purchasing Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "CCR Office Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "Carpenter"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator Support"
+    },
+    {
+        "department": "PLTD",
+        "name": "Transport Group Leader"
+    },
+    {
+        "department": "SCMD",
+        "name": "Fuel Oil Officer"
+    },
+    {
+        "department": "ENGD",
+        "name": "CCR  Lapangan Officer  "
+    },
+    {
+        "department": "HRGA",
+        "name": "Teknisi MEP & Instel"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator DT"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik Wheel"
+    },
+    {
+        "department": "SCMD",
+        "name": "Operator FT"
+    },
+    {
+        "department": "ENGD",
+        "name": "Survey Helper"
+    },
+    {
+        "department": "HRGA",
+        "name": "Teknisi IT & Radio"
+    },
+    {
+        "department": "OPRD",
+        "name": "Operator A2B"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik Track"
+    },
+    {
+        "department": "SCMD",
+        "name": "Fuelman  & Oilman"
+    },
+    {
+        "department": "ENGD",
+        "name": "Blaster Helper"
+    },
+    {
+        "department": "HRGA",
+        "name": "Chef"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik Tyre"
+    },
+    {
+        "department": "SCMD",
+        "name": "SCM Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Recruitment Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik SSE"
+    },
+    {
+        "department": "HRGA",
+        "name": "HR Service Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik Transport"
+    },
+    {
+        "department": "HRGA",
+        "name": "Civil Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Welder SSE"
+    },
+    {
+        "department": "HRGA",
+        "name": "Transport Operasional Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Welder Transport"
+    },
+    {
+        "department": "HRGA",
+        "name": "General Admin Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Wheel Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "Dormitory Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Track Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "Catering Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Tyre Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "GA Helper"
+    },
+    {
+        "department": "PLTD",
+        "name": "SSE Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "Driver Sarana Site"
+    },
+    {
+        "department": "PLTD",
+        "name": "Transport Officer"
+    },
+    {
+        "department": "HRGA",
+        "name": "Food Handler"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik junior"
+    },
+    {
+        "department": "HRGA",
+        "name": "Kantin Helper"
+    },
+    {
+        "department": "PLTD",
+        "name": "Plant Section Head"
+    },
+    {
+        "department": "HRGA",
+        "name": "HRGA Officer"
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik"
+    },
+    {
+        "department": "HRGA",
+        "name": "Driver Sarana"
+    },
+    {
+        "department": "PLTD",
+        "name": "Planner  "
+    },
+    {
+        "department": "PLTD",
+        "name": "Mekanik Junior"
+    }
+]

@@ -1,0 +1,24 @@
+<?php
+
+namespace Modules\Inventory\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+/**
+ * @property string $id
+ */
+class InvItemType extends Model
+{
+    /**
+     * @var array
+     */
+    protected $fillable = [
+        'id'
+    ];
+
+    
+
+    
+
+    
+}

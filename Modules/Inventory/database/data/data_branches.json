@@ -1,0 +1,30 @@
+[
+    {
+        "code": "PJHO",
+        "name": "Prima Jaya Head Office"
+    },
+    {
+        "code": "TCM",
+        "name": "Prima Jaya site TCM"
+    },
+    {
+        "code": "TIS",
+        "name": "Prima Jaya site TIS"
+    },
+    {
+        "code": "SMD",
+        "name": "Prima Jaya Support Office Samarinda"
+    },
+    {
+        "code": "KPCS",
+        "name": "Prima Jaya site KPCS"
+    },
+    {
+        "code": "KIDE",
+        "name": "Prima Jaya site KIDE"
+    },
+    {
+        "code": "BAYA",
+        "name": "Prima Jaya site BAYA"
+    }
+]

@@ -1,0 +1,16 @@
+{
+    "name": "Purchasing",
+    "alias": "purchasing",
+    "description": "Purchasing",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Purchasing\\Providers\\PurchasingServiceProvider"
+    ],
+    "color": "#3a8034",
+    "icon": "heroicon-c-adjustments-vertical",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

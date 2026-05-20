@@ -1,0 +1,37 @@
+[
+    {
+        "code": "WH-PJHO",
+        "name": "Warehouse Prima Jaya Head Office",
+        "address": "Jl. Tumapel No.10a-12, Keputran, Kec. Tegalsari, Surabaya, Jawa Timur 60265"
+    },
+    {
+        "code": "WH-TCM",
+        "name": "Warehouse Prima Jaya site TCM",
+        "address": "Hauling Road TCM KM. 41+500, Simpang Gorengan Blok 11, Camp Adong, Kec. Muara Lawa, Kab. Kutai Barat, Prov. Kaltim"
+    },
+    {
+        "code": "WH-TIS",
+        "name": "Warehouse Prima Jaya site TIS",
+        "address": "Camp Adong, Kecamatan Muara Lawa, Kabupaten Kutai Barat, Kalimantan Timur 75775"
+    },
+    {
+        "code": "WH-SMD",
+        "name": "Warehouse Prima Jaya Support Office Samarinda",
+        "address": ""
+    },
+    {
+        "code": "WH-KPCS",
+        "name": "Warehouse Prima Jaya site KPCS",
+        "address": ""
+    },
+    {
+        "code": "WH-KIDE",
+        "name": "Warehouse Prima Jaya site KIDE",
+        "address": ""
+    },
+    {
+        "code": "WH-BAYA",
+        "name": "Warehouse Prima Jaya site BAYA",
+        "address": "Desa Buana Jaya, Kec Tenggarong Seberang, Kab Kutai Kartanegara, Kalimantan Timur, Kode Pos :75572"
+    }
+]

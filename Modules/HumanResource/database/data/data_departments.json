@@ -1,0 +1,14 @@
+[
+    { "name": "BSDV", "parent_id": null },
+    { "name": "ENGD", "parent_id": null },
+    { "name": "FATD", "parent_id": null },
+    { "name": "HRGA", "parent_id": null },
+    { "name": "OPRD", "parent_id": null },
+    { "name": "PLTD", "parent_id": null },
+    { "name": "SHED", "parent_id": null },
+    { "name": "SCMD", "parent_id": null },
+    { "name": "SMGT", "parent_id": null },
+    { "name": "TCDD", "parent_id": null },
+    { "name": "CSRD", "parent_id": null },
+    { "name": "MGMT", "parent_id": null }
+]

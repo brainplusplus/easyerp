@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Pria, Usia Maksimal 35 Tahun",
+        "description": "Pria, Usia Maksimal 35 Tahun",
+        "sequence": 1,
+        "is_required": true
+    },
+    {
+        "name": "IPK >= 2.75",
+        "description": "IPK >= 2.75",
+        "sequence": 2,
+        "is_required": true
+    },
+    {
+        "name": "Pengalaman di industri pertambangan minimal 2 tahun",
+        "description": "Pengalaman di industri pertambangan minimal 2 tahun",
+        "sequence": 3,
+        "is_required": true
+    },
+    {
+        "name": "Memahami bisnis proses pertambangan",
+        "description": "Memahami bisnis proses pertambangan",
+        "sequence": 4,
+        "is_required": false
+    },
+    {
+        "name": "Bersedia ditempatkan diseluruh area operational Perusahaan dengan system roster ( 3 bulan on site - 2 minggu cuti )",
+        "description": "Bersedia ditempatkan diseluruh area operational Perusahaan dengan system roster ( 3 bulan on site - 2 minggu cuti )",
+        "sequence": 5,
+        "is_required": false
+    },
+    {
+        "name": "Memiliki lisensi yang masih berlaku untuk mengendarai dozer",
+        "description": "Memiliki lisensi yang masih berlaku untuk mengendarai dozer",
+        "sequence": 6,
+        "is_required": false
+    },
+    {
+        "name": "Perusahaan dengan system roster ( 3 bulan on site - 2 minggu cuti )",
+        "description": "Perusahaan dengan system roster ( 3 bulan on site - 2 minggu cuti )",
+        "sequence": 7,
+        "is_required": false
+    }
+]

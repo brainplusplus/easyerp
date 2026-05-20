@@ -1,0 +1,27 @@
+[
+    {
+        "code": "CI",
+        "name": "Critical Item",
+        "description": "Critical Item"
+    },
+    {
+        "code": "CIT",
+        "name": "Critical Item Tyre",
+        "description": "Critical Item Tyre"
+    },
+    {
+        "code": "NSP",
+        "name": "Non Spare Part",
+        "description": "Non Spare Part"
+    },
+    {
+        "code": "PS",
+        "name": "Part Service",
+        "description": "Part Service"
+    },
+    {
+        "code": "TYRE",
+        "name": "Spare Part Tyre",
+        "description": "Spare Part Tyre"
+    }
+]

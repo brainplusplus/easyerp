@@ -1,0 +1,16 @@
+{
+    "name": "Recruitment",
+    "alias": "recruitment",
+    "description": "Recruitment",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Recruitment\\Providers\\RecruitmentServiceProvider"
+    ],
+    "color": "#d13434",
+    "icon": "heroicon-c-academic-cap",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

@@ -1,0 +1,12 @@
+[
+    { "code": "search-engine", "name": "Search engine" },
+    { "code": "lead-recall", "name": "Lead Recall" },
+    { "code": "newsletter", "name": "Newsletter" },
+    { "code": "facebook", "name": "Facebook" },
+    { "code": "twitter", "name": "Twitter" },
+    { "code": "linkedin", "name": "LinkedIn" },
+    { "code": "direct", "name": "Direct" },
+    { "code": "glassdoor", "name": "Glassdoor" },
+    { "code": "craigslist", "name": "Craigslist" },
+    { "code": "sale-promotion-1", "name": "Sale Promotion 1" }
+]

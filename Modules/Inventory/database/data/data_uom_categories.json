@@ -1,0 +1,26 @@
+[
+    {
+        "code": "unit",
+        "name": "Unit"
+    },
+    {
+        "code": "weight",
+        "name": "Weight"
+    },
+    {
+        "code": "working_time",
+        "name": "Working Time"
+    },
+    {
+        "code": "length_distance",
+        "name": "Length / Distance"
+    },
+    {
+        "code": "surface",
+        "name": "Surface"
+    },
+    {
+        "code": "volume",
+        "name": "Volume"
+    }
+]

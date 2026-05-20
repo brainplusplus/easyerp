@@ -1,0 +1,16 @@
+{
+    "name": "Profile",
+    "alias": "profile",
+    "description": "Profile",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Profile\\Providers\\ProfileServiceProvider"
+    ],
+    "color": "#a63d3d",
+    "icon": "heroicon-c-academic-cap",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

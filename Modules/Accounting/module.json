@@ -1,0 +1,16 @@
+{
+    "name": "Accounting",
+    "alias": "accounting",
+    "description": "Accounting",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Accounting\\Providers\\AccountingServiceProvider"
+    ],
+    "color": "#872222",
+    "icon": "heroicon-c-adjustments-horizontal",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

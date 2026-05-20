@@ -1,66 +1,157 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# EasyERP
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<div align="center">
 
-## About Laravel
+**Modular ERP System**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Built with Laravel 12 &middot; Filament 3 &middot; Tailwind CSS
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[![PHP](https://img.shields.io/badge/PHP-8.3+-777BB4?logo=php&logoColor=white)](https://php.net)
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
+[![Filament](https://img.shields.io/badge/Filament-3-F59E0B?logo=laravel&logoColor=white)](https://filamentphp.com)
+[![License](https://img.shields.io/badge/License-Proprietary-red)]()
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Overview
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+EasyERP is a modular Enterprise Resource Planning system designed for flexibility. Each business domain lives in its own module using [nwidart/laravel-modules](https://github.com/nwidart/laravel-modules), making it easy to enable, disable, or extend functionality as needed.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Module Status
 
-## Laravel Sponsors
+| Module | Description | Status |
+|--------|-------------|--------|
+| **HumanResource** | Employee management, attendance, payroll | ✅ Production-ready |
+| Accounting | Financial accounting & reporting | 🔧 In progress |
+| Email | Email integration & management | 🔧 In progress |
+| Inventory | Stock & warehouse management | 🔧 In progress |
+| Marketing | Campaigns & lead tracking | 🔧 In progress |
+| Profile | User profile & settings | 🔧 In progress |
+| Purchasing | Purchase orders & vendor management | 🔧 In progress |
+| Recruitment | Applicant tracking & hiring | 🔧 In progress |
+| Web | Public-facing website | 🔧 In progress |
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Roadmap
 
-### Premium Partners
+- [ ] **Record Rules** — Per-module access control & record-level permissions (not yet implemented)
+- [ ] Stabilize remaining modules to production quality
+- [ ] Comprehensive test coverage across all modules
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+> **Note:** Only **HumanResource** is considered complete. Other modules are functional but still under active development. Expect breaking changes.
 
-## Contributing
+## Tech Stack
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Layer | Technology |
+|-------|-----------|
+| Backend | PHP 8.3+, Laravel 12 |
+| Admin Panel | Filament 3 |
+| Frontend | Livewire, Alpine.js, Tailwind CSS |
+| Build | Vite |
+| Database | PostgreSQL 16+ (well-tested) |
+| Queue | Database driver |
+| Caching | Database / Redis |
 
-## Code of Conduct
+## Requirements
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- PHP >= 8.2 (with `ext-openssl`, `ext-zip`)
+- Node.js >= 18
+- Composer 2
+- PostgreSQL 16+ (recommended, well-tested)
 
-## Security Vulnerabilities
+## Getting Started
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Clone & Install
+
+```bash
+git clone https://github.com/brainplusplus/easyerp.git
+cd easyerp
+
+# PHP dependencies
+composer install
+
+# Node dependencies
+npm install
+```
+
+### Environment Setup
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Edit `.env` — configure your database credentials:
+
+```env
+DB_CONNECTION=pgsql
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_DATABASE=easyerp
+DB_USERNAME=postgres
+DB_PASSWORD=secret
+```
+
+### Migrate & Build
+
+```bash
+php artisan migrate
+npm run build
+```
+
+### Run
+
+```bash
+composer dev
+```
+
+This starts the dev server, queue worker, log tail, and Vite HMR concurrently.
+
+## Development
+
+```bash
+# Development server (all services)
+composer dev
+
+# Build production assets
+npm run build
+
+# Run tests
+composer test
+
+# Module management
+php artisan module:make ModuleName      # Create new module
+php artisan module:enable ModuleName    # Enable module
+php artisan module:disable ModuleName   # Disable module
+php artisan module:list                 # List all modules
+```
+
+## Project Structure
+
+```
+easyerp/
+├── app/                     # Core application (Models, Providers, etc.)
+├── config/                  # Laravel configuration
+├── database/                # Migrations, seeders, factories
+├── Modules/                 # Business domain modules
+│   ├── Accounting/
+│   │   ├── app/             # Module models, Filament resources, services
+│   │   ├── database/        # Module migrations & seeders
+│   │   ├── resources/       # Module views & assets
+│   │   └── routes/          # Module routes
+│   ├── HumanResource/
+│   ├── Inventory/
+│   ├── Purchasing/
+│   └── .../
+├── public/                  # Web root
+├── resources/               # Global views, CSS, JS
+├── routes/                  # Global route definitions
+└── tests/                   # Test suites
+```
+
+Each module follows the same internal structure and is self-contained with its own models, migrations, routes, and Filament resources.
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Proprietary. All rights reserved.

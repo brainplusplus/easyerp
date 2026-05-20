@@ -1,0 +1,140 @@
+[
+    {
+        "module_name": "Recruitment",
+        "code": "job_application",
+        "name": "Job Application",
+        "description": "Formulir lamaran kerja yang diajukan oleh pelamar."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "job_requisition",
+        "name": "Job Requisition",
+        "description": "Permintaan resmi untuk membuka posisi kerja baru."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "resume",
+        "name": "Resume",
+        "description": "Dokumen riwayat hidup pelamar kerja."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "interview_schedule",
+        "name": "Interview Schedule",
+        "description": "Jadwal pelaksanaan wawancara kerja."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "interview_evaluation",
+        "name": "Interview Evaluation",
+        "description": "Formulir penilaian hasil wawancara kandidat."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "candidate_assessment",
+        "name": "Candidate Assessment",
+        "description": "Hasil evaluasi kompetensi kandidat."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "offer_letter",
+        "name": "Offer Letter",
+        "description": "Surat penawaran kerja kepada kandidat terpilih."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "rejection_letter",
+        "name": "Rejection Letter",
+        "description": "Surat pemberitahuan penolakan lamaran."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "job_posting",
+        "name": "Job Posting",
+        "description": "Dokumen resmi lowongan pekerjaan yang diumumkan."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "candidate_profile",
+        "name": "Candidate Profile",
+        "description": "Data pribadi dan riwayat pelamar kerja."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "medical_check_up_result",
+        "name": "Medical Check-Up Result",
+        "description": "Hasil pemeriksaan kesehatan karyawan atau kandidat."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "occupational_health_report",
+        "name": "Occupational Health Report",
+        "description": "Laporan berkala terkait kondisi kesehatan kerja."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "fitness_for_work_certificate",
+        "name": "Fitness for Work Certificate",
+        "description": "Sertifikat yang menyatakan karyawan layak bekerja berdasarkan hasil MCU."
+    },
+    {
+        "module_name": "Recruitment",
+        "code": "pre_employment_medical_test",
+        "name": "Pre-Employment Medical Test",
+        "description": "Tes kesehatan yang dilakukan sebelum kandidat direkrut."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "cv",
+        "name" : "CV",
+        "description" : "URL untuk mengunggah CV."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "identity_card",
+        "name" : "Identity Card",
+        "description" : "URL untuk mengunggah kartu identitas."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "family_card",
+        "name" : "Family Card",
+        "description" : "URL untuk mengunggah kartu keluarga."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "drive_license",
+        "name" : "Drive License",
+        "description" : "URL untuk mengunggah SIM."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "operator_license",
+        "name" : "Operator License",
+        "description" : "URL untuk mengunggah lisensi operator."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "degree_certificate",
+        "name" : "Degree Certificate",
+        "description" : "URL untuk mengunggah ijazah."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "video_sim_sio",
+        "name" : "Video SIM SIO",
+        "description" : "URL untuk mengunggah video SIM SIO."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "video_operation",
+        "name" : "Video Operation",
+        "description" : "URL untuk mengunggah video operasi."
+    },
+    {
+        "module_name" : "Recruitment",
+        "code" : "certifications",
+        "name" : "Certifications",
+        "description" : "Dokumen sertifikasi yang dimiliki."
+    }
+]

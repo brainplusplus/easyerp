@@ -1,0 +1,30 @@
+{
+    "name": "brainplusplus/human-resource",
+    "description": "",
+    "authors": [
+        {
+            "name": "Muhammad Tri Wibowo",
+            "email": "akhmad.mib@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\HumanResource\\": "app/",
+            "Modules\\HumanResource\\Database\\Factories\\": "database/factories/",
+            "Modules\\HumanResource\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\HumanResource\\Tests\\": "tests/"
+        }
+    }
+}

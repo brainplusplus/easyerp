@@ -1,0 +1,153 @@
+[
+    {
+        "id": 1,
+        "name": "IT",
+        "description": null,
+        "skills": [
+            { "id": 1, "name": "Web Development", "description": null, "sequence": 1 },
+            { "id": 2, "name": "Database Management", "description": null, "sequence": 2 },
+            { "id": 3, "name": "Cloud computing", "description": null, "sequence": 3 },
+            { "id": 4, "name": "Network administration", "description": null, "sequence": 4 },
+            { "id": 5, "name": "Cybersecurity", "description": null, "sequence": 5 },
+            { "id": 6, "name": "DevOps", "description": null, "sequence": 6 },
+            { "id": 7, "name": "Machine Learning (AI)", "description": null, "sequence": 7 },
+            { "id": 8, "name": "Data analysis/visualization", "description": null, "sequence": 8 },
+            { "id": 9, "name": "Agile and Scrum methodologies", "description": null, "sequence": 9 },
+            { "id": 10, "name": "Mobile app development", "description": null, "sequence": 10 },
+            { "id": 11, "name": "Project Management", "description": null, "sequence": 11 },
+            { "id": 12, "name": "System Administration (Linux, Windows)", "description": null, "sequence": 12 },
+            { "id": 13, "name": "Virtualization and Containerization", "description": null, "sequence": 13 },
+            { "id": 14, "name": "IT support", "description": null, "sequence": 14 },
+            { "id": 15, "name": "IT infrastructure and architecture", "description": null, "sequence": 15 },
+            { "id": 16, "name": "IT service management (ITSM)", "description": null, "sequence": 16 },
+            { "id": 17, "name": "Big data technologies (Hadoop, Spark)", "description": null, "sequence": 17 },
+            { "id": 18, "name": "IoT and embedded systems", "description": null, "sequence": 18 },
+            { "id": 19, "name": "IT governance and compliance (GDPR, HIPAA,...)", "description": null, "sequence": 19 }
+        ],
+        "levels": [
+            { "id": 1, "name": "Expert", "progress": 100, "is_default": false },
+            { "id": 2, "name": "Advanced", "progress": 80, "is_default": false },
+            { "id": 3, "name": "Intermediate", "progress": 50, "is_default": false },
+            { "id": 4, "name": "Elementary", "progress": 25, "is_default": false },
+            { "id": 5, "name": "Beginner", "progress": 15, "is_default": true }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Languages",
+        "description": null,
+        "skills": [
+            { "id": 1, "name": "French", "description": null, "sequence": 1 },
+            { "id": 2, "name": "Spanish", "description": null, "sequence": 2 },
+            { "id": 3, "name": "English", "description": null, "sequence": 3 },
+            { "id": 4, "name": "German", "description": null, "sequence": 4 },
+            { "id": 5, "name": "Filipino", "description": null, "sequence": 5 },
+            { "id": 6, "name": "Arabic", "description": null, "sequence": 6 },
+            { "id": 7, "name": "Bengali", "description": null, "sequence": 7 },
+            { "id": 8, "name": "Mandarin Chinese", "description": null, "sequence": 8 },
+            { "id": 9, "name": "Wu Chinese", "description": null, "sequence": 9 },
+            { "id": 10, "name": "Hindi", "description": null, "sequence": 10 },
+            { "id": 11, "name": "Russian", "description": null, "sequence": 11 },
+            { "id": 12, "name": "Portuguese", "description": null, "sequence": 12 },
+            { "id": 13, "name": "Indonesian", "description": null, "sequence": 13 },
+            { "id": 14, "name": "Japanese", "description": null, "sequence": 14 },
+            { "id": 15, "name": "Punjabi", "description": null, "sequence": 15 },
+            { "id": 16, "name": "Javanese", "description": null, "sequence": 16 },
+            { "id": 17, "name": "Turkish", "description": null, "sequence": 17 },
+            { "id": 18, "name": "Korean", "description": null, "sequence": 18 }
+        ],
+        "levels": [
+            { "id": 1, "name": "C2", "progress": 100, "is_default": false },
+            { "id": 2, "name": "C1", "progress": 85, "is_default": false },
+            { "id": 3, "name": "B2", "progress": 75, "is_default": false },
+            { "id": 4, "name": "B1", "progress": 60, "is_default": false },
+            { "id": 5, "name": "A2", "progress": 40, "is_default": false },
+            { "id": 6, "name": "A1", "progress": 10, "is_default": true }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Marketing",
+        "description": null,
+        "skills": [
+            { "id": 1, "name": "Communication", "description": null, "sequence": 1 },
+            { "id": 2, "name": "Analytics", "description": null, "sequence": 2 },
+            { "id": 3, "name": "Digital advertising", "description": null, "sequence": 3 },
+            { "id": 4, "name": "Public Speaking", "description": null, "sequence": 4 },
+            { "id": 5, "name": "CMS", "description": null, "sequence": 5 },
+            { "id": 6, "name": "Email Marketing", "description": null, "sequence": 6 }
+        ],
+        "levels": [
+            { "id": 1, "name": "L4", "progress": 100, "is_default": false },
+            { "id": 2, "name": "L3", "progress": 75, "is_default": false },
+            { "id": 3, "name": "L2", "progress": 50, "is_default": false },
+            { "id": 4, "name": "L1", "progress": 25, "is_default": true }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Programming Languages",
+        "description": null,
+        "skills": [
+            { "id": 1, "name": "C/C++", "description": null, "sequence": 1 },
+            { "id": 2, "name": "Android", "description": null, "sequence": 2 },
+            { "id": 3, "name": "Hadoop", "description": null, "sequence": 3 },
+            { "id": 4, "name": "Spark", "description": null, "sequence": 4 },
+            { "id": 5, "name": "React", "description": null, "sequence": 5 },
+            { "id": 6, "name": "Django", "description": null, "sequence": 6 },
+            { "id": 7, "name": "RDMS", "description": null, "sequence": 7 },
+            { "id": 8, "name": "NoSQL", "description": null, "sequence": 8 },
+            { "id": 9, "name": "Go", "description": null, "sequence": 9 },
+            { "id": 10, "name": "Java", "description": null, "sequence": 10 },
+            { "id": 11, "name": "Kotlin", "description": null, "sequence": 11 },
+            { "id": 12, "name": "PHP", "description": null, "sequence": 12 },
+            { "id": 13, "name": "C#", "description": null, "sequence": 13 },
+            { "id": 14, "name": "Swift", "description": null, "sequence": 14 },
+            { "id": 15, "name": "R", "description": null, "sequence": 15 },
+            { "id": 16, "name": "Ruby", "description": null, "sequence": 16 },
+            { "id": 17, "name": "Matlab", "description": null, "sequence": 17 },
+            { "id": 18, "name": "TypeScript", "description": null, "sequence": 18 },
+            { "id": 19, "name": "Scala", "description": null, "sequence": 19 },
+            { "id": 20, "name": "HTML", "description": null, "sequence": 20 },
+            { "id": 21, "name": "CSS", "description": null, "sequence": 21 },
+            { "id": 22, "name": "Rust", "description": null, "sequence": 22 },
+            { "id": 23, "name": "Perl", "description": null, "sequence": 23 }
+        ],
+        "levels": [
+            { "id": 1, "name": "Expert", "progress": 100, "is_default": false },
+            { "id": 2, "name": "Advanced", "progress": 80, "is_default": false },
+            { "id": 3, "name": "Intermediate", "progress": 50, "is_default": false },
+            { "id": 4, "name": "Elementary", "progress": 25, "is_default": false },
+            { "id": 5, "name": "Beginner", "progress": 15, "is_default": true }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Soft Skills",
+        "description": null,
+        "skills": [
+            { "id": 1, "name": "Communication", "description": null, "sequence": 1 },
+            { "id": 2, "name": "Teamwork", "description": null, "sequence": 2 },
+            { "id": 3, "name": "Problem-Solving", "description": null, "sequence": 3 },
+            { "id": 4, "name": "Time Management", "description": null, "sequence": 4 },
+            { "id": 5, "name": "Critical Thinking", "description": null, "sequence": 5 },
+            { "id": 6, "name": "Decision-Making", "description": null, "sequence": 6 },
+            { "id": 7, "name": "Organizational", "description": null, "sequence": 7 },
+            { "id": 8, "name": "Stress management", "description": null, "sequence": 8 },
+            { "id": 9, "name": "Adaptability", "description": null, "sequence": 9 },
+            { "id": 10, "name": "Conflict Management", "description": null, "sequence": 10 },
+            { "id": 11, "name": "Leadership", "description": null, "sequence": 11 },
+            { "id": 12, "name": "Creativity", "description": null, "sequence": 12 },
+            { "id": 13, "name": "Resourcefulness", "description": null, "sequence": 13 },
+            { "id": 14, "name": "Persuasion", "description": null, "sequence": 14 },
+            { "id": 15, "name": "Openness to criticism", "description": null, "sequence": 15 }
+        ],
+        "levels": [
+            { "id": 1, "name": "Expert", "progress": 100, "is_default": false },
+            { "id": 2, "name": "Advanced", "progress": 80, "is_default": false },
+            { "id": 3, "name": "Intermediate", "progress": 50, "is_default": false },
+            { "id": 4, "name": "Elementary", "progress": 25, "is_default": false },
+            { "id": 5, "name": "Beginner", "progress": 15, "is_default": true }
+        ]
+    }
+]

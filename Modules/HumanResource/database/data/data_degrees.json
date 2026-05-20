@@ -1,0 +1,46 @@
+[
+    {
+        "name": "TK",
+        "aliases": "TK/SEDERAJAT"
+    },
+    {
+        "name": "SD",
+        "aliases": "SD/SEDERAJAT"
+    },
+    {
+        "name": "SMP",
+        "aliases": "SLTP, SMP/SEDERAJAT, SLTP/SEDERAJAT"
+    },
+    {
+        "name": "SMA",
+        "aliases": "SLTA, SLTA/SEDERAJAT, SMA/SEDERAJAT"
+    },
+    {
+        "name": "SMK",
+        "aliases": "SMTK, SMK/SEDERAJAT, SMK/SLTA"
+    },
+    {
+        "name": "D1",
+        "aliases": "D1/SEDERAJAT, Diploma 1"
+    },
+    {
+        "name": "D3",
+        "aliases": "D3/SEDERAJAT, Diploma 3"
+    },
+    {
+        "name": "D4",
+        "aliases": "D4/SEDERAJAT, Diploma 4, Pendidikan"
+    },
+    {
+        "name": "S1",
+        "aliases": "S1/SEDERAJAT, Sarjana"
+    },
+    {
+        "name": "S2",
+        "aliases": "S2/SEDERAJAT"
+    },
+    {
+        "name": "S3",
+        "aliases": "S3/SEDERAJAT"
+    }
+]

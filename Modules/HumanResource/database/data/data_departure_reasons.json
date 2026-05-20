@@ -1,0 +1,14 @@
+[
+    {
+        "code": "Fired",
+        "name": "Fired"
+    },
+    {
+        "code": "Resigned",
+        "name": "Resigned"
+    },
+    {
+        "code": "Retired",
+        "name": "Retired"
+    }
+]

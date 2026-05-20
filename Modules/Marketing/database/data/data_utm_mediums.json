@@ -1,0 +1,12 @@
+[
+    { "code": "banner", "name": "Banner" },
+    { "code": "direct", "name": "Direct" },
+    { "code": "email", "name": "Email" },
+    { "code": "facebook", "name": "Facebook" },
+    { "code": "google-adwords", "name": "Google Adwords" },
+    { "code": "linkedin", "name": "LinkedIn" },
+    { "code": "phone", "name": "Phone" },
+    { "code": "television", "name": "Television" },
+    { "code": "twitter", "name": "Twitter" },
+    { "code": "website", "name": "Website" }
+]

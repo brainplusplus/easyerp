@@ -1,0 +1,42 @@
+[
+    {
+        "code": "start",
+        "name": "Start",
+        "is_rejected": false,
+        "is_need_reason": false,
+        "is_accepted": false,
+        "sequence": 1
+    },
+    {
+        "code": "progress",
+        "name": "Progress",
+        "is_rejected": false,
+        "is_need_reason": false,
+        "is_accepted": false,
+        "sequence": 2
+    },
+    {
+        "code": "rejected",
+        "name": "Rejected",
+        "is_rejected": true,
+        "is_need_reason": true,
+        "is_accepted": false,
+        "sequence": 3
+    },
+    {
+        "code": "consider",
+        "name": "Consider",
+        "is_rejected": false,
+        "is_need_reason": false,
+        "is_accepted": false,
+        "sequence": 4
+    },
+    {
+        "code": "accepted",
+        "name": "Accepted",
+        "is_rejected": false,
+        "is_need_reason": false,
+        "is_accepted": true,
+        "sequence": 5
+    }
+]

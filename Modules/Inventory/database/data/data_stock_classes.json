@@ -1,0 +1,12 @@
+[
+    {
+        "code": "A",
+        "name": "Availability",
+        "description": "Item utama yang harus ada / tersedia di setiap site"
+    },
+    {
+        "code": "P",
+        "name": "Purchase",
+        "description": "Item yang ada sesuai request user dan atau bukan termasuk item utama"
+    }
+]

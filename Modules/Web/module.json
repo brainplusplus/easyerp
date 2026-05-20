@@ -1,0 +1,16 @@
+{
+    "name": "Web",
+    "alias": "web",
+    "description": "Web",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Web\\Providers\\WebServiceProvider"
+    ],
+    "color": "#b53333",
+    "icon": "heroicon-c-academic-cap",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

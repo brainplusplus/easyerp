@@ -1,0 +1,16 @@
+{
+    "name": "Marketing",
+    "alias": "marketing",
+    "description": "Marketing",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Marketing\\Providers\\MarketingServiceProvider"
+    ],
+    "color": "#6e1b1b",
+    "icon": "heroicon-c-adjustments-horizontal",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

@@ -1,0 +1,63 @@
+[
+    {
+        "name": "Partners",
+        "type": "view",
+        "parent_id": null
+    },
+    {
+        "name": "Customers",
+        "type": "customer",
+        "parent_id": "Partners"
+    },
+    {
+        "name": "Vendors",
+        "type": "supplier",
+        "parent_id": "Partners"
+    },
+    {
+        "name": "Virtual Locations",
+        "type": "view",
+        "parent_id": null
+    },
+    {
+        "name": "Inventory adjustment",
+        "type": "inventory",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Production",
+        "type": "production",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Usage",
+        "type": "usage",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Repair",
+        "type": "repair",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Warehouse Transfer",
+        "type": "warehouse_transfer",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Warehouse Request",
+        "type": "warehouse_request",
+        "parent_id": "Virtual Locations"
+    },
+    {
+        "name": "Scrap",
+        "type": "inventory",
+        "parent_id": "Virtual Locations",
+        "is_scrap_location": true
+    },
+    {
+        "name": "WH",
+        "type": "view",
+        "parent_id": null
+    }
+]

@@ -1,0 +1,11 @@
+{
+    "Web": true,
+    "Profile": true,
+    "HumanResource": true,
+    "Marketing": true,
+    "Recruitment": true,
+    "Inventory": true,
+    "Email": true,
+    "Accounting": true,
+    "Purchasing": true
+}

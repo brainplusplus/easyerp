@@ -1,0 +1,1748 @@
+[
+    {
+        "Name": "Cluster Manager"
+    },
+    {
+        "Name": "Superintendent (Dept Head Maintenance )"
+    },
+    {
+        "Name": "Supervisor Produksi"
+    },
+    {
+        "Name": "Superintendent ( TCD )"
+    },
+    {
+        "Name": "Operational Instructur Plan"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "BKO"
+    },
+    {
+        "Name": "BKO"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "Superintendent ( Dept.Head Enginering)"
+    },
+    {
+        "Name": "Tyreman"
+    },
+    {
+        "Name": "GL Tyreman"
+    },
+    {
+        "Name": "Supervisor Surveyor"
+    },
+    {
+        "Name": "Helper Surveyor"
+    },
+    {
+        "Name": "GL Blaster"
+    },
+    {
+        "Name": "Productionn Officer"
+    },
+    {
+        "Name": "Supervisor GA"
+    },
+    {
+        "Name": "Fuel & Oil Officer"
+    },
+    {
+        "Name": "SHE officer"
+    },
+    {
+        "Name": "GA Officer"
+    },
+    {
+        "Name": "GA Officer"
+    },
+    {
+        "Name": "Junior Planer"
+    },
+    {
+        "Name": "Pant Officer"
+    },
+    {
+        "Name": "CCR Coordinator"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "HRD officer"
+    },
+    {
+        "Name": "HRD officer"
+    },
+    {
+        "Name": "Superintendent ( Dept.Head HRD )"
+    },
+    {
+        "Name": "Supervisor HRD"
+    },
+    {
+        "Name": "Plant Officer"
+    },
+    {
+        "Name": "Group Leader ( Inventory & Asset )"
+    },
+    {
+        "Name": "Superintendent ( Dept Head GA )"
+    },
+    {
+        "Name": "Supervisor maintenance"
+    },
+    {
+        "Name": "Mekanik DT"
+    },
+    {
+        "Name": "Mekanik DT"
+    },
+    {
+        "Name": "Seior Mekanik"
+    },
+    {
+        "Name": "Mekanik DT"
+    },
+    {
+        "Name": "Electrician"
+    },
+    {
+        "Name": "Mekanik ( GA )"
+    },
+    {
+        "Name": "Project Manager"
+    },
+    {
+        "Name": "Superintendent ( Dept head SHE )"
+    },
+    {
+        "Name": "SHE Patrol"
+    },
+    {
+        "Name": "SHE Patrol"
+    },
+    {
+        "Name": "SHE Supervisor"
+    },
+    {
+        "Name": "SHE Officer"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "SHE Patroll"
+    },
+    {
+        "Name": "SHE Patroll"
+    },
+    {
+        "Name": "GL Welder"
+    },
+    {
+        "Name": "GL Welder"
+    },
+    {
+        "Name": "GL Welder"
+    },
+    {
+        "Name": "Helper Welder"
+    },
+    {
+        "Name": "GL paramedic"
+    },
+    {
+        "Name": "Paramedic"
+    },
+    {
+        "Name": "Supervisor Mineplan Enginering"
+    },
+    {
+        "Name": "Operator HD 465"
+    },
+    {
+        "Name": "Operator HD 465"
+    },
+    {
+        "Name": "Operator Grader 20T"
+    },
+    {
+        "Name": "Operator Grader GD755"
+    },
+    {
+        "Name": "Group Leader ( Mine PIT/OB )"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Operator Dozer/SPARE"
+    },
+    {
+        "Name": "Operator Dozer/SPARE"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator/spare"
+    },
+    {
+        "Name": "Operator Excavator/spare"
+    },
+    {
+        "Name": "Operator Excavator/spare"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Helper Survey"
+    },
+    {
+        "Name": "Helper Survey"
+    },
+    {
+        "Name": "Operator Digger"
+    },
+    {
+        "Name": "Operator Digger"
+    },
+    {
+        "Name": "Helper Blasting/Dumpman/Pumpman"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT (HD)"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Operator Digger (Excavator)"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver WT"
+    },
+    {
+        "Name": "Driver LT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver Sarana/Bus"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver FT"
+    },
+    {
+        "Name": "Driver LV"
+    },
+    {
+        "Name": "Driver Elf"
+    },
+    {
+        "Name": "Driver Elf"
+    },
+    {
+        "Name": "Operator Digger (Excavator)"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver LV"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver Sarana ( LV )"
+    },
+    {
+        "Name": "Driver Sarana Kantin/ GA"
+    },
+    {
+        "Name": "Driver Sarana ( LV )"
+    },
+    {
+        "Name": "Driver Sarana ( Elf )"
+    },
+    {
+        "Name": "Driver Sarana ( LV )"
+    },
+    {
+        "Name": "Driver Sarana ( LV )"
+    },
+    {
+        "Name": "Driver Sarana ( LV )"
+    },
+    {
+        "Name": "Driver Mainhoul"
+    },
+    {
+        "Name": "Helper DT"
+    },
+    {
+        "Name": "Helper Mekanik DT"
+    },
+    {
+        "Name": "Helper Mekanik DT"
+    },
+    {
+        "Name": "Helper DT"
+    },
+    {
+        "Name": "Helper DT"
+    },
+    {
+        "Name": "Helper A2B"
+    },
+    {
+        "Name": "Helper A2B"
+    },
+    {
+        "Name": "Helper A2B"
+    },
+    {
+        "Name": "Helper A2B"
+    },
+    {
+        "Name": "Helper A2B"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Blasting"
+    },
+    {
+        "Name": "Helper Blasting"
+    },
+    {
+        "Name": "Helper Blasting"
+    },
+    {
+        "Name": "Helper Blasting"
+    },
+    {
+        "Name": "Helper Fuel"
+    },
+    {
+        "Name": "Helper Fuel"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper kantin"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper"
+    },
+    {
+        "Name": "Helper GA"
+    },
+    {
+        "Name": "Helper GA"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Grader"
+    },
+    {
+        "Name": "CCR Lapangan"
+    },
+    {
+        "Name": "food handler"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Driver FT"
+    },
+    {
+        "Name": "Driver FT"
+    },
+    {
+        "Name": "Driver FT"
+    },
+    {
+        "Name": "Helper Survey"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Safety Patroll"
+    },
+    {
+        "Name": "Helper Survey"
+    },
+    {
+        "Name": "Driver WT"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Dept Head SCM"
+    },
+    {
+        "Name": "Driver Elf/ LV"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "foreman SCM"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver Bus"
+    },
+    {
+        "Name": "Driver Sarana"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Helper GA"
+    },
+    {
+        "Name": "Mekanik Alat Berat"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Food Handler"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Driver FT"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "MEKANIK GA"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "Instruktur Plan"
+    },
+    {
+        "Name": "Helper Kantin"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "CCR Lapangan"
+    },
+    {
+        "Name": "DRIVER WT"
+    },
+    {
+        "Name": "HEALTHY"
+    },
+    {
+        "Name": "Oprator Dozer"
+    },
+    {
+        "Name": "CCR Officer"
+    },
+    {
+        "Name": "DRIVER"
+    },
+    {
+        "Name": "Operator Grader"
+    },
+    {
+        "Name": "Mekanik A2B"
+    },
+    {
+        "Name": "SHE Officer"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "MEKANIK LV/ELF"
+    },
+    {
+        "Name": "Driver sarana"
+    },
+    {
+        "Name": "Sopir sarana LV"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Supervisor GA"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver LV"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "Driver WT"
+    },
+    {
+        "Name": "Driver WT"
+    },
+    {
+        "Name": "GL - GA"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "GA OFFICER"
+    },
+    {
+        "Name": "OPR EXCA"
+    },
+    {
+        "Name": "OPR EXCA"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Helper Non Skill"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "Operator Dozer"
+    },
+    {
+        "Name": "DRIVER ELF/ LV"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Helper Mekanik"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "DRIVER ELF/ LV"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "DRIVER MAINHOUL"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "Driver Sarana"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Water Truck"
+    },
+    {
+        "Name": "SPV Produksi"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "Driver Drump Truck"
+    },
+    {
+        "Name": "GA OFFICER"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "HR OFFICER"
+    },
+    {
+        "Name": "Operator Excavator"
+    },
+    {
+        "Name": "GL PRODUKSI"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "MEKANIK DT"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "SCM OFFICER"
+    },
+    {
+        "Name": "DRIVER HD"
+    },
+    {
+        "Name": "DRIVER HD"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "DRIVER HD"
+    },
+    {
+        "Name": "OPERATOR DRILLING"
+    },
+    {
+        "Name": "OPERATOR GRADER"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "OPERATOR DRILLING"
+    },
+    {
+        "Name": "Driver WT"
+    },
+    {
+        "Name": "CCR LAPANGAN"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "OPERATOR DRILLING"
+    },
+    {
+        "Name": "DRIVER LV"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "OPERATOR EXCAVATOR"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "DRIVER LV"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "HELPER KANTIN"
+    },
+    {
+        "Name": "SAFETY PATROL"
+    },
+    {
+        "Name": "FINANCE OFFICER"
+    },
+    {
+        "Name": "FOODHANDLER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "FOODHANDLER"
+    },
+    {
+        "Name": "WELDER"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "DRIVER SARANA LV/ELF"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "OPERATOR EXCAVATOR"
+    },
+    {
+        "Name": "DRIVER WT"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "DRIVER WT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "OPERATOR DRILLING"
+    },
+    {
+        "Name": "MEKANIK DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "CCR LAPANGAN"
+    },
+    {
+        "Name": "DRIVER WT"
+    },
+    {
+        "Name": "GL Produksi"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "CCR LAPANGAN"
+    },
+    {
+        "Name": "OPERATOR EXCAVATOR"
+    },
+    {
+        "Name": "OPERATOR EXCAVATOR"
+    },
+    {
+        "Name": "OPERATOR EXCAVATOR"
+    },
+    {
+        "Name": "GA OFFICER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "OPERATOR DOZER"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "HELPER NON SKILL"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "TYREMAN"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "WELDER GA"
+    },
+    {
+        "Name": "HELPER SURVEYOR"
+    },
+    {
+        "Name": "GL PLANT"
+    },
+    {
+        "Name": "GL PLANT"
+    },
+    {
+        "Name": "Driver DT"
+    },
+    {
+        "Name": "DRIVER SARANA"
+    },
+    {
+        "Name": "HELPER MEKANIK"
+    }
+]

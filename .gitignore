@@ -20,8 +20,16 @@ yarn-error.log
 /.idea
 /.vscode
 /.zed
-/Modules
 
 **/caddy
 frankenphp
 frankenphp-worker.php
+
+# Module build artifacts
+Modules/*/node_modules
+Modules/*/public
+Modules/*/vendor
+
+# OS files
+.DS_Store
+Thumbs.db

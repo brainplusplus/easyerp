@@ -1,0 +1,16 @@
+{
+    "name": "HumanResource",
+    "alias": "human-resource",
+    "description": "Human Resource",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\HumanResource\\Providers\\HumanResourceServiceProvider"
+    ],
+    "color": "#823939",
+    "icon": "heroicon-c-user-group",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

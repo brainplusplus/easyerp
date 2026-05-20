@@ -1,0 +1,14 @@
+[
+    {
+        "code": "Onsite",
+        "name": "Onsite"
+    },
+    {
+        "code": "Remote",
+        "name": "Remote"
+    },
+    {
+        "code": "Hybrid",
+        "name": "Hybrid"
+    }
+]

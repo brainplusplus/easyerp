@@ -1,0 +1,262 @@
+[
+    {
+        "code": "UM-0001",
+        "name": "Units",
+        "format": "Units",
+        "uom_category": "Unit",
+        "measure_type": "Reference Unit of Measure for this category",
+        "ratio": 1,
+        "precision": 0.01,
+        "is_reference": true
+    },
+    {
+        "code": "UM-0002",
+        "name": "Dozens",
+        "format": "Dozens",
+        "uom_category": "Unit",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 12,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0003",
+        "name": "Gram",
+        "format": "g",
+        "uom_category": "Weight",
+        "measure_type": "Reference Unit of Measure for this category",
+        "ratio": 1,
+        "precision": 0.01,
+        "is_reference": true
+    },
+    {
+        "code": "UM-0004",
+        "name": "Oz",
+        "format": "oz",
+        "uom_category": "Weight",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 100,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0005",
+        "name": "lb",
+        "format": "lb",
+        "uom_category": "Weight",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 453,
+        "precision": 0.001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0006",
+        "name": "Kilogram",
+        "format": "kg",
+        "uom_category": "Weight",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1000,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0007",
+        "name": "Tonne",
+        "format": "t",
+        "uom_category": "Weight",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1000000,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0008",
+        "name": "Hours",
+        "format": "Hours",
+        "uom_category": "Working Time",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 1.0e-5,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0009",
+        "name": "Days",
+        "format": "Days",
+        "uom_category": "Working Time",
+        "measure_type": "Reference Unit of Measure for this category",
+        "ratio": 1,
+        "precision": 0.01,
+        "is_reference": true
+    },
+    {
+        "code": "UM-0010",
+        "name": "Milimetre",
+        "format": "mm",
+        "uom_category": "Length / Distance",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0011",
+        "name": "Centimetre",
+        "format": "cm",
+        "uom_category": "Length / Distance",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0012",
+        "name": "Inch",
+        "format": "in",
+        "uom_category": "Length / Distance",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 0.0001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0013",
+        "name": "Feet",
+        "format": "ft",
+        "uom_category": "Length / Distance",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 0.0001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0014",
+        "name": "Yard",
+        "format": "yd",
+        "uom_category": "Length / Distance",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 0.0001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0015",
+        "name": "Metre",
+        "format": "m",
+        "uom_category": "Length / Distance",
+        "measure_type": "Reference Unit of Measure for this category",
+        "ratio": 1,
+        "precision": 0.01,
+        "is_reference": true
+    },
+    {
+        "code": "UM-0016",
+        "name": "Kilometre",
+        "format": "km",
+        "uom_category": "Length / Distance",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1000,
+        "precision": 0.001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0017",
+        "name": "Mile",
+        "format": "mi",
+        "uom_category": "Length / Distance",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1609,
+        "precision": 0.001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0018",
+        "name": "Square Feet",
+        "format": "ft²",
+        "uom_category": "Surface",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 28,
+        "precision": 0.0001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0019",
+        "name": "Square Meter",
+        "format": "m²",
+        "uom_category": "Surface",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1000,
+        "precision": 0.01,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0020",
+        "name": "Cubic Inch",
+        "format": "in³",
+        "uom_category": "Volume",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 1.0e-9,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0021",
+        "name": "Fluid Ounce (US)",
+        "format": "fl oz (US)",
+        "uom_category": "Volume",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 1.0e-10,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0022",
+        "name": "Quart (US)",
+        "format": "qt (US)",
+        "uom_category": "Volume",
+        "measure_type": "Smaller than the reference Unit of Measure",
+        "ratio": 0,
+        "precision": 1.0e-9,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0023",
+        "name": "Litre",
+        "format": "L",
+        "uom_category": "Volume",
+        "measure_type": "Reference Unit of Measure for this category",
+        "ratio": 1,
+        "precision": 0.01,
+        "is_reference": true
+    },
+    {
+        "code": "UM-0024",
+        "name": "Gallon (US)",
+        "format": "gal (US)",
+        "uom_category": "Volume",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 3,
+        "precision": 1.0e-5,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0025",
+        "name": "Cubic Feet",
+        "format": "ft³",
+        "uom_category": "Volume",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 28,
+        "precision": 0.0001,
+        "is_reference": false
+    },
+    {
+        "code": "UM-0026",
+        "name": "Cubic Meter",
+        "format": "m³",
+        "uom_category": "Volume",
+        "measure_type": "Bigger than the reference Unit of Measure",
+        "ratio": 1000,
+        "precision": 0.001,
+        "is_reference": false
+    }
+]

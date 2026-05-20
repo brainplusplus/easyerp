@@ -1,0 +1,68 @@
+[
+    {
+        "name": "New",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 1
+    },
+    {
+        "name": "Shortlisted",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 2
+    },
+    {
+        "name": "Interview Recruiter",
+        "is_interview": true,
+        "is_hired": false,
+        "sequence": 3
+    },
+    {
+        "name": "Interview HRGA Head",
+        "is_interview": true,
+        "is_hired": false,
+        "sequence": 4
+    },
+    {
+        "name": "Interview Dept. Head User",
+        "is_interview": true,
+        "is_hired": false,
+        "sequence": 5
+    },
+    {
+        "name": "Offering",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 6
+    },
+    {
+        "name": "MCU",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 7
+    },
+    {
+        "name": "Follow Up MCU",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 8
+    },
+    {
+        "name": "Process Administration",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 9
+    },
+    {
+        "name": "Ticket Order",
+        "is_interview": false,
+        "is_hired": false,
+        "sequence": 10
+    },
+    {
+        "name": "Hired",
+        "is_interview": false,
+        "is_hired": true,
+        "sequence": 11
+    }
+]

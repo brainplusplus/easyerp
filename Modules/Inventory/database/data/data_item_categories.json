@@ -1,0 +1,11 @@
+[
+    { "name": "All", "parent_id": null },
+    { "name": "Consumable", "parent_id": "All" },
+    { "name": "Deliveries", "parent_id": "All" },
+    { "name": "Expenses", "parent_id": "All" },
+    { "name": "Internal", "parent_id": "All" },
+    { "name": "Office Furniture", "parent_id": "All" },
+    { "name": "Services", "parent_id": "All" },
+    { "name": "Software", "parent_id": "All" },
+    { "name": "Saleable", "parent_id": "All" }
+]

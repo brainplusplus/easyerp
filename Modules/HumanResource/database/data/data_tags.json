@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Employee"
+    },
+    {
+        "name": "Consultant"
+    },
+    {
+        "name": "Trainer"
+    },
+    {
+        "name": "IT"
+    },
+    {
+        "name": "Operator"
+    },
+    {
+        "name": "New"
+    },
+    {
+        "name": "Fresh Graduate"
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "type": "health",
+        "code": "BPJS",
+        "name": "BPJS Kesehatan"
+    },
+    {
+        "type": "health",
+        "code": "PRUD",
+        "name": "Prudential Indonesia"
+    },
+    {
+        "type": "health",
+        "code": "MANU",
+        "name": "Manulife Indonesia"
+    },
+    {
+        "type": "health",
+        "code": "ALLZ",
+        "name": "Allianz Indonesia"
+    },
+    {
+        "type": "health",
+        "code": "SINAR",
+        "name": "Sinarmas MSIG Life"
+    },
+    {
+        "type": "health",
+        "code": "AXA",
+        "name": "AXA Mandiri"
+    },
+    {
+        "type": "health",
+        "code": "LIPPO",
+        "name": "Lippo Insurance"
+    },
+    {
+        "type": "health",
+        "code": "JASINDO",
+        "name": "Asuransi Jasindo"
+    },
+    {
+        "type": "health",
+        "code": "TASPEN",
+        "name": "Taspen Life"
+    },
+    {
+        "type": "health",
+        "code": "BCA",
+        "name": "BCA Life"
+    }
+]

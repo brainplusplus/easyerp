@@ -1,0 +1,80 @@
+[
+    {
+        "module_name": "HumanResource",
+        "code": "employee_contract",
+        "name": "Employee Contract",
+        "description": "Perjanjian kerja resmi antara karyawan dan perusahaan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "leave_application",
+        "name": "Leave Application",
+        "description": "Dokumen yang diajukan karyawan untuk permohonan cuti."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "attendance_record",
+        "name": "Attendance Record",
+        "description": "Catatan kehadiran harian karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "salary_slip",
+        "name": "Salary Slip",
+        "description": "Dokumen rinci pembayaran gaji kepada karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "disciplinary_report",
+        "name": "Disciplinary Report",
+        "description": "Dokumen pelaporan tindakan disiplin kepada karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "performance_appraisal",
+        "name": "Performance Appraisal",
+        "description": "Evaluasi kinerja karyawan berdasarkan periode tertentu."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "training_certificate",
+        "name": "Training Certificate",
+        "description": "Sertifikat partisipasi pelatihan bagi karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "resignation_letter",
+        "name": "Resignation Letter",
+        "description": "Surat pengunduran diri resmi dari karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "employee_profile",
+        "name": "Employee Profile",
+        "description": "Data lengkap mengenai identitas dan riwayat karyawan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "medical_leave_certificate",
+        "name": "Medical Leave Certificate",
+        "description": "Surat keterangan sakit dari fasilitas kesehatan."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "medical_check_up_result",
+        "name": "Medical Check-Up Result",
+        "description": "Hasil pemeriksaan kesehatan karyawan atau kandidat."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "occupational_health_report",
+        "name": "Occupational Health Report",
+        "description": "Laporan berkala terkait kondisi kesehatan kerja."
+    },
+    {
+        "module_name": "HumanResource",
+        "code": "fitness_for_work_certificate",
+        "name": "Fitness for Work Certificate",
+        "description": "Sertifikat yang menyatakan karyawan layak bekerja berdasarkan hasil MCU."
+    }
+]

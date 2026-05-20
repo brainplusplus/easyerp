@@ -1,0 +1,16 @@
+{
+    "name": "Inventory",
+    "alias": "inventory",
+    "description": "Inventory",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Inventory\\Providers\\InventoryServiceProvider"
+    ],
+    "color": "#c23b3b",
+    "icon": "heroicon-c-academic-cap",
+    "placeholder": "placeholder.webp",
+    "type": "module",
+    "version": "v1.0",
+    "files": []
+}

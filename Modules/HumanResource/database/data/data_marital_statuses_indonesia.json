@@ -1,0 +1,86 @@
+[
+    {
+        "code": "TK/0",
+        "name": "TK/0",
+        "description": "Laki-laki/Perempuan Lajang tanpa tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "TK/1",
+        "name": "TK/1",
+        "description": "Laki-laki/Perempuan Lajang dengan 1 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "TK/2",
+        "name": "TK/2",
+        "description": "Laki-laki/Perempuan Lajang dengan 2 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "TK/3",
+        "name": "TK/3",
+        "description": "Laki-laki/Perempuan Lajang dengan 3 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/0",
+        "name": "K/0",
+        "description": "Laki-laki Kawin tanpa tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/1",
+        "name": "K/1",
+        "description": "Laki-laki Kawin dengan 1 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/2",
+        "name": "K/2",
+        "description": "Laki-laki Kawin dengan 2 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/3",
+        "name": "K/3",
+        "description": "Laki-laki Kawin dengan 3 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/I/0",
+        "name": "K/I/0",
+        "description": "Suami dan Istri Digabung tanpa tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/I/1",
+        "name": "K/I/1",
+        "description": "Suami dan Istri Digabung dengan 1 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/I/2",
+        "name": "K/I/2",
+        "description": "Suami dan Istri Digabung dengan 2 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "K/I/3",
+        "name": "K/I/3",
+        "description": "Suami dan Istri Digabung dengan 3 tanggungan",
+        "aliases": ""
+    },
+    {
+        "code": "C",
+        "name": "C",
+        "description": "Cerai",
+        "aliases": ""
+    },
+    {
+        "code": "Duda",
+        "name": "Duda",
+        "description": "Duda",
+        "aliases": ""
+    }
+]

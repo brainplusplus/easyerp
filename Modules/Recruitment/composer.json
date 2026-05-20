@@ -1,0 +1,30 @@
+{
+    "name": "brainplusplus/recruitment",
+    "description": "",
+    "authors": [
+        {
+            "name": "Muhammad Tri Wibowo",
+            "email": "akhmad.mib@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Recruitment\\": "app/",
+            "Modules\\Recruitment\\Database\\Factories\\": "database/factories/",
+            "Modules\\Recruitment\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Recruitment\\Tests\\": "tests/"
+        }
+    }
+}
